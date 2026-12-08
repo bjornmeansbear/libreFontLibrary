@@ -1,0 +1,30 @@
+{
+ "about": {
+  "name": "Raph Levien's OFL fonts",
+  "url": "https://levien.com/type/myfonts/ofl.html"
+ },
+ "fonts": [
+  {
+   "slug": "century-catalogue",
+   "name": "Century Catalogue",
+   "designer": "Raph Levien",
+   "category": "",
+   "page": "https://levien.com/type/myfonts/ofl.html",
+   "upstream": "https://levien.com/type/myfonts/ofl.html",
+   "license": "SIL Open Font License",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "inconsolata",
+   "name": "Inconsolata",
+   "designer": "Raph Levien",
+   "category": "",
+   "page": "https://levien.com/type/myfonts/ofl.html",
+   "upstream": "https://fonts.google.com/specimen/Inconsolata",
+   "license": "SIL Open Font License",
+   "specimen": "",
+   "wordmark": ""
+  }
+ ]
+}

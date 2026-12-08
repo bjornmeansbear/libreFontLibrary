@@ -21,11 +21,12 @@ Reads fonts.toml.
 A family with no license file is never written: the license travelling with
 the font is the point. Doesn't touch the loose 2019 files — see tidy.py.
 """
-import argparse, html, io, json, os, re, tarfile, tempfile, tomllib, urllib.error, urllib.parse, urllib.request, zipfile
+import argparse, html, io, json, os, re, tarfile, tempfile, tomllib, urllib.error, urllib.parse, urllib.request, struct, zipfile
 from datetime import date
 from pathlib import Path
 
 from licenses import REDISTRIBUTABLE, classify
+from styles import tables
 
 ROOT = Path(__file__).resolve().parent
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
@@ -38,7 +39,7 @@ if os.environ.get("GITHUB_TOKEN"):
 NEVER = {"personal-use-only", "unclear", "google-dir-not-found"}
 FONT = (".otf", ".ttf")
 ARCHIVE = re.compile(r"\.(zip|tar\.gz|tgz|tar\.bz2|tar\.xz)$", re.I)
-LICENSE = re.compile(r"(^|/)[-_]?(OFL|LICEN[CS]E|COPYING|COPYRIGHT)[^/]*$", re.I)   # Cooper Hewitt ships "-OFL.txt"
+LICENSE = re.compile(r"(^|/)[-_]?(OFL|LICEN[CS]E|COPYING|COPYRIGHT|Open Font Licen[cs]e(?!\s*FAQ))[^/]*$", re.I)   # Cooper Hewitt ships "-OFL.txt"
 TEXT = {"", ".txt", ".md", ".markdown", ".rst"}
 # a license is a text file: a UFO's copyright.glif is a drawing of the © sign
 is_license = lambda n: bool(LICENSE.search(n)) and Path(n).suffix.lower() in TEXT
@@ -165,12 +166,45 @@ def from_release(slug, limit_mb):
     return combine(parts)
 
 
+def embedded_license(data):
+    """The license text a font carries in its own name table (ID 13); the OFL counts that."""
+    name = tables(data).get(b"name", b"")
+    if len(name) < 6:
+        return ""
+    count, start = struct.unpack(">HH", name[2:6])
+    for i in range(count):
+        platform, _, _, ident, size, offset = struct.unpack(">6H", name[6 + 12 * i:18 + 12 * i])
+        if ident == 13:
+            raw = name[start + offset:start + offset + size]
+            return raw.decode("utf-16-be" if platform in (0, 3) else "mac_roman", "replace")
+    return ""
+
+
+def from_files(url, page, limit_mb):
+    """A page that links bare .otf/.ttf files. Written only if they carry their license."""
+    links = list(dict.fromkeys(urllib.parse.urljoin(url, html.unescape(m))
+                               for m in re.findall(r"""href=['"]([^'"]+?\.(?:otf|ttf))['"]""", page, re.I)))[:40]
+    if not links:
+        raise RuntimeError("no .zip or font download on the page — fetch by hand")
+    data = {urllib.parse.unquote(u.rsplit("/", 1)[-1]): download(u, limit_mb, BROWSER).read() for u in links}
+    text = next((t for d in data.values() if (t := embedded_license(d))), "")
+    if text:
+        data["LICENSE.txt"] = text.encode()
+    return [n for n in data if n != "LICENSE.txt"], ["LICENSE.txt"] if text else [], data.__getitem__
+
+
 def from_web(url, limit_mb):
+    if share := re.match(r"https://www\.fontshare\.com/fonts/([\w-]+)", url):   # no zip link in the page
+        return from_archive(f"https://api.fontshare.com/v2/fonts/download/{share.group(1)}", limit_mb, BROWSER)
+    if lib := re.match(r"https://fontlibrary\.org/(?:en/)?font/([\w-]+)", url):      # page is script-built
+        return from_archive(f"https://fontlibrary.org/api/catalogue/{lib.group(1)}/download", limit_mb, BROWSER)
     page = urllib.request.urlopen(urllib.request.Request(url, headers=BROWSER), timeout=60).read().decode("utf-8", "replace")
     zips = list(dict.fromkeys(urllib.parse.urljoin(url, html.unescape(m))
                               for m in re.findall(r"""href=['"]([^'"]+?\.zip(?:\?[^'"]*)?)['"]""", page, re.I)))
     if not zips:
-        raise RuntimeError("no .zip download on the page — fetch by hand")
+        return from_files(url, page, limit_mb)
+    zips.sort(key=lambda z: (bool(re.search(r"web|woff|ufo|tex|source", z.rsplit("/", 1)[-1], re.I)),
+                             not re.search(r"otf|ttf", z.rsplit("/", 1)[-1], re.I)))
     return from_archive(zips[0], limit_mb, BROWSER)
 
 

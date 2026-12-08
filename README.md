@@ -11,21 +11,33 @@ The free/libre/open-source fonts I use on all my machines.
 
 **`fonts.toml`** is the list. One entry per family: where it comes from, what license it carries, whether it's in this repo yet.
 
+**Font Library** is too big to review whole: `python3 lists.py fontlibrary <page url>` adds one face I like.
+
 **`Families/`** holds the fonts: one folder per family, fetched from its upstream, with its license inside. That's the only folder that gets installed.
 
 **`Unsorted/`** holds files from the 2019 collection that haven't been fetched fresh yet — kept, not installed. `audit/AUDIT.md` has the history of how it got here.
 
-## Going through other people's lists
+## Wjould you use it?
+
+Going through the library and other people's lists.
 
 ```sh
-python3 lists.py     # pull the lists: my are.na channel, UNCUT.wtf, Beautiful Web Type, by womxn
+python3 lists.py     # pull the lists: are.na, UNCUT.wtf, Beautiful Web Type, by womxn, Bye Bye Binary, Fontshare, Fontain, Collletttivo, Etcetera, the League
 python3 styles.py    # weights, italics, variable axes
 python3 review.py    # one face at a time: would I use it?
 ```
 
-`review.py` opens in the browser and asks about everything, the faces already here included. Answers are saved to `lists/decisions.json` as you go. A maybe changes nothing and can be revisited under "Show". A yes goes into `fonts.toml` and a no comes out of it (and out of installs; files in `Families/` stay until deleted by hand, and a machine that already has it keeps it until `./install.sh --remove && ./install.sh`). Then run the four commands under "Adding a font".
+`review.py` opens in the browser and asks about everything, the faces already here included. Answers are saved to `lists/decisions.json` as you go. A maybe changes nothing and can be revisited under "Show". A source is a foundry or catalog rather than one face, and is listed in `lists/sources.md`. A yes goes into `fonts.toml` and a no comes out of it (and out of installs; files in `Families/` stay until deleted by hand, and a machine that already has it keeps it until `./install.sh --remove && ./install.sh`). Then run the four commands under "Adding a font".
 
-The lists belong to the people who made them: [UNCUT.wtf](https://uncut.wtf/), [Beautiful Web Type](https://www.beautifulwebtype.com/) by Chad Mazzola, and [Libre fonts by womxn](https://www.design-research.be/by-womxn/) by Loraine Furter.
+The lists belong to the people who made them: [UNCUT.wtf](https://uncut.wtf/), [Beautiful Web Type](https://www.beautifulwebtype.com/) by Chad Mazzola, [Libre fonts by womxn](https://www.design-research.be/by-womxn/) by Loraine Furter, the [Bye Bye Binary typotheque](https://typotheque.genderfluid.space/), [Fontshare](https://www.fontshare.com/) by Indian Type Foundry, [Fontain](https://fontain.org/) by LAFKON, and [Raph Levien](https://levien.com/type/myfonts/ofl.html).
+
+## Fonts that stay on this machine
+
+```sh
+python3 local.py && ./install.sh
+```
+
+Downloads into `Local/`, which git ignores: every face in the Bye Bye Binary typotheque (many under [CUTE](https://typotheque.genderfluid.space/fr/licences), which asks for credit, the complete folder and a donation in line with your means), and the Fontshare faces I said yes to that are under the ITF Free Font License. Both let me use them; neither makes them mine to republish. Run it on each computer.
 
 ## Adding a font
 

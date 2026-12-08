@@ -69,7 +69,7 @@ def gitlab(path):
 # recognises (none-found), read the likely files ourselves. Raw file hosts
 # don't count against any API limit.
 LICENSE_FILES = ("OFL.txt", "OFL.md", "LICENSE", "LICENSE.txt", "LICENSE.md", "LICENCE",
-                 "LICENCE.txt", "License.txt", "COPYING", "COPYING.txt", "OFL-1.1.txt")
+                 "LICENCE.txt", "License.txt", "COPYING", "COPYING.txt", "OFL-1.1.txt", "Open Font License.markdown")
 
 from licenses import classify
 

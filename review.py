@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Yes, no or maybe to each face from other people's lists (see lists.py).
+"""Wjould you use it? Yes, no or maybe to each face from other people's lists (see lists.py).
 
   python3 review.py          opens http://localhost:8765
   python3 review.py 9000     another port
 
 Answers go to lists/decisions.json. build_manifest.py adds every "yes" to
-fonts.toml and takes out every "no" (a "maybe" changes nothing); verify.py and fetch.py take it from there.
+fonts.toml and takes out every "no" (a "maybe" changes nothing).
+A "source" is a place with many faces, not one face; those are collected in
+lists/sources.md. verify.py and fetch.py take the rest from there.
 Everything is asked about, the faces already in the library included: the
 question is whether I'd really use it. Runs only on this machine.
 """
@@ -21,6 +23,7 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 FILES = {
     "/": (ROOT / "review/index.html", "text/html; charset=utf-8"),
     "/kit.css": (ROOT / "review/kit.css", "text/css"),
+    "/favicon.svg": (ROOT / "review/favicon.svg", "image/svg+xml"),
     "/basteleur.otf": (next((ROOT / "Families/Basteleur").rglob("*Bold*.otf"), None), "font/otf"),
 }
 
@@ -84,6 +87,9 @@ def faces():
         # what was measured from files beats what a list says about them
         face["styles"] = ((face["owned"] and measured.get("family:" + face["key"]))
                           or measured.get(face["upstream"]) or face.get("styles"))
+        cuts = (face["styles"] or {}).get("cuts")
+        if not face["specimen"] and cuts:      # any file styles.py found will do
+            face["specimen"] = min(cuts, key=lambda c: abs(c.get("weight", 400) - 400))["url"]
         face["decided"] = next((said[k]["choice"] for k in [face["key"], *face["aka"]] if k in said), None)
     return list(out.values())
 
@@ -100,6 +106,11 @@ def decide(key, choice, name=""):
     tmp = DECISIONS.with_suffix(".tmp")
     tmp.write_text(json.dumps(d, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
     tmp.replace(DECISIONS)
+    places = sorted((v for v in d.values() if v["choice"] == "source"), key=lambda v: v["name"].lower())
+    link = lambda v: f"- [{v['name'].replace('[', '(').replace(']', ')')}](<{v['upstream']}>)\n"
+    (LISTS / "sources.md").write_text(
+        "# Places to find more\n\nMarked \"Source\" in review.py, which writes this file.\n\n"
+        + "".join(map(link, places)))
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -143,7 +154,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(b"", status=403)
         try:
             d = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
-            if d["choice"] not in ("yes", "no", "maybe", None):
+            if d["choice"] not in ("yes", "no", "maybe", "source", None):
                 raise ValueError
             decide(d["key"], d["choice"], str(d.get("name", "")))
         except (ValueError, KeyError, StopIteration):

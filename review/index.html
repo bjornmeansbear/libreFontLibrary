@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Would you use it? — libreFontLibrary</title>
+<title>Wjould you use it?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/kit.css">
 <style>
   @font-face { font-family: Basteleur; src: url("/basteleur.otf"); font-weight: 700; }
@@ -77,6 +78,7 @@
   .yes { background: var(--wjerk-navy); }
   .no { background: var(--red-7); transform: rotate(6deg); }
   .maybe { background: var(--wjerk-goldenrod); color: var(--wjerk-black); transform: rotate(-2deg); }
+  .source { background: var(--cornflower-2); color: var(--wjerk-black); transform: rotate(3deg); }
   .stamp:hover:not(:disabled) { background: var(--wjerk-black); color: var(--wjerk-white); }
   .stamp:active:not(:disabled) { background: var(--wjerk-white); color: var(--wjerk-black); }
   @media (prefers-color-scheme: dark) { .stamp { border-color: var(--color-text); } }
@@ -86,12 +88,17 @@
   .below { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.5rem; }
   .status { min-height: 1.5rem; text-align: center; margin: 0.75rem 0 0; }
   code { overflow-wrap: anywhere; }
+  footer { max-width: 90rem; margin: 4rem auto 0; display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); font-size: var(--text-sm); line-height: var(--leading-sm); }
+  footer h2 { font-size: var(--text-sm); line-height: var(--leading-sm); margin: 0 0 0.375rem; }
+  footer p, footer ul { margin: 0 0 0.75rem; padding: 0; list-style: none; }
+  footer a { color: inherit; }
+  .basteleur { font-family: Basteleur, var(--font-sans); }
 </style>
 </head>
 <body>
 <main class="page">
   <section aria-label="Filters">
-    <h1>Would you use it?</h1>
+    <h1>Wjould you use it?</h1>
     <p id="count"></p>
     <details id="tools">
     <summary>Filters, sample text, next steps</summary>
@@ -99,6 +106,8 @@
     <select id="show">
       <option value="">Not answered yet</option>
       <option value="maybe">My maybes</option>
+      <option value="pages-no">Pages I said no to</option>
+      <option value="source">My sources</option>
     </select>
     <label for="list">List</label>
     <select id="list"><option value="">All lists</option></select>
@@ -125,6 +134,7 @@
       <button type="button" class="stamp no" id="no">No</button>
       <button type="button" class="stamp maybe" id="maybe">Maybe</button>
       <button type="button" class="stamp yes" id="yes">Yes</button>
+      <button type="button" class="stamp source" id="source" hidden>Source</button>
     </div>
     <div class="below">
       <button type="button" class="plain" id="undo" disabled>Undo</button>
@@ -132,6 +142,31 @@
     <p class="status" id="status" role="status"></p>
   </section>
 </main>
+
+<footer>
+  <div>
+    <h2>About</h2>
+    <p>Wjould you use it? is how <a href="https://kristian.bjornard.com/">Kristian Bjørnard</a> picks the free and libre typefaces that go on every machine and into the design work. A <a href="https://a.wjerk.shop/">Wjerk</a> project.</p>
+  </div>
+  <div>
+    <h2>How it’s made</h2>
+    <p>A small Python server and one page of HTML, on your own computer. The stamps are set in <span class="basteleur">Basteleur</span> (Keussel, Velvetyne), under the SIL Open Font License. Source at <a href="https://github.com/bjornmeansbear/libreFontLibrary">github.com/bjornmeansbear/libreFontLibrary</a>.</p>
+  </div>
+  <div>
+    <h2>Elsewhere</h2>
+    <ul>
+      <li><a href="https://a.wjerk.shop/works">Every Wjerk project</a></li>
+      <li><a href="https://library.wjerk.shop/">Library, the books</a></li>
+      <li><a href="https://wjavelength.wjerk.shop/">Wjavelength, the color system</a></li>
+      <li><a href="https://bjornpaedia.wjerk.shop/">Bjornpaedia, the writing</a></li>
+      <li><a href="https://www.are.na/kristian-bjornard/libretype">libretype on Are.na</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Credits</h2>
+    <p>Lists from <a href="https://uncut.wtf/">UNCUT.wtf</a>, <a href="https://www.beautifulwebtype.com/">Beautiful Web Type</a> (Chad Mazzola), <a href="https://www.design-research.be/by-womxn/">Libre fonts by womxn</a> (Loraine Furter), the <a href="https://typotheque.genderfluid.space/">Bye Bye Binary typotheque</a>, <a href="https://www.fontshare.com/">Fontshare</a>, <a href="https://fontain.org/">Fontain</a>, <a href="https://levien.com/type/myfonts/ofl.html">Raph Levien</a>, <a href="https://fontlibrary.org/">Font Library</a>, <a href="https://www.collletttivo.it/">Collletttivo</a>, <a href="https://etceteratype.co/">Etcetera Type Co</a> and <a href="https://www.theleagueofmoveabletype.com/">The League of Moveable Type</a>. Every typeface belongs to its designers.</p>
+  </div>
+</footer>
 
 <script>
 const $ = (id) => document.getElementById(id);
@@ -217,7 +252,7 @@ async function ladder(face, box) {
 
 function build() {
   const show_ = $('show').value, list = $('list').value, category = $('category').value, want = $('range').value;
-  queue = faces.filter((f) => (show_ ? f.decided === show_ : !f.decided)
+  queue = faces.filter((f) => (show_ === 'pages-no' ? f.lead && f.decided === 'no' : show_ ? f.decided === show_ : !f.decided)
     && (!list || f.lists.some((l) => l.id === list))
     && (!category || f.category === category)
     && (!want || (want === 'not-single' ? ['wide', 'some'].includes(range(f.styles)) : range(f.styles) === want)));
@@ -239,7 +274,9 @@ function sampleText() {
 function show() {
   const face = queue[0], card = $('card');
   count();
-  $('yes').disabled = $('no').disabled = $('maybe').disabled = !face;
+  $('yes').disabled = $('no').disabled = $('maybe').disabled = $('source').disabled = !face;
+  // only a page, or one of my are.na links, can turn out to be a place with many faces
+  $('source').hidden = !face || !(face.lead || face.lists.some((l) => l.id === 'arena'));
   $('undo').disabled = !history.length;
   if (!face) {
     card.replaceChildren(el('p', { textContent: 'Nothing left to ask about here.' }));
@@ -259,7 +296,7 @@ function show() {
     tags(face.styles),
     ...(face.owned ? [el('p', { className: 'have', textContent: 'Already in your library. Yes keeps it; No takes it off the list and out of installs (files stay).' })] : []),
     ...(face.lead ? [
-      el('p', { className: 'have', textContent: 'This link is a page, not clearly one face. For a Yes, name the face; for a foundry or an article, say No or Later.' }),
+      el('p', { className: 'have', textContent: 'This link is a page, not clearly one face. For a Yes, name the face; a foundry or catalog is a Source; an article is a No.' }),
       el('label', { htmlFor: 'name', textContent: 'Face name' }),
       el('input', { id: 'name', value: face.name })] : []),
     ...(face.summary ? [el('p', { className: 'summary', textContent: face.summary })] : []),
@@ -280,7 +317,7 @@ async function specimen(face, box) {
     try {
       let use = family;
       if (face.specimen) {
-        const url = face.specimen.startsWith('/font/') ? face.specimen : web(face.specimen);
+        const url = /^\/(font|file)\//.test(face.specimen) ? face.specimen : web(face.specimen);
         document.fonts.add(await new FontFace(family, `url(${JSON.stringify(url)})`).load());
       } else {
         use = decodeURIComponent(google[1].replaceAll('+', ' '));
@@ -353,6 +390,7 @@ async function undo() {
 $('yes').onclick = () => vote('yes');
 $('no').onclick = () => vote('no');
 $('maybe').onclick = () => vote('maybe');
+$('source').onclick = () => vote('source');
 $('undo').onclick = undo;
 $('text').oninput = sampleText;
 $('show').onchange = $('list').onchange = $('category').onchange = $('range').onchange = build;

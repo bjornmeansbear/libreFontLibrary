@@ -46,6 +46,10 @@ if [ "$mode" = "--all" ] || [ ! -f "$here/install-list.txt" ]; then
 else
   grep -v '^#' "$here/install-list.txt" | sed "s#^#$here/Families/#" > "$new.list"
 fi
+# Local/ holds fonts not mine to republish; local.py fills it
+if [ -f "$here/Local/install-list.txt" ]; then
+  sed "s#^#$here/#" "$here/Local/install-list.txt" >> "$new.list"
+fi
 while IFS= read -r src; do
   name=$(basename "$src")
   if [ -e "$dest/$name" ] && ! grep -qxF "$name" "$record"; then

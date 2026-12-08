@@ -1,0 +1,195 @@
+{
+ "about": {
+  "name": "The League of Moveable Type",
+  "url": "https://www.theleagueofmoveabletype.com/"
+ },
+ "fonts": [
+  {
+   "slug": "blackout",
+   "name": "Blackout",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/blackout",
+   "upstream": "https://github.com/theleagueof/blackout",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/blackout/HEAD/Blackout%202%20AM.ttf",
+   "wordmark": ""
+  },
+  {
+   "slug": "chunk",
+   "name": "Chunk",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/chunk",
+   "upstream": "https://github.com/theleagueof/chunk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/chunk/HEAD/webfonts/ChunkFive-Regular.woff2",
+   "wordmark": ""
+  },
+  {
+   "slug": "fanwood",
+   "name": "Fanwood",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/fanwood",
+   "upstream": "https://github.com/theleagueof/fanwood",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/fanwood/HEAD/Fanwood.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "goudy-bookletter-1911",
+   "name": "Goudy Bookletter 1911",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/goudy-bookletter-1911",
+   "upstream": "https://github.com/theleagueof/goudy-bookletter-1911",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/goudy-bookletter-1911/HEAD/GoudyBookletter1911.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "junction",
+   "name": "Junction",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/junction",
+   "upstream": "https://github.com/theleagueof/junction",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/junction/HEAD/Junction-regular.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "knewave",
+   "name": "Knewave",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/knewave",
+   "upstream": "https://github.com/theleagueof/knewave",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/knewave/HEAD/knewave.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "league-gothic",
+   "name": "League Gothic",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/league-gothic",
+   "upstream": "https://github.com/theleagueof/league-gothic",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "league-mono",
+   "name": "League Mono",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/league-mono",
+   "upstream": "https://github.com/theleagueof/league-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "league-script-number-one",
+   "name": "League Script Number One",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/league-script-number-one",
+   "upstream": "https://github.com/theleagueof/league-script-number-one",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/league-script-number-one/HEAD/LeagueScriptNumberOne.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "league-spartan",
+   "name": "League Spartan",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/league-spartan",
+   "upstream": "https://github.com/theleagueof/league-spartan",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/league-spartan/HEAD/fonts/webfonts/LeagueSpartan-Regular.woff2",
+   "wordmark": ""
+  },
+  {
+   "slug": "linden-hill",
+   "name": "Linden Hill",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/linden-hill",
+   "upstream": "https://github.com/theleagueof/linden-hill",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/linden-hill/HEAD/Linden%20Hill.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "orbitron",
+   "name": "Orbitron",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/orbitron",
+   "upstream": "https://github.com/theleagueof/orbitron",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/orbitron/HEAD/Orbitron%20Bold.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "ostrich-sans",
+   "name": "Ostrich Sans",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/ostrich-sans",
+   "upstream": "https://github.com/theleagueof/ostrich-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/HEAD/OstrichSansInline-Regular.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "prociono",
+   "name": "Prociono",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/prociono",
+   "upstream": "https://github.com/theleagueof/prociono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/prociono/HEAD/webfonts/Prociono-Regular-webfont.ttf",
+   "wordmark": ""
+  },
+  {
+   "slug": "raleway",
+   "name": "Raleway",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/raleway",
+   "upstream": "https://github.com/theleagueof/raleway",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "sniglet",
+   "name": "Sniglet",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/sniglet",
+   "upstream": "https://github.com/theleagueof/sniglet",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/sniglet/HEAD/Sniglet%20Regular.otf",
+   "wordmark": ""
+  },
+  {
+   "slug": "sorts-mill-goudy",
+   "name": "Sorts Mill Goudy",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/theleagueof/sorts-mill-goudy",
+   "upstream": "https://github.com/theleagueof/sorts-mill-goudy",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/theleagueof/sorts-mill-goudy/HEAD/OFLGoudyStM.otf",
+   "wordmark": ""
+  }
+ ]
+}

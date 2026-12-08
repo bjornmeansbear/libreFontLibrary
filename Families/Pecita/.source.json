@@ -1,0 +1,13 @@
+{
+ "name": "Pecita",
+ "upstream": "http://pecita.eu/police-en.php",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-08",
+ "files": [
+  "Pecita.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

@@ -1,0 +1,3797 @@
+{
+ "about": {
+  "name": "Fontshare",
+  "url": "https://www.fontshare.com/"
+ },
+ "fonts": [
+  {
+   "slug": "kihim",
+   "name": "Kihim",
+   "designer": "Rocky Malaviya",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/kihim",
+   "upstream": "https://www.fontshare.com/fonts/kihim",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/KOGNLTCKMHYTVPJIEQEW4B7BPUKAQGXM/XLAHRPYFN6ZW2PAIAUG3R33QFYFJN5QB/4TN7YRXJ3XQYLUTKR4IXYSO62CQLPOJO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/KOGNLTCKMHYTVPJIEQEW4B7BPUKAQGXM/XLAHRPYFN6ZW2PAIAUG3R33QFYFJN5QB/4TN7YRXJ3XQYLUTKR4IXYSO62CQLPOJO.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "comico",
+   "name": "Comico",
+   "designer": "Frode Helland",
+   "category": "handwritten",
+   "page": "https://www.fontshare.com/fonts/comico",
+   "upstream": "https://www.fontshare.com/fonts/comico",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/JG4NGFFWT2HJYB7L7ZXECL4KOOUIMEUO/RGWEPIOJPQ67UAWIIZDGD3UYLRP6VDWK/SC6IR6E3ASQGIEU7T7E4OJ3CQML6SVGO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/JG4NGFFWT2HJYB7L7ZXECL4KOOUIMEUO/RGWEPIOJPQ67UAWIIZDGD3UYLRP6VDWK/SC6IR6E3ASQGIEU7T7E4OJ3CQML6SVGO.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "synonym",
+   "name": "Synonym",
+   "designer": "Hugo Dumont",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/synonym",
+   "upstream": "https://www.fontshare.com/fonts/synonym",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/74H2KDWJMBALTKHNIQRGZBU5ICACXZVT/ELAHIXGEN3HHKQ7JK54VOXWQFZLLOHW2/37TO4J4G54TAREFY7PFS5VAXDGLM7BKV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/74H2KDWJMBALTKHNIQRGZBU5ICACXZVT/ELAHIXGEN3HHKQ7JK54VOXWQFZLLOHW2/37TO4J4G54TAREFY7PFS5VAXDGLM7BKV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "general-sans",
+   "name": "General Sans",
+   "designer": "Frode Helland",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/general-sans",
+   "upstream": "https://www.fontshare.com/fonts/general-sans",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/LHQJ5KSAL7VGAEIDSTEXCCOIUKFLT2I6/GW57XUEG4ZBVMLZZTQZTGYPROITRRQ5W/JA3IZUEMJ2J6WWT2OQVJOAWDXO3YL4YG.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LHQJ5KSAL7VGAEIDSTEXCCOIUKFLT2I6/GW57XUEG4ZBVMLZZTQZTGYPROITRRQ5W/JA3IZUEMJ2J6WWT2OQVJOAWDXO3YL4YG.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "gambetta",
+   "name": "Gambetta",
+   "designer": "Paul Troppmar",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/gambetta",
+   "upstream": "https://www.fontshare.com/fonts/gambetta",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/KF6223JOZFTD7NR7IMVECSOT3R43BE2B/TQPO7YGAI6O7DJGTUUZNDSZCZ45HM7AA/5ZRASRUCHEY46ZB6T6A2OKXSW5JB4C5M.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     },
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/KF6223JOZFTD7NR7IMVECSOT3R43BE2B/TQPO7YGAI6O7DJGTUUZNDSZCZ45HM7AA/5ZRASRUCHEY46ZB6T6A2OKXSW5JB4C5M.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "gambarino",
+   "name": "Gambarino",
+   "designer": "Théo Guillard",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/gambarino",
+   "upstream": "https://www.fontshare.com/fonts/gambarino",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ZINX7PW4XMYISLZAZKYY4QHYYHYNPKAV/Z54IGKTR4PBLA5KTYL3IDQZHFQPJJVNZ/6KBHT5NXCZVM6GHTPKGIR6DXZLQAYIFK.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ZINX7PW4XMYISLZAZKYY4QHYYHYNPKAV/Z54IGKTR4PBLA5KTYL3IDQZHFQPJJVNZ/6KBHT5NXCZVM6GHTPKGIR6DXZLQAYIFK.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "technor",
+   "name": "Technor",
+   "designer": "Jean-Baptiste Morizot",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/technor",
+   "upstream": "https://www.fontshare.com/fonts/technor",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/H24CDKHEVFT7VMEKEAMBO4CDKYCYCADH/5GC5PFP4RRVV5U2J36ZYOZGV6AWWHIMD/YFYSWSSMGACJCYW3MMXEH33GQBMRFKTE.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/H24CDKHEVFT7VMEKEAMBO4CDKYCYCADH/5GC5PFP4RRVV5U2J36ZYOZGV6AWWHIMD/YFYSWSSMGACJCYW3MMXEH33GQBMRFKTE.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rowan",
+   "name": "Rowan",
+   "designer": "Inga Plönnigs",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/rowan",
+   "upstream": "https://www.fontshare.com/fonts/rowan",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NGG2G4MYJUJPAQGN7ADGDQGIAHBDZUN3/JWZWCVELXUDLILF3X5AEYPUXHWKSW6K4/2SRBZSI5NSXTSCHCB2MIF6DGXP47ROZM.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NGG2G4MYJUJPAQGN7ADGDQGIAHBDZUN3/JWZWCVELXUDLILF3X5AEYPUXHWKSW6K4/2SRBZSI5NSXTSCHCB2MIF6DGXP47ROZM.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "sentient",
+   "name": "Sentient",
+   "designer": "Noopur Choksi",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/sentient",
+   "upstream": "https://www.fontshare.com/fonts/sentient",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NY2ZL3ZVCWEGOL6C3UVCNGYW5UU4EWVZ/E62VQS3OCYTBL5HEKIEGN3RTBX7KFK6F/NZPIPWPM74OTNMX6CKNACLBKCGJLJEBU.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     },
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NY2ZL3ZVCWEGOL6C3UVCNGYW5UU4EWVZ/E62VQS3OCYTBL5HEKIEGN3RTBX7KFK6F/NZPIPWPM74OTNMX6CKNACLBKCGJLJEBU.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "boska",
+   "name": "Boska",
+   "designer": "Barbara Bigosinska",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/boska",
+   "upstream": "https://www.fontshare.com/fonts/boska",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/F6DH4EYJFNRTNWGLTO2BPSKARPMHLGXH/SM2YVNODZS7TYVQMIAVSBXOAJTTMGFKH/4PUMKPO7UMWCY6AUSYUVMCIQCUHPZGR6.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/F6DH4EYJFNRTNWGLTO2BPSKARPMHLGXH/SM2YVNODZS7TYVQMIAVSBXOAJTTMGFKH/4PUMKPO7UMWCY6AUSYUVMCIQCUHPZGR6.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "switzer",
+   "name": "Switzer",
+   "designer": "Jérémie Hornus",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/switzer",
+   "upstream": "https://www.fontshare.com/fonts/switzer",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "tabular",
+   "name": "Tabular",
+   "designer": "Jérémie Hornus, Julie Soudanne",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/tabular",
+   "upstream": "https://www.fontshare.com/fonts/tabular",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/OZ2MYDMJN445CO6AT4NDAUGFZX6IAILE/XKP6PMSK3AM5QDL3OTICN6HI4BFFEFLN/AEZ3FTJD5DOQBVWQ2W6M2FEGGAGXF3GL.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/OZ2MYDMJN445CO6AT4NDAUGFZX6IAILE/XKP6PMSK3AM5QDL3OTICN6HI4BFFEFLN/AEZ3FTJD5DOQBVWQ2W6M2FEGGAGXF3GL.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "tanker",
+   "name": "Tanker",
+   "designer": "Ruosi Huang",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/tanker",
+   "upstream": "https://www.fontshare.com/fonts/tanker",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ATKS7EHYU4PKFTXRA4UFAHPY7XS75QMY/OYTCFLQCR7FVKK7FIO7TCJPY4YG22I3S/GKSURDSYOFIC3Y6F5SMWSENDSAB2YMKC.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ATKS7EHYU4PKFTXRA4UFAHPY7XS75QMY/OYTCFLQCR7FVKK7FIO7TCJPY4YG22I3S/GKSURDSYOFIC3Y6F5SMWSENDSAB2YMKC.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "expose",
+   "name": "Expose",
+   "designer": "Lukas Schneider",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/expose",
+   "upstream": "https://www.fontshare.com/fonts/expose",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/T2A367UCJGB6GAZ4WCL3XCCUBIMPYB77/KQQLILLRNU7AKC37AXIKYCPE3RYUAWJA/GZCWMSL56JZWKHAFJII2BVH4QQ6GBZMT.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/T2A367UCJGB6GAZ4WCL3XCCUBIMPYB77/KQQLILLRNU7AKC37AXIKYCPE3RYUAWJA/GZCWMSL56JZWKHAFJII2BVH4QQ6GBZMT.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "boxing",
+   "name": "Boxing",
+   "designer": "Ruosi Huang",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/boxing",
+   "upstream": "https://www.fontshare.com/fonts/boxing",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/3TCCMEW7OSY4MORIBO6XAVNRHGH2GCNO/M4CQ6LURAV5JJNQN553ONEN4JC5LOWC4/TBVH46IPDALW6CXZUYYWHJP7BV43WVVF.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/3TCCMEW7OSY4MORIBO6XAVNRHGH2GCNO/M4CQ6LURAV5JJNQN553ONEN4JC5LOWC4/TBVH46IPDALW6CXZUYYWHJP7BV43WVVF.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "striper",
+   "name": "Striper",
+   "designer": "Jitka Janečková",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/striper",
+   "upstream": "https://www.fontshare.com/fonts/striper",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/3PWNWRPUUTSC5E7Q6IBGLDOPGFXW4A26/WWHLMMAKXUGIHYF7AD6WYVBFUX6SSIBP/SKVWXOS7RATPO64GYZYFTJRULHWGCXTJ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/3PWNWRPUUTSC5E7Q6IBGLDOPGFXW4A26/WWHLMMAKXUGIHYF7AD6WYVBFUX6SSIBP/SKVWXOS7RATPO64GYZYFTJRULHWGCXTJ.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pilcrow-rounded",
+   "name": "Pilcrow Rounded",
+   "designer": "Satya Rajpurohit",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/pilcrow-rounded",
+   "upstream": "https://www.fontshare.com/fonts/pilcrow-rounded",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/6BPKZQONSPZRUGAYFK3OXMIMXAA6ECYA/46XRW624YURY7J4KLTCHCI2RRW425Z5X/7CQ4CLZVQJ65VIHM7WRCJLHHONFNVPQE.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/6BPKZQONSPZRUGAYFK3OXMIMXAA6ECYA/46XRW624YURY7J4KLTCHCI2RRW425Z5X/7CQ4CLZVQJ65VIHM7WRCJLHHONFNVPQE.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "melodrama",
+   "name": "Melodrama",
+   "designer": "Shaily Patel",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/melodrama",
+   "upstream": "https://www.fontshare.com/fonts/melodrama",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/LC7IMMWVM27SA7ALSOK4NI36ZAQ55VBY/FNO72OGA42HOJR66E5WCXLYW2ONKD6RY/YDIY5IEHM22WUOHX7EQUCQJQULHZUNOV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LC7IMMWVM27SA7ALSOK4NI36ZAQ55VBY/FNO72OGA42HOJR66E5WCXLYW2ONKD6RY/YDIY5IEHM22WUOHX7EQUCQJQULHZUNOV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "kohinoor-zerone",
+   "name": "Kohinoor Zerone",
+   "designer": "Satya Rajpurohit",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/kohinoor-zerone",
+   "upstream": "https://www.fontshare.com/fonts/kohinoor-zerone",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/FYTORTFNJYZ4FNJD7NT5U4ZRCAVXETBN/H7YFJAFB4LLKSA2ZYKRC3LFGCB544MJU/RLKOV6TPYE6YAESCXJJKCU6UGPO5NWQS.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "weights": [
+     100,
+     200
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/FYTORTFNJYZ4FNJD7NT5U4ZRCAVXETBN/H7YFJAFB4LLKSA2ZYKRC3LFGCB544MJU/RLKOV6TPYE6YAESCXJJKCU6UGPO5NWQS.woff2",
+      "weight": 100,
+      "italic": false,
+      "label": "One"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/XO4L453LHZTMSNUMDM7PYVUP3VT4GM4L/4EM4BB7RQTOVX4WMCXUH6R5DOI254JLC/KVWGWMDVVFLN3GN3CUDYNPV5WNWUHWWN.woff2",
+      "weight": 200,
+      "italic": false,
+      "label": "Zero"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "new-title",
+   "name": "New Title",
+   "designer": "Julie Soudanne, Jérémie Hornus",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/new-title",
+   "upstream": "https://www.fontshare.com/fonts/new-title",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/I4HE5VRMUUQT2NN3CP4EAQPABPLFBSL2/T7PW55Z4NGUO5UFYA3ICXUCXJNCKJ3CH/JSD4VOU4UFQMJWNYYTPSIJNGJF72ETZY.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/I4HE5VRMUUQT2NN3CP4EAQPABPLFBSL2/T7PW55Z4NGUO5UFYA3ICXUCXJNCKJ3CH/JSD4VOU4UFQMJWNYYTPSIJNGJF72ETZY.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "aktura",
+   "name": "Aktura",
+   "designer": "Gaetan Baehr",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/aktura",
+   "upstream": "https://www.fontshare.com/fonts/aktura",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NIVDH3M5EHMOFQLFSO44DGIVRSURZ2LO/UBHE7HWG6SMKX5EOD4TITKPDUJOMJVMC/UI4W6M6UVXNFLVDCI5G55QMMEE26RWQZ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NIVDH3M5EHMOFQLFSO44DGIVRSURZ2LO/UBHE7HWG6SMKX5EOD4TITKPDUJOMJVMC/UI4W6M6UVXNFLVDCI5G55QMMEE26RWQZ.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "alpino",
+   "name": "Alpino",
+   "designer": "Alisa Nowak, Jérémie Hornus",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/alpino",
+   "upstream": "https://www.fontshare.com/fonts/alpino",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/XOA57OZMKHW23ICYFRTJOQCQWVSMWZJN/3LCT6HEGSJDUZ6TI5CQWLMN6PA2VPOSL/45F676ZHU3B76JLFL4Y4VZQCPHNNW3ME.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/XOA57OZMKHW23ICYFRTJOQCQWVSMWZJN/3LCT6HEGSJDUZ6TI5CQWLMN6PA2VPOSL/45F676ZHU3B76JLFL4Y4VZQCPHNNW3ME.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "amulya",
+   "name": "Amulya",
+   "designer": "Joana Correia",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/amulya",
+   "upstream": "https://www.fontshare.com/fonts/amulya",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/SGMDCLGCF6C5KJ7PPZMPZ47OGSDNEYX5/BLQF5KQS5MNOFSD5I7ARO3VHH5PS6ENM/GDA35LVATL3P5RLE5WY4QBELDDIH2EAO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/SGMDCLGCF6C5KJ7PPZMPZ47OGSDNEYX5/BLQF5KQS5MNOFSD5I7ARO3VHH5PS6ENM/GDA35LVATL3P5RLE5WY4QBELDDIH2EAO.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "array",
+   "name": "Array",
+   "designer": "Frode Helland",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/array",
+   "upstream": "https://www.fontshare.com/fonts/array",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/DSANEM3KIIR7IXN4VX6EKUD4F7XOGKK2/QOLMLC5QOSGYNFXUP4ZW37PMF3TWYKN7/UVB4QMHQ4S3AW3BLSY5UCVAUUR3X3HNX.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/4QBZHM3FOPYBI67YBLLWZV6ZYIUQTKEE/RXSUFPNEA6YXGQDMHMP3OODY6UWXRJBM/C6VM2RT4EU2NNT5XZWVYHR7WOIOGM4EU.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/V53YESOWYHBUNRPDB3QFLMVKNMB6BRHT/BZTHQEU54BMF7N2Z6P3HZPM5DJ3WYKKB/HU6RK3235LIDCC3OMCBSE6JYJ4OS5FSR.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Wide"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/CASMZPM4VVUC7LKMFQX5SR6SI2NXI6WK/JAJOL32XMCA7KL72O3CN6EMCO3THGWPV/N2P4YTB27O7OQQY6FVFUL232EUHLL7SR.woff2",
+      "weight": 600,
+      "italic": false,
+      "label": "Semibold"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/DSANEM3KIIR7IXN4VX6EKUD4F7XOGKK2/QOLMLC5QOSGYNFXUP4ZW37PMF3TWYKN7/UVB4QMHQ4S3AW3BLSY5UCVAUUR3X3HNX.woff2",
+      "weight": 600,
+      "italic": false,
+      "label": "Semibold Wide"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/UPIFVAOR6LZHAYRMF2C77WE3FN5BLNEC/INIDOMS2AGMFQXDWKOC6LOTPXKPZEIHL/2RWR7WKM4ZCDU656OKUXMQXLJH4H3EJD.woff2",
+      "weight": 700,
+      "italic": false,
+      "label": "Bold"
+     },
+     {
+      "url": "https://cdn.fontshare.com/wf/ELTV7SLXR6JBBDHIXTPIUNKRTJWXENBC/IITZGLZLU6SE47TIUWFMT7V5CNTXNRU3/QDDNC5ZGCUFBHQWMPEDCBDMNMQSIVJAQ.woff2",
+      "weight": 700,
+      "italic": false,
+      "label": "Bold Wide"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "author",
+   "name": "Author",
+   "designer": "Satya Rajpurohit",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/author",
+   "upstream": "https://www.fontshare.com/fonts/author",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/QZLHF3POTW3Q4X3B52OFR36T6QNVHQFS/5FBYPSFR2SRQ6KYXCBCN3RAWZYT24FWF/U3WWVCRZ5YHQTK3ABY6QQSB4YY63S65B.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/QZLHF3POTW3Q4X3B52OFR36T6QNVHQFS/5FBYPSFR2SRQ6KYXCBCN3RAWZYT24FWF/U3WWVCRZ5YHQTK3ABY6QQSB4YY63S65B.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bespoke-sans",
+   "name": "Bespoke Sans",
+   "designer": "Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/bespoke-sans",
+   "upstream": "https://www.fontshare.com/fonts/bespoke-sans",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/LNSX4FWPO4ZL2WAJIR35URGM2OTT4J2Y/CODY2MQI2EHSLD63BY7Y4TDOPDHDZUA6/4ZLMEZZNNIQNZVM2MOIKXS6T4UJPJEPI.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LNSX4FWPO4ZL2WAJIR35URGM2OTT4J2Y/CODY2MQI2EHSLD63BY7Y4TDOPDHDZUA6/4ZLMEZZNNIQNZVM2MOIKXS6T4UJPJEPI.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bespoke-serif",
+   "name": "Bespoke Serif",
+   "designer": "Jeremie Hornus, Theo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/bespoke-serif",
+   "upstream": "https://www.fontshare.com/fonts/bespoke-serif",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/LQBL2BKOVSXOIPKVAC7Y76PA7GZ2HXBD/IQ53PCOMUF4S5V5TKVBLDGYVOV4Y73B5/QQHHDRSCXVWQMZ6WGM4VTWROGNY4EHQH.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     },
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LQBL2BKOVSXOIPKVAC7Y76PA7GZ2HXBD/IQ53PCOMUF4S5V5TKVBLDGYVOV4Y73B5/QQHHDRSCXVWQMZ6WGM4VTWROGNY4EHQH.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bespoke-slab",
+   "name": "Bespoke Slab",
+   "designer": "Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
+   "category": "slab",
+   "page": "https://www.fontshare.com/fonts/bespoke-slab",
+   "upstream": "https://www.fontshare.com/fonts/bespoke-slab",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ZSNDP4V7GHBEHAGPPCQMMX57JDIAP7VG/BGMG7RMO4HQMP7WPMFPOT6LMXKXWXROZ/AHR6HDH3A57RXGN6FFQF6JWBZFD7AFDV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ZSNDP4V7GHBEHAGPPCQMMX57JDIAP7VG/BGMG7RMO4HQMP7WPMFPOT6LMXKXWXROZ/AHR6HDH3A57RXGN6FFQF6JWBZFD7AFDV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bespoke-stencil",
+   "name": "Bespoke Stencil",
+   "designer": "Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/bespoke-stencil",
+   "upstream": "https://www.fontshare.com/fonts/bespoke-stencil",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/SGBJN5LCODUISF7YJVDBW7NR3HZJ6XIB/5LMT5ODRWCGJBK5B6B4PMXO5DAVRWIG2/2TGCB3GEX27KR3I5MN2GMKXJRLDXJX24.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/SGBJN5LCODUISF7YJVDBW7NR3HZJ6XIB/5LMT5ODRWCGJBK5B6B4PMXO5DAVRWIG2/2TGCB3GEX27KR3I5MN2GMKXJRLDXJX24.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "clash-grotesk",
+   "name": "Clash Grotesk",
+   "designer": "Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/clash-grotesk",
+   "upstream": "https://www.fontshare.com/fonts/clash-grotesk",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/5TRO2J3HJNIQODLQ4CTSMGSLAWSE5YUY/GHXENXHZCDIOE5E73364PNNASRNO3JVW/GLZTRU2GIKPV5HYT3E6HDLWOXAWPNZDV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/5TRO2J3HJNIQODLQ4CTSMGSLAWSE5YUY/GHXENXHZCDIOE5E73364PNNASRNO3JVW/GLZTRU2GIKPV5HYT3E6HDLWOXAWPNZDV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "clash-display",
+   "name": "Clash Display",
+   "designer": "Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/clash-display",
+   "upstream": "https://www.fontshare.com/fonts/clash-display",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/DK2FOA46SRWJ5HXWWU5TK4N4CMHYD236/FPEAXZZSH5L2K5MTJFRIWD2MC32IJMN3/THOOS4VOCKT7H2XEB27NQDYM2NYS4AAR.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/DK2FOA46SRWJ5HXWWU5TK4N4CMHYD236/FPEAXZZSH5L2K5MTJFRIWD2MC32IJMN3/THOOS4VOCKT7H2XEB27NQDYM2NYS4AAR.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "chubbo",
+   "name": "Chubbo",
+   "designer": "Rafał Buchner",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/chubbo",
+   "upstream": "https://www.fontshare.com/fonts/chubbo",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/CYDH6QGIDAOWJ7AKY6QLN5I2JXNGKSKI/F4SNT52W74AADFG7FUQZ7DRJTMS3YICZ/JG27AQAZC4HAXS674C4TBTZ5LZBKRKHS.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     },
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/CYDH6QGIDAOWJ7AKY6QLN5I2JXNGKSKI/F4SNT52W74AADFG7FUQZ7DRJTMS3YICZ/JG27AQAZC4HAXS674C4TBTZ5LZBKRKHS.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "chillax",
+   "name": "Chillax",
+   "designer": "Manushi Parikh",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/chillax",
+   "upstream": "https://www.fontshare.com/fonts/chillax",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ZYDQ23QUC5RIWZP2XNQDB6EQIKJAJRWI/OQWULF7QT4HTMBH6W3XY6DESOSZLWT3L/7L7IIHAKMJC3Z2MTNHMMKSRMMTKZN4OJ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ZYDQ23QUC5RIWZP2XNQDB6EQIKJAJRWI/OQWULF7QT4HTMBH6W3XY6DESOSZLWT3L/7L7IIHAKMJC3Z2MTNHMMKSRMMTKZN4OJ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "cabinet-grotesk",
+   "name": "Cabinet Grotesk",
+   "designer": "ITF",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/cabinet-grotesk",
+   "upstream": "https://www.fontshare.com/fonts/cabinet-grotesk",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/J2PZYZURCR7HNQKXCZ4VXYA3K5FFCCLT/PZSZLWHMBCE7FFGOUYDEU33FAESUMA3X/JFDL5FBAQ2WMYL3LGKSCZKAIFCS2UQ63.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     700,
+     800,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/J2PZYZURCR7HNQKXCZ4VXYA3K5FFCCLT/PZSZLWHMBCE7FFGOUYDEU33FAESUMA3X/JFDL5FBAQ2WMYL3LGKSCZKAIFCS2UQ63.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "britney",
+   "name": "Britney",
+   "designer": "Diana Ovezea & Sabina Chipară",
+   "category": "script",
+   "page": "https://www.fontshare.com/fonts/britney",
+   "upstream": "https://www.fontshare.com/fonts/britney",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/25R6FKLF7UY6Z22SOALRW5NW7Z5WSPRF/QM7SSWFOJ2HCRSTT5YYRHAJDRL6RDDT3/RXUVVC2S22C24AYN7SJ5PWSFZJGGPUKJ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     300,
+     400,
+     700,
+     1000
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/25R6FKLF7UY6Z22SOALRW5NW7Z5WSPRF/QM7SSWFOJ2HCRSTT5YYRHAJDRL6RDDT3/RXUVVC2S22C24AYN7SJ5PWSFZJGGPUKJ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bonny",
+   "name": "Bonny",
+   "designer": "Barbara Bigosinska",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/bonny",
+   "upstream": "https://www.fontshare.com/fonts/bonny",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/54SKSKI7YBD36HX6IW6MWAFAHT5YX7WD/OWFVI2CCZSAXMG2NMPCOTDTZKXM4B3PI/CASLO45BYLBMVVOVKUXUAR7GJFAN52DK.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/54SKSKI7YBD36HX6IW6MWAFAHT5YX7WD/OWFVI2CCZSAXMG2NMPCOTDTZKXM4B3PI/CASLO45BYLBMVVOVKUXUAR7GJFAN52DK.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bevellier",
+   "name": "Bevellier",
+   "designer": "Arya Purohit, Barbara Bigosinska",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/bevellier",
+   "upstream": "https://www.fontshare.com/fonts/bevellier",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/6XCZTJ7LT2M5CZJ3CKPRFVZ2FCAXYONB/BKA53YZBZXFBORJS35Y6UOYJCIQLJ4UY/HUEVQSCCUX5ETJISFTZPQCIRLJRAQVCA.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/6XCZTJ7LT2M5CZJ3CKPRFVZ2FCAXYONB/BKA53YZBZXFBORJS35Y6UOYJCIQLJ4UY/HUEVQSCCUX5ETJISFTZPQCIRLJRAQVCA.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "archivo",
+   "name": "Archivo",
+   "designer": "Omnibus-Type",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/archivo",
+   "upstream": "https://www.fontshare.com/fonts/archivo",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/5G6YRLMIWY5GPB75EI24HCVKJKMQGWLI/NP23AIQUUOOIWEESZ4D3OGFMR4MPF75J/EFQMYWHMMQMIFBBHL4HUWRDRN2DPS43B.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/5G6YRLMIWY5GPB75EI24HCVKJKMQGWLI/NP23AIQUUOOIWEESZ4D3OGFMR4MPF75J/EFQMYWHMMQMIFBBHL4HUWRDRN2DPS43B.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "anton",
+   "name": "Anton",
+   "designer": "Vernon Adams",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/anton",
+   "upstream": "https://www.fontshare.com/fonts/anton",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/TPY5PBRHOSXJ53WNSUYZQYX4FZUMAYNF/YHKM2QXXZHS7MS6DJUZXTGRXMIGWH7K5/PCXT6E5YCQO6SSVLT6UZPPGT7QKGXOUS.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/TPY5PBRHOSXJ53WNSUYZQYX4FZUMAYNF/YHKM2QXXZHS7MS6DJUZXTGRXMIGWH7K5/PCXT6E5YCQO6SSVLT6UZPPGT7QKGXOUS.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bebas-neue",
+   "name": "Bebas Neue",
+   "designer": "Ryoichi Tsunekawa, Dharma Type",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/bebas-neue",
+   "upstream": "https://www.fontshare.com/fonts/bebas-neue",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/AWXLDXTI2CYJ5SHK74YUPGPFS5S5BWLL/M6ZJD4UOFNT4DPUXGTK7T46JZ3W3QW64/2TXZKBJMJVP3NQX7K7MGJDQFMD4ZMJR7.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/AWXLDXTI2CYJ5SHK74YUPGPFS5S5BWLL/M6ZJD4UOFNT4DPUXGTK7T46JZ3W3QW64/2TXZKBJMJVP3NQX7K7MGJDQFMD4ZMJR7.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "poppins",
+   "name": "Poppins",
+   "designer": "Jonny Pinhorn, Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/poppins",
+   "upstream": "https://www.fontshare.com/fonts/poppins",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/DXWQGUHDKBI6OC6VABLBIH32VNWJYNX7/AHNAY7DQAEGE2SZPLPBG5BENKLEA34XN/KYQLPR2735WAT5CT22Y22PYHV3W52QJO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/DXWQGUHDKBI6OC6VABLBIH32VNWJYNX7/AHNAY7DQAEGE2SZPLPBG5BENKLEA34XN/KYQLPR2735WAT5CT22Y22PYHV3W52QJO.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "dancing-script",
+   "name": "Dancing Script",
+   "designer": "Impallari Type",
+   "category": "script",
+   "page": "https://www.fontshare.com/fonts/dancing-script",
+   "upstream": "https://www.fontshare.com/fonts/dancing-script",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/HWIGFNKEJSP6NQOXNXKFUJEA5HKNNVEW/GT5WCKE235OM2ZZG3YZBSI5TK6KO66RG/WADD2RACTBNKXL53WK25GI5NVSUU2XRH.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "weights": [
+     400,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/HWIGFNKEJSP6NQOXNXKFUJEA5HKNNVEW/GT5WCKE235OM2ZZG3YZBSI5TK6KO66RG/WADD2RACTBNKXL53WK25GI5NVSUU2XRH.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "beVietnam-pro",
+   "name": "Be Vietnam Pro",
+   "designer": "Lam Bao, Tony Le, Vietanh Nguyen",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/beVietnam-pro",
+   "upstream": "https://www.fontshare.com/fonts/beVietnam-pro",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/RGOYEBOQST7KH4Z7OCETB5ASH6TBTVEY/Q445IPHLMA4CNDMTGWPUGWAZVIAJQB2B/BRTM62GWHURNPAD26DQXC27Y35KZOGJN.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/RGOYEBOQST7KH4Z7OCETB5ASH6TBTVEY/Q445IPHLMA4CNDMTGWPUGWAZVIAJQB2B/BRTM62GWHURNPAD26DQXC27Y35KZOGJN.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "nunito",
+   "name": "Nunito",
+   "designer": "Vernon Adams, Cyreal, Jacques Le Bailly",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/nunito",
+   "upstream": "https://www.fontshare.com/fonts/nunito",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/MWG5DLPIH5I57R25JC3PH45EUD7YJGLS/JSIYSGYNDRAPOUG2GALR6JON5GMTOM7Z/ZCFREYKOJQIIZXKQHSQ6JHOJURBOO3IN.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 1000
+     },
+     {
+      "tag": "ital",
+      "min": 0,
+      "max": 1
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/MWG5DLPIH5I57R25JC3PH45EUD7YJGLS/JSIYSGYNDRAPOUG2GALR6JON5GMTOM7Z/ZCFREYKOJQIIZXKQHSQ6JHOJURBOO3IN.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "montserrat",
+   "name": "Montserrat",
+   "designer": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/montserrat",
+   "upstream": "https://www.fontshare.com/fonts/montserrat",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/WQEWGAOT5Y4ZIJZBMK7T5E3FXSE4KGYR/X4SXWKMX6HZVKZLTW363DK6FT6KM35TT/DPVLBFNJ4QU4LALI56JBIEBZHJEBGHQA.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/WQEWGAOT5Y4ZIJZBMK7T5E3FXSE4KGYR/X4SXWKMX6HZVKZLTW363DK6FT6KM35TT/DPVLBFNJ4QU4LALI56JBIEBZHJEBGHQA.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "manrope",
+   "name": "Manrope",
+   "designer": "Mikhail Sharanda",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/manrope",
+   "upstream": "https://www.fontshare.com/fonts/manrope",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/6KNUAYMK3PTPQA22366IWF5JUVT35NZ3/E4CLT6PE4W64IV56BHAWFRZFLHPZIXFF/DEPNXL2T77QGX4DXZAN3G53TXHO2JEFP.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/6KNUAYMK3PTPQA22366IWF5JUVT35NZ3/E4CLT6PE4W64IV56BHAWFRZFLHPZIXFF/DEPNXL2T77QGX4DXZAN3G53TXHO2JEFP.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "work-sans",
+   "name": "Work Sans",
+   "designer": "Wei Huang",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/work-sans",
+   "upstream": "https://www.fontshare.com/fonts/work-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/APGH2ENT3R6WMNMNVXOVFKRZEIJZURVT/DUV5LXFESFGRKJV77DNCVQ7KN4PFGGSI/BI5TYCUYU7I4TQ3KRRLTFF4EX6OP6EQW.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/APGH2ENT3R6WMNMNVXOVFKRZEIJZURVT/DUV5LXFESFGRKJV77DNCVQ7KN4PFGGSI/BI5TYCUYU7I4TQ3KRRLTFF4EX6OP6EQW.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "plus-jakarta-sans",
+   "name": "Plus Jakarta Sans",
+   "designer": "Tokotype",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/plus-jakarta-sans",
+   "upstream": "https://www.fontshare.com/fonts/plus-jakarta-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/U2HFRBAHB5SL53RHFEF22BIJZSJRHR2Y/LFPV5QZIFT7V5OMDNHDQPJYOQAHFUE4W/CLVUG765RK3TA3ESG2NBCJJGWFQVIBTA.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/U2HFRBAHB5SL53RHFEF22BIJZSJRHR2Y/LFPV5QZIFT7V5OMDNHDQPJYOQAHFUE4W/CLVUG765RK3TA3ESG2NBCJJGWFQVIBTA.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "spline-sans",
+   "name": "Spline Sans",
+   "designer": "Eben Sorkin, Mirko Velimirović",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/spline-sans",
+   "upstream": "https://www.fontshare.com/fonts/spline-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/46UJ33OYOF5UDCNVXP42THEXVI6VBZQL/KLC5VXCNIMPINEATFNW64JZT4QPZQ7KY/4ULUHWL3GJQTLGSFKOVG73EYRPKPYWAX.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/46UJ33OYOF5UDCNVXP42THEXVI6VBZQL/KLC5VXCNIMPINEATFNW64JZT4QPZQ7KY/4ULUHWL3GJQTLGSFKOVG73EYRPKPYWAX.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "outfit",
+   "name": "Outfit",
+   "designer": "On Brand Investments Pty Ltd, Rodrigo Fuenzalida",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/outfit",
+   "upstream": "https://www.fontshare.com/fonts/outfit",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/5CUYQY5BTX2W3ZPVRCCCLWNDFRFO4X2Q/4ZFWCKR7SZIG5QK3WRRMPJIO3T4V7P3P/MSBFVUKVELIKYOCZRGPPNF2NPYHTJ4RR.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/5CUYQY5BTX2W3ZPVRCCCLWNDFRFO4X2Q/4ZFWCKR7SZIG5QK3WRRMPJIO3T4V7P3P/MSBFVUKVELIKYOCZRGPPNF2NPYHTJ4RR.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "jet-brains-mono",
+   "name": "JetBrains Mono",
+   "designer": "JetBrains, Philipp Nurullin, Konstantin Bulenkov",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/jet-brains-mono",
+   "upstream": "https://www.fontshare.com/fonts/jet-brains-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/NETZQ54ZOKLTIGCF4PEMSPBMZ4WH6PJS/IU37JRVORJNT7W7AFXSHPFH7UV2F5ZWX/ZFWC2YLUJ7YZ5NZDUAYWIG2A6AZGG5QH.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NETZQ54ZOKLTIGCF4PEMSPBMZ4WH6PJS/IU37JRVORJNT7W7AFXSHPFH7UV2F5ZWX/ZFWC2YLUJ7YZ5NZDUAYWIG2A6AZGG5QH.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "azeret-mono",
+   "name": "Azeret Mono",
+   "designer": "Displaay, Martin Vácha, Daniel Quisek",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/azeret-mono",
+   "upstream": "https://www.fontshare.com/fonts/azeret-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/ASWSMZKQ23WEXZBVNMUWSVUMPLFQRPHW/NRSBSJV2GBSTS4NZUIGQTFNNJM2L4WXC/6Q6YTQSA7J7EBIZ4AJJG7JJSMMDPZUW6.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ASWSMZKQ23WEXZBVNMUWSVUMPLFQRPHW/NRSBSJV2GBSTS4NZUIGQTFNNJM2L4WXC/6Q6YTQSA7J7EBIZ4AJJG7JJSMMDPZUW6.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "lora",
+   "name": "Lora",
+   "designer": "Cyreal, Olga Karpushina, Alexei Vanyashin",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/lora",
+   "upstream": "https://www.fontshare.com/fonts/lora",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/BEF6HCXH6DLUZCRZAJXBTU4D2XYC4MLK/3H7JPS7OK4VC25ZPP42R3AUOM26H2ZYJ/55MSZOSZ5T47G6XFMR5RGZQWHVIRNEAO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/BEF6HCXH6DLUZCRZAJXBTU4D2XYC4MLK/3H7JPS7OK4VC25ZPP42R3AUOM26H2ZYJ/55MSZOSZ5T47G6XFMR5RGZQWHVIRNEAO.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "asap",
+   "name": "Asap",
+   "designer": "Omnibus-Type",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/asap",
+   "upstream": "https://www.fontshare.com/fonts/asap",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/OZD5HI3MQDDPXAN7ULOICPCKALHF3LHW/LWJ5OOAV7NGXICLD3AO3KELI2SILLTI3/KYMJKPCW2NZWR3MJSTUKJKW6KKLOVPMM.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/OZD5HI3MQDDPXAN7ULOICPCKALHF3LHW/LWJ5OOAV7NGXICLD3AO3KELI2SILLTI3/KYMJKPCW2NZWR3MJSTUKJKW6KKLOVPMM.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "crimson-pro",
+   "name": "Crimson Pro",
+   "designer": "Jacques Le Bailly",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/crimson-pro",
+   "upstream": "https://www.fontshare.com/fonts/crimson-pro",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/IU3LNWUV23XCPPDOQ5D7OD5Z5OGD2KPQ/XYMA3BNEXXLQACMCGS4NRIOGMBXDYKMZ/WTTO6YZCFLYWP2DLC4UARGP577AYJKZJ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/IU3LNWUV23XCPPDOQ5D7OD5Z5OGD2KPQ/XYMA3BNEXXLQACMCGS4NRIOGMBXDYKMZ/WTTO6YZCFLYWP2DLC4UARGP577AYJKZJ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "public-sans",
+   "name": "Public Sans",
+   "designer": "Pablo Impallari, Rodrigo Fuenzalida, Dan Williams, USWDS",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/public-sans",
+   "upstream": "https://www.fontshare.com/fonts/public-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/AB3W4RTJDTV2YGSHJ3RYQNITFFFTVTHJ/HMR5BYPT5TY2T3WCBIBJNUHOZ7BZTM5T/JCGGIZDCUA7N5MMORGBTNWUTQEZEM2D3.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/AB3W4RTJDTV2YGSHJ3RYQNITFFFTVTHJ/HMR5BYPT5TY2T3WCBIBJNUHOZ7BZTM5T/JCGGIZDCUA7N5MMORGBTNWUTQEZEM2D3.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "epilogue",
+   "name": "Epilogue",
+   "designer": "Tyler Finck, Etcetera Type Co",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/epilogue",
+   "upstream": "https://www.fontshare.com/fonts/epilogue",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/3LNUQ7KWGFCDTUNUIW6Z45EL24BL3VDA/TQOEDM5YHMDBV26PWK2EGHFVGTCCC2T7/PPZTQ5DYT7VMEBLVSFMYYGIYQMMSWTIM.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/3LNUQ7KWGFCDTUNUIW6Z45EL24BL3VDA/TQOEDM5YHMDBV26PWK2EGHFVGTCCC2T7/PPZTQ5DYT7VMEBLVSFMYYGIYQMMSWTIM.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "oswald",
+   "name": "Oswald",
+   "designer": "Vernon Adams, Kalapi Gajjar, Cyreal",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/oswald",
+   "upstream": "https://www.fontshare.com/fonts/oswald",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/Q7RBURUGZ5EC7OBKSK45RKXFEI6CPBRB/GNZ65FIIMPIGGEOE7ACSQQSRKZ4G7GT3/2YLAB5LRWA2GNUJL6RF4YS2GXLNGS224.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/Q7RBURUGZ5EC7OBKSK45RKXFEI6CPBRB/GNZ65FIIMPIGGEOE7ACSQQSRKZ4G7GT3/2YLAB5LRWA2GNUJL6RF4YS2GXLNGS224.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fira-sans",
+   "name": "Fira Sans",
+   "designer": "Carrois Apostrophe",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/fira-sans",
+   "upstream": "https://www.fontshare.com/fonts/fira-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/VCBB5SEBT2CHQNZ46KMJHM4EG3IVGGWB/WTEIGGGGOVAUOYC7B54LCBM5WL52DPSZ/RNOT7GQHAFP5HWLKJHSBV47W2IWTBLAM.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 1,
+      "max": 950
+     },
+     {
+      "tag": "wght",
+      "min": 1,
+      "max": 925
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/VCBB5SEBT2CHQNZ46KMJHM4EG3IVGGWB/WTEIGGGGOVAUOYC7B54LCBM5WL52DPSZ/RNOT7GQHAFP5HWLKJHSBV47W2IWTBLAM.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "familjen-grotesk",
+   "name": "Familjen Grotesk",
+   "designer": "Familjen STHLM AB",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/familjen-grotesk",
+   "upstream": "https://www.fontshare.com/fonts/familjen-grotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/NTCF4RFM2UCBDNIZSZJ2FJAYZGML7L7W/VNVZLHJOZUKZG52GQBR64UJY2WQARRH4/EUKAH7AC77WFGLRQRNT3XYBHQRJ6TEPV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NTCF4RFM2UCBDNIZSZJ2FJAYZGML7L7W/VNVZLHJOZUKZG52GQBR64UJY2WQARRH4/EUKAH7AC77WFGLRQRNT3XYBHQRJ6TEPV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "neco",
+   "name": "Neco",
+   "designer": "Jitka Janečková",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/neco",
+   "upstream": "https://www.fontshare.com/fonts/neco",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/W4GWWPAVCDYKM7JM2OHTUVUMZRSLXEYU/SOFZUBGETCOJFNGBADIRW6DMAGMZO6QP/4PASRLMP2IF6VCYT6YJSVJGFWCDQD54A.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/W4GWWPAVCDYKM7JM2OHTUVUMZRSLXEYU/SOFZUBGETCOJFNGBADIRW6DMAGMZO6QP/4PASRLMP2IF6VCYT6YJSVJGFWCDQD54A.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "nippo",
+   "name": "Nippo",
+   "designer": "Manushi Parikh",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/nippo",
+   "upstream": "https://www.fontshare.com/fonts/nippo",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/2OL4LXA5M5I356SBWVB4LAJG3QBQSZFB/FNR7KF5LLYR7Z3432OX45FC55F3P7ZUU/ETCSFVPIPXRJCW4SFAJPOJ7XY2GSEY2C.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/2OL4LXA5M5I356SBWVB4LAJG3QBQSZFB/FNR7KF5LLYR7Z3432OX45FC55F3P7ZUU/ETCSFVPIPXRJCW4SFAJPOJ7XY2GSEY2C.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "kalam",
+   "name": "Kalam",
+   "designer": "Indian Type Foundry",
+   "category": "handwritten",
+   "page": "https://www.fontshare.com/fonts/kalam",
+   "upstream": "https://www.fontshare.com/fonts/kalam",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/V7HOYBMSPODJA2Q22IUS7AEGTEU2R3M4/GJFAPRGFVJGO6R42ZFKYW33WQ5I5E2T2/3VBTUFAVIDY64JMNBV4XQGKWT6IXUV2O.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/V7HOYBMSPODJA2Q22IUS7AEGTEU2R3M4/GJFAPRGFVJGO6R42ZFKYW33WQ5I5E2T2/3VBTUFAVIDY64JMNBV4XQGKWT6IXUV2O.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "roundo",
+   "name": "Roundo",
+   "designer": "Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/roundo",
+   "upstream": "https://www.fontshare.com/fonts/roundo",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/Q27SHUILAI67FICNJF2CYV5TY5DNQNJ3/43ZQHOC6QBKEJW3PNBS6TWWZIQGW27JN/WA7OX75GZRWOZCVPMRPD4RIBFFTMCHCK.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/Q27SHUILAI67FICNJF2CYV5TY5DNQNJ3/43ZQHOC6QBKEJW3PNBS6TWWZIQGW27JN/WA7OX75GZRWOZCVPMRPD4RIBFFTMCHCK.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "erode",
+   "name": "Erode",
+   "designer": "Nikhil Ranganathan",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/erode",
+   "upstream": "https://www.fontshare.com/fonts/erode",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/YVHXIVYMTHSZF6EW66XL7QNUAFEYQBX5/CCRUQ7ASHMKXJT5SBSL4ST3ZADAZ2CZL/MOKCGU3EKYHOXP3Y5X7XQ2BPG4HCMF66.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/YVHXIVYMTHSZF6EW66XL7QNUAFEYQBX5/CCRUQ7ASHMKXJT5SBSL4ST3ZADAZ2CZL/MOKCGU3EKYHOXP3Y5X7XQ2BPG4HCMF66.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pally",
+   "name": "Pally",
+   "designer": "Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/pally",
+   "upstream": "https://www.fontshare.com/fonts/pally",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/VPAWN3GT4VFQHSY4UNTQ2DN7MTCY4SY6/BWT7ZBMMCUWVMKW5JKBRY5QM7DSRRLK7/NMGCE7TXWYRSZ7JKOU2SJCHUPXNFUZHL.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/VPAWN3GT4VFQHSY4UNTQ2DN7MTCY4SY6/BWT7ZBMMCUWVMKW5JKBRY5QM7DSRRLK7/NMGCE7TXWYRSZ7JKOU2SJCHUPXNFUZHL.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pencerio",
+   "name": "Pencerio",
+   "designer": "Manushi Parikh",
+   "category": "script",
+   "page": "https://www.fontshare.com/fonts/pencerio",
+   "upstream": "https://www.fontshare.com/fonts/pencerio",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/JHTMMCH42STA2QSQ6HJIQLXVF5XYKGE2/U7SO7OYKWR7QDMUV5H3TFNDGCROM57MD/G56XYV46EA2SFVLDSUV5YAPQZC3YE3ID.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     50
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/JHTMMCH42STA2QSQ6HJIQLXVF5XYKGE2/U7SO7OYKWR7QDMUV5H3TFNDGCROM57MD/G56XYV46EA2SFVLDSUV5YAPQZC3YE3ID.woff2",
+      "weight": 50,
+      "italic": false,
+      "label": "Hairline"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "hoover",
+   "name": "Hoover",
+   "designer": "Gaetan Baehr",
+   "category": "slab",
+   "page": "https://www.fontshare.com/fonts/hoover",
+   "upstream": "https://www.fontshare.com/fonts/hoover",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/J7KRCIBMPF52E5B3XZUHO2JXJ2TQ6R3W/TJUNOAVJC5Z6U24AM4WKFGCSQC6A43S3/ZKLPR3UFIOXUSG7L6QN67P24Y2RUPYH2.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/J7KRCIBMPF52E5B3XZUHO2JXJ2TQ6R3W/TJUNOAVJC5Z6U24AM4WKFGCSQC6A43S3/ZKLPR3UFIOXUSG7L6QN67P24Y2RUPYH2.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "panchang",
+   "name": "Panchang",
+   "designer": "Barbara Bigosinska, Hitesh Malaviya",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/panchang",
+   "upstream": "https://www.fontshare.com/fonts/panchang",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NATVPFYC4NJ2MZVSHF5VZYFWGTTPQUYX/MRQWDISFO5EKUB3Q72S4DXWYEOXNEN2I/2DYLXJJ5VPGFHZKCL4LCW4EGVHYDFG4L.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NATVPFYC4NJ2MZVSHF5VZYFWGTTPQUYX/MRQWDISFO5EKUB3Q72S4DXWYEOXNEN2I/2DYLXJJ5VPGFHZKCL4LCW4EGVHYDFG4L.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "kola",
+   "name": "Kola",
+   "designer": "Jean-Baptiste Morizot",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/kola",
+   "upstream": "https://www.fontshare.com/fonts/kola",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ZVVL6RG6PSMH6O534V2MWEFOHRYXBL6J/XHV4FSH2UVPBH3PWOMYXVOQDVZ5EQXN3/5VPG7YAKNROIGJQ6H545Q24EY5YGPGDT.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ZVVL6RG6PSMH6O534V2MWEFOHRYXBL6J/XHV4FSH2UVPBH3PWOMYXVOQDVZ5EQXN3/5VPG7YAKNROIGJQ6H545Q24EY5YGPGDT.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "excon",
+   "name": "Excon",
+   "designer": "Alisa Nowak",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/excon",
+   "upstream": "https://www.fontshare.com/fonts/excon",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/UOR3GKGGYKSXOPARPVX2LJSFIQ5PMFIP/ALZ7XEMFCRLSTJ343FMZX7JLYI4PVW5W/PWFSX23HSOTS4S5H2EZBA72ULDLBSG3V.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/UOR3GKGGYKSXOPARPVX2LJSFIQ5PMFIP/ALZ7XEMFCRLSTJ343FMZX7JLYI4PVW5W/PWFSX23HSOTS4S5H2EZBA72ULDLBSG3V.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "hind",
+   "name": "Hind",
+   "designer": "Manushi Parikh",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/hind",
+   "upstream": "https://www.fontshare.com/fonts/hind",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/VILTHPETAJHGDOYYADW5AI646YF6R2C6/546YFNFWUXQ2EHCGTQLA6CZSXUHYYQQH/FGXBKQNOVDC2MS4HXHMRT7W4FQ4JNS6Z.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/VILTHPETAJHGDOYYADW5AI646YF6R2C6/546YFNFWUXQ2EHCGTQLA6CZSXUHYYQQH/FGXBKQNOVDC2MS4HXHMRT7W4FQ4JNS6Z.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "space-grotesk",
+   "name": "Space Grotesk",
+   "designer": "Florian Karsten",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/space-grotesk",
+   "upstream": "https://www.fontshare.com/fonts/space-grotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/LLDTU5IBGILM4TSXOAMDTWNJV35KBJWC/LYWYE3G3V5JOPYD3OWV4MDZKNYGJZ4DA/XJLULP2KEJI5ZCOQKN5ZUVKPBUCWRA4C.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LLDTU5IBGILM4TSXOAMDTWNJV35KBJWC/LYWYE3G3V5JOPYD3OWV4MDZKNYGJZ4DA/XJLULP2KEJI5ZCOQKN5ZUVKPBUCWRA4C.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "sharpie",
+   "name": "Sharpie",
+   "designer": "Théo Guillard",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/sharpie",
+   "upstream": "https://www.fontshare.com/fonts/sharpie",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/P6UA4HJUDOABDHUVU4NEOSH66DCYD5ZV/SXHQ672ZCYGN3IYDZDSEU7QBPGM7STYE/WEN5JW4WV76O2NRXV3U6GFNFPXXGCTIR.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     700,
+     800,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/P6UA4HJUDOABDHUVU4NEOSH66DCYD5ZV/SXHQ672ZCYGN3IYDZDSEU7QBPGM7STYE/WEN5JW4WV76O2NRXV3U6GFNFPXXGCTIR.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "stardom",
+   "name": "Stardom",
+   "designer": "Indian Type Foundry",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/stardom",
+   "upstream": "https://www.fontshare.com/fonts/stardom",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/55LJGATMQKPK2BTD7N2IXUHALPWNZDNS/GHNSWJKY6KQGQZNHIGVGKP3PVRORBVBW/NPPNOUBFWCNOP7IJUAHBBDRSDI2ZAE7F.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/55LJGATMQKPK2BTD7N2IXUHALPWNZDNS/GHNSWJKY6KQGQZNHIGVGKP3PVRORBVBW/NPPNOUBFWCNOP7IJUAHBBDRSDI2ZAE7F.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rajdhani",
+   "name": "Rajdhani",
+   "designer": "Shiva Nallaperumal, Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/rajdhani",
+   "upstream": "https://www.fontshare.com/fonts/rajdhani",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/LPL45WV6PBQDAQO2EGRN7IZVM4US4CEM/OS4KQPSFTL45TTW6SMWZ7C2N34TMOZRQ/VQ7Y6SAXUOL2WTUJYODFU35YK2OUIKDV.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/LPL45WV6PBQDAQO2EGRN7IZVM4US4CEM/OS4KQPSFTL45TTW6SMWZ7C2N34TMOZRQ/VQ7Y6SAXUOL2WTUJYODFU35YK2OUIKDV.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "paquito",
+   "name": "Paquito",
+   "designer": "Juanjo Lopez",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/paquito",
+   "upstream": "https://www.fontshare.com/fonts/paquito",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/2NB7NET6D5XC3BZAFYG25WR77UFVXF5Y/P2URT4J3YJ7FLI6GYCBCWZCW4T4WNNPB/IXTMTFCRATT33QJPW6LKBQTKQTNA4FP3.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/2NB7NET6D5XC3BZAFYG25WR77UFVXF5Y/P2URT4J3YJ7FLI6GYCBCWZCW4T4WNNPB/IXTMTFCRATT33QJPW6LKBQTKQTNA4FP3.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "supreme",
+   "name": "Supreme",
+   "designer": "Jérémie Hornus, Ilya Naumoff",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/supreme",
+   "upstream": "https://www.fontshare.com/fonts/supreme",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/DLQ4UJISF7NR5UWCRH7SSBZSGVFYEQVB/ECAFP4IWEYQWGLRGLDAA4D47EQQC2YFW/WC57ME7FJIJNRKIFOCKR52F2X2KO67EO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/DLQ4UJISF7NR5UWCRH7SSBZSGVFYEQVB/ECAFP4IWEYQWGLRGLDAA4D47EQQC2YFW/WC57ME7FJIJNRKIFOCKR52F2X2KO67EO.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "recia",
+   "name": "Recia",
+   "designer": "Carlos de Toro",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/recia",
+   "upstream": "https://www.fontshare.com/fonts/recia",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/QBY2446VXAT2DZLD7GHWW6KRNM5ABXOT/EECPSK5XOVM4KEA67D34T7ONY32JIE4I/B65RVEVO2M5DMTKJFTCGLNK4PU3C6VAZ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     },
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/QBY2446VXAT2DZLD7GHWW6KRNM5ABXOT/EECPSK5XOVM4KEA67D34T7ONY32JIE4I/B65RVEVO2M5DMTKJFTCGLNK4PU3C6VAZ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "styro",
+   "name": "Styro",
+   "designer": "Aarya Purohit, Indian Type Foundry",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/styro",
+   "upstream": "https://www.fontshare.com/fonts/styro",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/IS7DURZH2HHMLS3HBIAW2SPXYYMQ7LQ3/LIHL2PBAHXVXYWFIY6YJF4Q7W34QGQ4N/7VJVVOZ5KBSLF6KBBXGIKDUV7RXGSM77.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/IS7DURZH2HHMLS3HBIAW2SPXYYMQ7LQ3/LIHL2PBAHXVXYWFIY6YJF4Q7W34QGQ4N/7VJVVOZ5KBSLF6KBBXGIKDUV7RXGSM77.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rosaline",
+   "name": "Rosaline",
+   "designer": "Jérémie Hornus",
+   "category": "script",
+   "page": "https://www.fontshare.com/fonts/rosaline",
+   "upstream": "https://www.fontshare.com/fonts/rosaline",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/HEBCMTNZLJDXIF7JJGHPXVQC52PHYOY3/57O2ZCYUIM6LVBBIAMBRKUEHOVUAZMVS/3O7IDHHZB6WCZLVWYOMQDQ73WV4QFLTL.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/HEBCMTNZLJDXIF7JJGHPXVQC52PHYOY3/57O2ZCYUIM6LVBBIAMBRKUEHOVUAZMVS/3O7IDHHZB6WCZLVWYOMQDQ73WV4QFLTL.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "zina",
+   "name": "Zina",
+   "designer": "Théo Guillard",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/zina",
+   "upstream": "https://www.fontshare.com/fonts/zina",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/ISV4T7NRO2A2F4YM5VCIX27QNDV66Z4B/I2MS2JTVRVRZ7CN2X6H2QU4VXFBDTBYG/EL76ZS7AY22ALJEBHCNRLQSR7UA6S5NG.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/ISV4T7NRO2A2F4YM5VCIX27QNDV66Z4B/I2MS2JTVRVRZ7CN2X6H2QU4VXFBDTBYG/EL76ZS7AY22ALJEBHCNRLQSR7UA6S5NG.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rx-100",
+   "name": "RX100",
+   "designer": "Anurag Gautam, Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/rx-100",
+   "upstream": "https://www.fontshare.com/fonts/rx-100",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/VQMHT7VGIMIEZUW7KETAG2YQ7CFBFZQG/L2XDMVV7CQ2FM3MNRLCLZCJSSCY6LMWE/UR4RC3ALHXDTOAWHCAWE2TFIL7KJW4C7.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 1,
+      "max": 1000
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/VQMHT7VGIMIEZUW7KETAG2YQ7CFBFZQG/L2XDMVV7CQ2FM3MNRLCLZCJSSCY6LMWE/UR4RC3ALHXDTOAWHCAWE2TFIL7KJW4C7.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pramukh-rounded",
+   "name": "Pramukh Rounded",
+   "designer": "Aarya Purohit, Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/pramukh-rounded",
+   "upstream": "https://www.fontshare.com/fonts/pramukh-rounded",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/OPIDYTH6EYNVGL2BELW7EYU7AUAEJJXB/MPMBNP35KU37QNE5WBW535JORO422O5P/6TUKYQ2VJBCER3XSWYRQW6EG4LP6YOI3.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     350,
+     400,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/OPIDYTH6EYNVGL2BELW7EYU7AUAEJJXB/MPMBNP35KU37QNE5WBW535JORO422O5P/6TUKYQ2VJBCER3XSWYRQW6EG4LP6YOI3.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "satoshi",
+   "name": "Satoshi",
+   "designer": "Deni Anggara",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/satoshi",
+   "upstream": "https://www.fontshare.com/fonts/satoshi",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NWBQYJIM7GCZ5XWD7D26ARB3VDY55ZRT/K63EV2KZIGKLE7RANQ2U42S6SVHU5RJ7/X6XYTKIVDUW7GZTZPZNN4EUM5KH54KHF.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NWBQYJIM7GCZ5XWD7D26ARB3VDY55ZRT/K63EV2KZIGKLE7RANQ2U42S6SVHU5RJ7/X6XYTKIVDUW7GZTZPZNN4EUM5KH54KHF.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "ranade",
+   "name": "Ranade",
+   "designer": "Easha Ranade, Indian Type Foundry",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/ranade",
+   "upstream": "https://www.fontshare.com/fonts/ranade",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/4I3GQ5RKI7INEN77JLE5K6MUGH3Q6XBQ/OE2GKODT24OQXFQ3ANDXIPBDXBQU4CTJ/4ISE7PRDMUTRGIOEEJAQ6FWTTIGY35CA.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/4I3GQ5RKI7INEN77JLE5K6MUGH3Q6XBQ/OE2GKODT24OQXFQ3ANDXIPBDXBQU4CTJ/4ISE7PRDMUTRGIOEEJAQ6FWTTIGY35CA.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "trench-slab",
+   "name": "Trench Slab",
+   "designer": "Shiva Nallaperumal",
+   "category": "slab",
+   "page": "https://www.fontshare.com/fonts/trench-slab",
+   "upstream": "https://www.fontshare.com/fonts/trench-slab",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/NLTD6GPFQIHZT4OKMI3BSQ65POL5E2B7/22NSVK45WEXVTNWMRGTCXNUO4QLSJQH3/Z5KMEJFJ7WVELS7SZHRM6WQ4OTJXE7FU.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NLTD6GPFQIHZT4OKMI3BSQ65POL5E2B7/22NSVK45WEXVTNWMRGTCXNUO4QLSJQH3/Z5KMEJFJ7WVELS7SZHRM6WQ4OTJXE7FU.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "plein",
+   "name": "Plein",
+   "designer": "Inga Plönnigs",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/plein",
+   "upstream": "https://www.fontshare.com/fonts/plein",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/YRM3T6ZVFQ4V7FWSFXIRM7ZVUQ5RGQIW/DY3I525BO6MZGD2QT3NLKIL4YFZITQ6L/3PC4JVR7RF4NJSUTEXEP66H4CVZZEXS7.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     },
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/YRM3T6ZVFQ4V7FWSFXIRM7ZVUQ5RGQIW/DY3I525BO6MZGD2QT3NLKIL4YFZITQ6L/3PC4JVR7RF4NJSUTEXEP66H4CVZZEXS7.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "khand",
+   "name": "Khand",
+   "designer": "Satya Rajpurohit",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/khand",
+   "upstream": "https://www.fontshare.com/fonts/khand",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/FLM2YV6MTXO5ZDXRLVM2XTPDJTPZJNZZ/WHKEQQGBTRHGOUQK7672WX4OYOO4KCAS/TTWNHS42NLPYKV3TR6AQ4XE3V2IC7PF6.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/FLM2YV6MTXO5ZDXRLVM2XTPDJTPZJNZZ/WHKEQQGBTRHGOUQK7672WX4OYOO4KCAS/TTWNHS42NLPYKV3TR6AQ4XE3V2IC7PF6.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "zodiak",
+   "name": "Zodiak",
+   "designer": "Jérémie Hornus, Gaetan Baehr, Jean-Baptiste Morizot, Alisa Nowak, Theo Guillard",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/zodiak",
+   "upstream": "https://www.fontshare.com/fonts/zodiak",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/UDGW4K5KDO2WNP2256GU5CP7HQDVADLQ/LML445TYWQT7TRPDYZPCIVB3BJWX7NTD/2O5TXCJMYUDHI5FO6N4PXN6WNROSBHNU.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     100,
+     300,
+     400,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/UDGW4K5KDO2WNP2256GU5CP7HQDVADLQ/LML445TYWQT7TRPDYZPCIVB3BJWX7NTD/2O5TXCJMYUDHI5FO6N4PXN6WNROSBHNU.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "segment",
+   "name": "Segment",
+   "designer": "Frode Helland",
+   "category": "display",
+   "page": "https://www.fontshare.com/fonts/segment",
+   "upstream": "https://www.fontshare.com/fonts/segment",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/VZF4NDVQCSRS7EZER7OOWF4WF2ELJH3U/ISIH5XZT5TGQI5UT6U7JDNNKRM6ZQU3X/PUEYM6L6KPQBGIMX4UCVI5GTMQ6PFHBC.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "italic": false,
+    "variable": false,
+    "axes": [],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/VZF4NDVQCSRS7EZER7OOWF4WF2ELJH3U/ISIH5XZT5TGQI5UT6U7JDNNKRM6ZQU3X/PUEYM6L6KPQBGIMX4UCVI5GTMQ6PFHBC.woff2",
+      "weight": 400,
+      "italic": false,
+      "label": "Regular"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "telma",
+   "name": "Telma",
+   "designer": "Jitka Janečková",
+   "category": "script",
+   "page": "https://www.fontshare.com/fonts/telma",
+   "upstream": "https://www.fontshare.com/fonts/telma",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/GMHGAMYL5VZYA5V7XUTJGL77BHKDBAYQ/NCXVCTCUYCZRYPE4SD3IPCVP53PMS3Q3/6FBVCBUYFJVD6I3VBRVUV4UG7C2LEGQ2.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/GMHGAMYL5VZYA5V7XUTJGL77BHKDBAYQ/NCXVCTCUYCZRYPE4SD3IPCVP53PMS3Q3/6FBVCBUYFJVD6I3VBRVUV4UG7C2LEGQ2.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "quilon",
+   "name": "Quilon",
+   "designer": "Jonny Pinhorn",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/quilon",
+   "upstream": "https://www.fontshare.com/fonts/quilon",
+   "license": "ITF Free Font License (not open source)",
+   "specimen": "https://cdn.fontshare.com/wf/CBLUCSKBDB5PPKORIM4PLGF3QTVE2ALT/YP6FLLGLA3E2D6W2NIUOGXI5ALUBZJO3/TZJT5S3Y6SX3HNSCN5PNHSBJWJTDPTEC.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 400,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/CBLUCSKBDB5PPKORIM4PLGF3QTVE2ALT/YP6FLLGLA3E2D6W2NIUOGXI5ALUBZJO3/TZJT5S3Y6SX3HNSCN5PNHSBJWJTDPTEC.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "red-hat-display",
+   "name": "Red Hat Display",
+   "designer": "MCKL, Jeremy Mickel",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/red-hat-display",
+   "upstream": "https://www.fontshare.com/fonts/red-hat-display",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/NFPFQM42FVUFGDBDPO6ZIVUCKOWCFAW4/GECSITZOKLEXZOL3FFSWGXE7YIIGDOA4/BVKASQ6Z3WBHIIKNAJZJLKRYSR272UVY.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 900
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/NFPFQM42FVUFGDBDPO6ZIVUCKOWCFAW4/GECSITZOKLEXZOL3FFSWGXE7YIIGDOA4/BVKASQ6Z3WBHIIKNAJZJLKRYSR272UVY.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "sora",
+   "name": "Sora",
+   "designer": "Jonathan Barnbrook, Julián Moncada",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/sora",
+   "upstream": "https://www.fontshare.com/fonts/sora",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/5SAXTJYI4XD3Z66CFW6G5LR33KVGTM5T/GQBBAK2REMCX3BW6VDN5D3U64P37QBSQ/QWRDVCJAP7EYML2HV4WVCQBCG3PHZVDO.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 100,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/5SAXTJYI4XD3Z66CFW6G5LR33KVGTM5T/GQBBAK2REMCX3BW6VDN5D3U64P37QBSQ/QWRDVCJAP7EYML2HV4WVCQBCG3PHZVDO.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "literata",
+   "name": "Literata",
+   "designer": "TypeTogether",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/literata",
+   "upstream": "https://www.fontshare.com/fonts/literata",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/KN664EMG3NVEZG3VBPPRZPN5AQAGCY5X/MSM7FVKIBWW3Q6X65E2YJQPFW5MJY5WY/7EBS3IMYIOXQAIQHH3MHB5O6IEHHGXBJ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 200,
+      "max": 900
+     },
+     {
+      "tag": "opsz",
+      "min": 7,
+      "max": 72
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/KN664EMG3NVEZG3VBPPRZPN5AQAGCY5X/MSM7FVKIBWW3Q6X65E2YJQPFW5MJY5WY/7EBS3IMYIOXQAIQHH3MHB5O6IEHHGXBJ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "merriweather-sans",
+   "name": "Merriweather Sans",
+   "designer": "Eben Sorkin, Sorkin Type",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/merriweather-sans",
+   "upstream": "https://www.fontshare.com/fonts/merriweather-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/TPW66ES5D6RXKCS6YWMRCZXVLERPD4JW/CHAJLGK7LD2HAJSZSNPPP54KGEUEYM22/QGTV6QEC5XWWXGUZFRS5VZU2LQHL4JUQ.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "italic": true,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 800
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/TPW66ES5D6RXKCS6YWMRCZXVLERPD4JW/CHAJLGK7LD2HAJSZSNPPP54KGEUEYM22/QGTV6QEC5XWWXGUZFRS5VZU2LQHL4JUQ.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "quicksand",
+   "name": "Quicksand",
+   "designer": "Andrew Paglinawan",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/quicksand",
+   "upstream": "https://www.fontshare.com/fonts/quicksand",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/BBVAX7OTPFRMIOLSO4PZPCHLTHP6Y7WU/OHTPBEHELQD5DF5CULWIKWORPQITPVMM/4IKW5BCXU3R7VT3W3VIHM7G3RQQNRSEB.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/BBVAX7OTPFRMIOLSO4PZPCHLTHP6Y7WU/OHTPBEHELQD5DF5CULWIKWORPQITPVMM/4IKW5BCXU3R7VT3W3VIHM7G3RQQNRSEB.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "teko",
+   "name": "Teko",
+   "designer": "Manushi Parikh",
+   "category": "sans",
+   "page": "https://www.fontshare.com/fonts/teko",
+   "upstream": "https://www.fontshare.com/fonts/teko",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/2A6FF6RCUSZVPCOVVSUBPPQYVV6E2EPR/GFYQEM6OOSQYT5U3YTE25XEU7DUL4ZYF/PBW3NTE4FU33NCO3YICSTDME7HU5MKRD.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/2A6FF6RCUSZVPCOVVSUBPPQYVV6E2EPR/GFYQEM6OOSQYT5U3YTE25XEU7DUL4ZYF/PBW3NTE4FU33NCO3YICSTDME7HU5MKRD.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "karma",
+   "name": "Karma",
+   "designer": "Joana Correia",
+   "category": "serif",
+   "page": "https://www.fontshare.com/fonts/karma",
+   "upstream": "https://www.fontshare.com/fonts/karma",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://cdn.fontshare.com/wf/HTYOYXO7GFKZCIMFOJWHB2BGVWQP5SQD/DV4WPLCT6UMTQYDRQB6NADRNBN6CRFN3/QGYTTYANTZR3C56DT5JVXRU7NN7SYUI4.woff2",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "italic": false,
+    "variable": true,
+    "axes": [
+     {
+      "tag": "wght",
+      "min": 300,
+      "max": 700
+     }
+    ],
+    "cuts": [
+     {
+      "url": "https://cdn.fontshare.com/wf/HTYOYXO7GFKZCIMFOJWHB2BGVWQP5SQD/DV4WPLCT6UMTQYDRQB6NADRNBN6CRFN3/QGYTTYANTZR3C56DT5JVXRU7NN7SYUI4.woff2",
+      "weight": 0,
+      "italic": false,
+      "label": "Variable"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,3 +1,6 @@
+# Fonts that stay on this machine (local.py)
+Local/
+
 # Python bytecode
 __pycache__/
 

@@ -11,6 +11,9 @@ REDISTRIBUTABLE = {"OFL-1.1", "Apache-2.0", "UFL-1.0", "Bitstream-Vera", "LAL-1.
 
 def classify(text):
     t = text.upper()
+    # Bye Bye Binary's terms: shareable with conditions, but not an open license.
+    # First, so a package that also mentions the OFL isn't taken for one.
+    if "TYPOGRAPHIQUES ENGAGE" in t: return "CUTE"
     if "SIL OPEN FONT LICENSE" in t and "1.1" in t: return "OFL-1.1"
     if "APACHE LICENSE" in t and "2.0" in t: return "Apache-2.0"
     if "UBUNTU FONT LICENCE" in t: return "UFL-1.0"

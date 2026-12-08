@@ -1,0 +1,728 @@
+{
+ "about": {
+  "name": "Bye Bye Binary typotheque",
+  "url": "https://typotheque.genderfluid.space/fr"
+ },
+ "fonts": [
+  {
+   "slug": "stella-e",
+   "name": "stella·e",
+   "designer": "Grégoire Romanet, Sophie Vela, Max Lillo, Solenne Madi, Yohann Tillon, Jeanne Saliou, Blanche Le Guillou, Emmanuelle Koussoubé, Flo Parmentier, Lisa Pignon, Maïa Crozet.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/stella-e",
+   "upstream": "https://gitlab.com/bye-bye-binary/stella-e",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "fixelpont",
+   "name": "fixelPont",
+   "designer": "falk",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/fixelpont",
+   "upstream": "https://gitlab.com/bye-bye-binary/fixelpont",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "tremplin",
+   "name": "Tremplin",
+   "designer": "Benjamin Dott",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/tremplin",
+   "upstream": "https://gitlab.com/bye-bye-binary/tremplin",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ouest",
+   "name": "OUEST",
+   "designer": "Eliott Thomas",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/ouest",
+   "upstream": "https://gitlab.com/bye-bye-binary/ouest",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "let-her-go",
+   "name": "Let Her Go",
+   "designer": "atelier Corbin",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/let-her-go",
+   "upstream": "https://gitlab.com/bye-bye-binary/let-her-go",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "kryptique",
+   "name": "Kryptique",
+   "designer": "Lucie Tessier",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/kryptique",
+   "upstream": "https://gitlab.com/Santonor/kryptique",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "euskalibur",
+   "name": "Euskalibur",
+   "designer": "Jules Durand",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/euskalibur",
+   "upstream": "https://gitlab.com/bye-bye-binary/euskalibur",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "beast",
+   "name": "Beast",
+   "designer": "fonderie.download",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/beast",
+   "upstream": "https://typotheque.genderfluid.space/fr/fontes/beast",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "coxinel-le",
+   "name": "Coxinel·le",
+   "designer": "Mathis Van Hecke",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/coxinel-le",
+   "upstream": "https://gitlab.com/bye-bye-binary/coxinel-le",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ls-vg5000",
+   "name": "LS-VG5000",
+   "designer": "Justin Bihan",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/ls-vg5000",
+   "upstream": "https://gitlab.com/bye-bye-binary/ls-vg5000",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-redaction",
+   "name": "Redaction Inclusive",
+   "designer": "Marie Godefroy, Titus Kaphar, Reginald Dwayne Betts, Forest Young, Jeremy Mickel",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-redaction",
+   "upstream": "https://gitlab.com/bye-bye-binary/redaction-inclusive",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-palissandre",
+   "name": "BBB Palissandre",
+   "designer": "Eugénie Bidaut",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-palissandre",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-palissandre",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bilzig",
+   "name": "Bilzig",
+   "designer": "Jeanne Saliou",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bilzig",
+   "upstream": "https://typotheque.genderfluid.space/fr/fontes/bilzig",
+   "license": "EULA",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "enclavacadam",
+   "name": "EnclavAcadam",
+   "designer": "Hugo Amenouche, Camille Martinet et Juliette Ogier",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/enclavacadam",
+   "upstream": "https://gitlab.com/bye-bye-binary/enclavacadam",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "chaloupee",
+   "name": "Chaloupée",
+   "designer": "Anna Le Bec",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/chaloupee",
+   "upstream": "https://gitlab.com/annalebec/chaloupee",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-readme",
+   "name": "BBB ReadMe",
+   "designer": "Eugénie Bidaut, Ludi Loiseau & Clara Sambot.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-readme",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-readme",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "jurage",
+   "name": "BBB JURAge",
+   "designer": "Léna Salabert-Triby, Marouchka Payen & Sophie Vela.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/jurage",
+   "upstream": "https://gitlab.com/bye-bye-binary/jurage",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-dm-sans",
+   "name": "BBB DM Sans",
+   "designer": "Camille Circlude, Eugénie Bidaut, Mariel Nils, Bérénice Bouin",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-dm-sans",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-dm-sans",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "garabosse",
+   "name": "Garabosse",
+   "designer": "U+270D EESAB Rennes",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/garabosse",
+   "upstream": "https://gitlab.com/bye-bye-binary/garabosse",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "grandola",
+   "name": "Grândola",
+   "designer": "farf",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/grandola",
+   "upstream": "https://gitlab.com/i.am.farf/grandola",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "josafronde",
+   "name": "Josafronde",
+   "designer": "Morgane Le Ferec et Marouchka Payen",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/josafronde",
+   "upstream": "https://gitlab.com/bye-bye-binary/josafronde",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "unormative-fraktur",
+   "name": "Unormative Fraktur",
+   "designer": "Léna Salabert-Triby, Laura Conant, et Peter Wiegel",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/unormative-fraktur",
+   "upstream": "https://gitlab.com/bye-bye-binary/unormative-fraktur",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "adelphe-trouble",
+   "name": "Adelphe Trouble",
+   "designer": "Cédric Rossignol-Brunet, Eugénie Bidaut",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/adelphe-trouble",
+   "upstream": "https://gitlab.com/bye-bye-binary/adelphe",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "enby-gertrude",
+   "name": "Enby Gertrude",
+   "designer": "Valentin Chauveau et Léna Salabert-Triby",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/enby-gertrude",
+   "upstream": "https://gitlab.com/bye-bye-binary/enby-gertrude",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "b-s",
+   "name": "B.S.",
+   "designer": "Elliot Thomas",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/b-s",
+   "upstream": "https://gitlab.com/bye-bye-binary/bs",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "velvelyne",
+   "name": "Velvelyne",
+   "designer": "Mariel Nils, Manon Van der Borght et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/velvelyne",
+   "upstream": "https://gitlab.com/mariellenils/Velvelyne",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-herthey-futural",
+   "name": "BBB Herthey Futural",
+   "designer": "Clara Sambot et Laure Giletti et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-herthey-futural",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-herthey-futural",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "insolent-e",
+   "name": "Insolent·e",
+   "designer": "Marie Godefroy",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/insolent-e",
+   "upstream": "https://gitlab.com/bye-bye-binary/insolente",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-manifont-grotesk",
+   "name": "BBB Manifont Grotesk",
+   "designer": "Sophie Vela, Max Lillo et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-manifont-grotesk",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-manifont-grotesk",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-open-sans",
+   "name": "BBB Open Sans",
+   "designer": "Clara Sambot, Quentin Lamouroux, Camille Circlude et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-open-sans",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-open-sans",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-karrik",
+   "name": "BBB Karrik",
+   "designer": "Clara Sambot et Quentin Lamouroux et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-karrik",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-karrik",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "boucle-es",
+   "name": "Bouclé·es",
+   "designer": "Elliot Thomas",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/boucle-es",
+   "upstream": "https://gitlab.com/bye-bye-binary/boucle-es",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "banana",
+   "name": "Banana",
+   "designer": "Clara Bougon",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/banana",
+   "upstream": "https://gitlab.com/bye-bye-binary/banana",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "publifluor",
+   "name": "PubliFluor",
+   "designer": "Groupe de recherche Crickx",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/publifluor",
+   "upstream": "https://typotheque.genderfluid.space/fr/fontes/publifluor",
+   "license": "cc4r",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-sprat",
+   "name": "BBB Sprat",
+   "designer": "Eugénie Bidaut, Julie Patard et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-sprat",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-sprat",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "nudles",
+   "name": "Nudles",
+   "designer": "Anne-Dauphine Borione & Max Lillo",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/nudles",
+   "upstream": "https://gitlab.com/bye-bye-binary/nudles",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ouvrieres",
+   "name": "Ouvrières",
+   "designer": "Laure Azizi",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/ouvrieres",
+   "upstream": "https://gitlab.com/bye-bye-binary/ouvrieres",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "picnic",
+   "name": "PicNic",
+   "designer": "Mariel Nils",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/picnic",
+   "upstream": "https://gitlab.com/bye-bye-binary/picnic",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ductus",
+   "name": "Ductus",
+   "designer": "Amélie Dumont",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/ductus",
+   "upstream": "https://gitlab.com/ameliedumont/fonts",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "dindong",
+   "name": "DINdong",
+   "designer": "Clara Sambot",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/dindong",
+   "upstream": "https://gitlab.com/bye-bye-binary/dindong",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "crozet-te",
+   "name": "Crozet·te",
+   "designer": "Thaïs Cuny",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/crozet-te",
+   "upstream": "https://gitlab.com/bye-bye-binary/crozet-te",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "bbb-poppins-tn",
+   "name": "BBB Poppins TN",
+   "designer": "Eugénie Bidaut & Camille°Circlude et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/bbb-poppins-tn",
+   "upstream": "https://gitlab.com/bye-bye-binary/bbb-poppins-tn",
+   "license": "OFL",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "roberte",
+   "name": "Roberte",
+   "designer": "Eugénie Bidaut",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/roberte",
+   "upstream": "https://gitlab.com/Eugenie-B/roberte",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "homoneta",
+   "name": "Homoneta",
+   "designer": "Quentin Lamouroux",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/homoneta",
+   "upstream": "https://gitlab.com/bye-bye-binary/homoneta",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "baskervvol",
+   "name": "BBB Baskervvol",
+   "designer": "Bye Bye Binary et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/baskervvol",
+   "upstream": "https://gitlab.com/bye-bye-binary/baskervvol",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "amiamie",
+   "name": "Amiamie",
+   "designer": "Mirat Masson et al.",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/amiamie",
+   "upstream": "https://gitlab.com/Mirat-Masson1/Amiamie-Typeface",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "escabeau",
+   "name": "Escabeau",
+   "designer": "Max Lilllo",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/escabeau",
+   "upstream": "https://gitlab.com/maxlilllo/escabeau",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "adelphe",
+   "name": "Adelphe",
+   "designer": "Eugénie Bidaut",
+   "category": "",
+   "page": "https://typotheque.genderfluid.space/fr/fontes/adelphe",
+   "upstream": "https://gitlab.com/bye-bye-binary/adelphe",
+   "license": "CUTE",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  }
+ ]
+}

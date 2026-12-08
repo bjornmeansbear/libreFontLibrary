@@ -1,0 +1,96 @@
+{
+ "about": {
+  "name": "Etcetera Type Co",
+  "url": "https://etceteratype.co/"
+ },
+ "fonts": [
+  {
+   "slug": "anybody",
+   "name": "Anybody",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/anybody",
+   "upstream": "https://fonts.google.com/specimen/Anybody",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "epilogue",
+   "name": "Epilogue",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/epilogue",
+   "upstream": "https://fonts.google.com/specimen/Epilogue",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "gluten",
+   "name": "Gluten",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/gluten",
+   "upstream": "https://fonts.google.com/specimen/Gluten",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "grandstander",
+   "name": "Grandstander",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/grandstander",
+   "upstream": "https://fonts.google.com/specimen/Grandstander",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "imbue",
+   "name": "Imbue",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/imbue",
+   "upstream": "https://fonts.google.com/specimen/Imbue",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "sono",
+   "name": "Sono",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/sono",
+   "upstream": "https://fonts.google.com/specimen/Sono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "tourney",
+   "name": "Tourney",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/tourney",
+   "upstream": "https://fonts.google.com/specimen/Tourney",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "trispace",
+   "name": "Trispace",
+   "designer": "Tyler Finck",
+   "category": "",
+   "page": "https://etceteratype.co/pages/trispace",
+   "upstream": "https://fonts.google.com/specimen/Trispace",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": ""
+  }
+ ]
+}

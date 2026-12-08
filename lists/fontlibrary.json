@@ -1,0 +1,88 @@
+{
+ "about": {
+  "name": "Font Library",
+  "url": "https://fontlibrary.org/"
+ },
+ "fonts": [
+  {
+   "slug": "anarchist-mustache",
+   "name": "Anarchist Mustache",
+   "designer": "Loki Gwynbleidd",
+   "category": "display",
+   "page": "https://fontlibrary.org/font/anarchist-mustache/",
+   "upstream": "https://fontlibrary.org/font/anarchist-mustache/",
+   "license": "OFL (SIL Open Font License)",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "A vintage, angular and whimsical font inspired by a typeface from the 1880s.",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "the-strike-nest",
+   "name": "The Strike Nest",
+   "designer": "Loki Gwynbleidd",
+   "category": "display",
+   "page": "https://fontlibrary.org/font/the-strike-nest/",
+   "upstream": "https://fontlibrary.org/font/the-strike-nest/",
+   "license": "OFL (SIL Open Font License)",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Revival of a classic Victorian typeface - Gazelle - in an expanded and slightly distressed version",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "l-internationale",
+   "name": "L'Internationale",
+   "designer": "Loki Gwynbleidd",
+   "category": "display",
+   "page": "https://fontlibrary.org/font/l-internationale/",
+   "upstream": "https://fontlibrary.org/font/l-internationale/",
+   "license": "OFL (SIL Open Font License)",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Modern revival of a vintage script font - ornamented and very distinctive - from the 1880s.",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "crosterian",
+   "name": "Crosterian",
+   "designer": "Denis Ignatov",
+   "category": "display",
+   "page": "https://fontlibrary.org/font/crosterian/",
+   "upstream": "https://fontlibrary.org/font/crosterian/",
+   "license": "OFL (SIL Open Font License)",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Crosterian is a geometric slab serif typeface inspired by Tuscan typefaces",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "uglytypist",
+   "name": "UglyTypist",
+   "designer": "",
+   "category": "handwriting",
+   "page": "https://fontlibrary.org/font/uglytypist/",
+   "upstream": "https://fontlibrary.org/font/uglytypist/",
+   "license": "OFL (SIL Open Font License)",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "A lazy handwriting style font.",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  }
+ ]
+}

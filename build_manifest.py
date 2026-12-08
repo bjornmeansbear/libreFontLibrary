@@ -348,7 +348,11 @@ for src in sorted((ROOT / "Families").glob("*/.source.json")):
 # name them, so drop them here. Files already in Families/ are left alone.
 dropped = {norm(n) for n in DROPPED}
 if yes.exists():
-    dropped |= {norm(d["name"]) for d in json.loads(yes.read_text()).values() if d["choice"] == "no"}
+    for d in json.loads(yes.read_text()).values():
+        # a "source" is a place, not a family; keep it only if files are already here
+        folder = ROOT / "Families" / re.sub(r"[^A-Za-z0-9._-]+", "-", d["name"]).strip("-")
+        if d["choice"] == "no" or (d["choice"] == "source" and not folder.exists()):
+            dropped.add(norm(d["name"]))
 families = {k: f for k, f in families.items() if norm(f["name"]) not in dropped}
 
 # --- 6. claim this repo's files by longest matching prefix
@@ -423,6 +427,9 @@ out = [
     "",
 ]
 display_of = {}
+bbb = ROOT / "lists/bbb.json"
+cute = {norm(f["name"]) for f in json.loads(bbb.read_text())["fonts"]
+        if f["license"] == "CUTE"} if bbb.exists() else set()
 for k, f in sorted(families.items(), key=lambda kv: (not kv[1]["favourite"], kv[1]["name"].lower())):
     display = f["name"].title() if re.fullmatch(r"[a-z][a-z0-9 ]*", f["name"]) else f["name"]
     up = (f["upstream"] or "").lower()
@@ -434,6 +441,8 @@ for k, f in sorted(families.items(), key=lambda kv: (not kv[1]["favourite"], kv[
         lic = page_license[norm(f["name"])]
     if lic in open_q and f["name"] in HAND_LICENSE:
         lic = HAND_LICENSE[f["name"]]
+    if norm(f["name"]) in cute:
+        lic = "CUTE"      # so fetch.py holds it; local.py downloads these
     source = ROOT / "Families" / re.sub(r"[^A-Za-z0-9._-]+", "-", display).strip("-") / ".source.json"
     fetched = source.exists()
     if lic in open_q and fetched:     # fetch.py read the license that shipped in the download

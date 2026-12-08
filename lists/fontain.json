@@ -1,0 +1,713 @@
+{
+ "about": {
+  "name": "Fontain",
+  "url": "https://fontain.org/"
+ },
+ "fonts": [
+  {
+   "slug": "quattrocento",
+   "name": "Quattrocento",
+   "designer": "Pablo Impallari",
+   "category": "serif",
+   "page": "https://fontain.org/quattrocento/",
+   "upstream": "https://fontain.org/quattrocento/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "hkgrotesk",
+   "name": "HK Grotesk",
+   "designer": "Alfredo Marco Pradil",
+   "category": "sans-serif",
+   "page": "https://fontain.org/hkgrotesk/",
+   "upstream": "https://fontain.org/hkgrotesk/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "courier-prime",
+   "name": "Courier Prime",
+   "designer": "Alan Dague-Greene",
+   "category": "serif",
+   "page": "https://fontain.org/courier-prime/",
+   "upstream": "https://fontain.org/courier-prime/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "whois-mono",
+   "name": "Whois",
+   "designer": "Raphaël Bastide",
+   "category": "sans-serif",
+   "page": "https://fontain.org/whois-mono/",
+   "upstream": "https://fontain.org/whois-mono/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "titillium",
+   "name": "Titillium",
+   "designer": "Accademia di Belle Arti di Urbino",
+   "category": "sans-serif",
+   "page": "https://fontain.org/titillium/",
+   "upstream": "https://fontain.org/titillium/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 16,
+    "variable": false
+   }
+  },
+  {
+   "slug": "paperwork",
+   "name": "PAPERWORK",
+   "designer": "Yosuke Masaki",
+   "category": "decorative",
+   "page": "https://fontain.org/paperwork/",
+   "upstream": "https://fontain.org/paperwork/",
+   "license": "Personal or commercial use is free.",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "playfair-display",
+   "name": "Playfair Display",
+   "designer": "Claus Eggers Sørensen",
+   "category": "serif",
+   "page": "https://fontain.org/playfair-display/",
+   "upstream": "https://fontain.org/playfair-display/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "variable": false
+   }
+  },
+  {
+   "slug": "manifont-grotesk",
+   "name": "Manifont Grotesk",
+   "designer": "interstices",
+   "category": "sans-serif",
+   "page": "https://fontain.org/manifont-grotesk/",
+   "upstream": "https://fontain.org/manifont-grotesk/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   }
+  },
+  {
+   "slug": "dosis",
+   "name": "Dosis",
+   "designer": "Pablo Impallari",
+   "category": "sans-serif",
+   "page": "https://fontain.org/dosis/",
+   "upstream": "https://fontain.org/dosis/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "variable": false
+   }
+  },
+  {
+   "slug": "courier-code",
+   "name": "Courier Code",
+   "designer": "?",
+   "category": "serif",
+   "page": "https://fontain.org/courier-code/",
+   "upstream": "https://fontain.org/courier-code/",
+   "license": "Bitstream Vera License",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "autobahn",
+   "name": "Autobahn",
+   "designer": "Peter Wiegel",
+   "category": "blackletter",
+   "page": "https://fontain.org/autobahn/",
+   "upstream": "https://fontain.org/autobahn/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "roboto-mono",
+   "name": "Roboto Mono",
+   "designer": "Christian Robertson",
+   "category": "sans-serif",
+   "page": "https://fontain.org/roboto-mono/",
+   "upstream": "https://fontain.org/roboto-mono/",
+   "license": "Apache License 2.0",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 10,
+    "variable": false
+   }
+  },
+  {
+   "slug": "code-new-roman",
+   "name": "Code New Roman",
+   "designer": "Sam Radian",
+   "category": "sans-serif",
+   "page": "https://fontain.org/code-new-roman/",
+   "upstream": "https://fontain.org/code-new-roman/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "inconsolata",
+   "name": "Inconsolata",
+   "designer": "Raph Levien",
+   "category": "sans-serif",
+   "page": "https://fontain.org/inconsolata/",
+   "upstream": "https://fontain.org/inconsolata/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "lekton",
+   "name": "Lekton",
+   "designer": "Isia Urbino",
+   "category": "sans-serif",
+   "page": "https://fontain.org/lekton/",
+   "upstream": "https://fontain.org/lekton/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "fira-code",
+   "name": "Fira Code",
+   "designer": "Nikita Prokopov License: SIL Open Font License (OFL)",
+   "category": "sans-serif",
+   "page": "https://fontain.org/fira-code/",
+   "upstream": "https://fontain.org/fira-code/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "unna",
+   "name": "Unna",
+   "designer": "Jorge de Buen",
+   "category": "serif",
+   "page": "https://fontain.org/unna/",
+   "upstream": "https://fontain.org/unna/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "tgl",
+   "name": "TGL",
+   "designer": "Peter Wiegel",
+   "category": "sans-serif",
+   "page": "https://fontain.org/tgl/",
+   "upstream": "https://fontain.org/tgl/",
+   "license": "General Public License (GPL) with font exception AND SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "simple-print",
+   "name": "Simple Print",
+   "designer": "Peter Wiegel",
+   "category": "sans-serif",
+   "page": "https://fontain.org/simple-print/",
+   "upstream": "https://fontain.org/simple-print/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "rosario",
+   "name": "Rosario",
+   "designer": "Héctor Gatti",
+   "category": "sans-serif",
+   "page": "https://fontain.org/rosario/",
+   "upstream": "https://fontain.org/rosario/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "comic-neue",
+   "name": "Comic Neue",
+   "designer": "Craig Rozynski",
+   "category": "sans-serif",
+   "page": "https://fontain.org/comic-neue/",
+   "upstream": "https://fontain.org/comic-neue/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 12,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ams-euler",
+   "name": "Neo Euler",
+   "designer": "Khaled Hosny",
+   "category": "serif",
+   "page": "https://fontain.org/ams-euler/",
+   "upstream": "https://fontain.org/ams-euler/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "libre-caslon",
+   "name": "Libre Caslon Text",
+   "designer": "Pablo Impallari , Rodrigo Fuenzalida License: SIL Open Font License (OFL)",
+   "category": "serif",
+   "page": "https://fontain.org/libre-caslon/",
+   "upstream": "https://fontain.org/libre-caslon/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "pressuru",
+   "name": "Pressuru",
+   "designer": "Roman Gornitsky",
+   "category": "sans-serif",
+   "page": "https://fontain.org/pressuru/",
+   "upstream": "https://fontain.org/pressuru/",
+   "license": "You are totally free to use the typeface any way you like.",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "osifont",
+   "name": "osifont",
+   "designer": "Zefram Cochrane (hikikomori82 at gmail dot com)",
+   "category": "sans-serif",
+   "page": "https://fontain.org/osifont/",
+   "upstream": "https://fontain.org/osifont/",
+   "license": "GNU GPL licence version 3 with GPL font exception",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "source-code-pro",
+   "name": "Source Code Pro",
+   "designer": "Adobe Systems",
+   "category": "sans-serif",
+   "page": "https://fontain.org/source-code-pro/",
+   "upstream": "https://fontain.org/source-code-pro/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 7,
+    "variable": false
+   }
+  },
+  {
+   "slug": "medio",
+   "name": "Medio",
+   "designer": "Sora Sagano",
+   "category": "serif",
+   "page": "https://fontain.org/medio/",
+   "upstream": "https://fontain.org/medio/",
+   "license": "CC0 1.0 Universal",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "kaushan-script",
+   "name": "Kaushan Script",
+   "designer": "Pablo Impallari",
+   "category": "script",
+   "page": "https://fontain.org/kaushan-script/",
+   "upstream": "https://fontain.org/kaushan-script/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "arimo",
+   "name": "Arimo",
+   "designer": "Steve Matteson",
+   "category": "sans-serif",
+   "page": "https://fontain.org/arimo/",
+   "upstream": "https://fontain.org/arimo/",
+   "license": "Apache License v2.00",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "aileron",
+   "name": "Aileron",
+   "designer": "Sora Sagano",
+   "category": "sans-serif",
+   "page": "https://fontain.org/aileron/",
+   "upstream": "https://fontain.org/aileron/",
+   "license": "CC0 1.0 Universal",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 16,
+    "variable": false
+   }
+  },
+  {
+   "slug": "vegur",
+   "name": "Vegur",
+   "designer": "Sora Sagano",
+   "category": "sans-serif",
+   "page": "https://fontain.org/vegur/",
+   "upstream": "https://fontain.org/vegur/",
+   "license": "CC0 1.0 Universal",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "nimbus-sans-l",
+   "name": "Nimbus Sans L",
+   "designer": "(URW)++ ; Cyrillic glyphs added by Valek Filippov",
+   "category": "sans-serif",
+   "page": "https://fontain.org/nimbus-sans-l/",
+   "upstream": "https://fontain.org/nimbus-sans-l/",
+   "license": "General Public License (GPL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 8,
+    "variable": false
+   }
+  },
+  {
+   "slug": "dancing-script",
+   "name": "Dancing Script",
+   "designer": "Pablo Impallari",
+   "category": "script",
+   "page": "https://fontain.org/dancing-script/",
+   "upstream": "https://fontain.org/dancing-script/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "beon",
+   "name": "Beon",
+   "designer": "Bastien Sozoo",
+   "category": "sans-serif",
+   "page": "https://fontain.org/beon/",
+   "upstream": "https://fontain.org/beon/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "lilgrotesk",
+   "name": "LilGrotesk",
+   "designer": "Bastien Sozoo",
+   "category": "sans-serif",
+   "page": "https://fontain.org/lilgrotesk/",
+   "upstream": "https://fontain.org/lilgrotesk/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "junction",
+   "name": "Junction",
+   "designer": "Caroline Hadilaksono Tyler Finck",
+   "category": "sans-serif",
+   "page": "https://fontain.org/junction/",
+   "upstream": "https://fontain.org/junction/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "raleway",
+   "name": "Raleway",
+   "designer": "Matt McInerney",
+   "category": "sans-serif",
+   "page": "https://fontain.org/raleway/",
+   "upstream": "https://fontain.org/raleway/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "junicode",
+   "name": "Junicode",
+   "designer": "Peter S. Baker",
+   "category": "serif",
+   "page": "https://fontain.org/junicode/",
+   "upstream": "https://fontain.org/junicode/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "basic",
+   "name": "Basic",
+   "designer": "Eben Sorkin License: SIL Open Font License (OFL)",
+   "category": "sans-serif",
+   "page": "https://fontain.org/basic/",
+   "upstream": "https://fontain.org/basic/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "sean",
+   "name": "Sean",
+   "designer": "Simon Egli License: SIL Open Font License (OFL)",
+   "category": "sans-serif",
+   "page": "https://fontain.org/sean/",
+   "upstream": "https://fontain.org/sean/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 9,
+    "variable": false
+   }
+  },
+  {
+   "slug": "helvetia-verbundene",
+   "name": "Helvetia Verbundene",
+   "designer": "Peter Wiegel License: General Public License (GPL) with font exception AND SIL O",
+   "category": "script",
+   "page": "https://fontain.org/helvetia-verbundene/",
+   "upstream": "https://fontain.org/helvetia-verbundene/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "grobe-deutschmeister",
+   "name": "Grobe Deutschmeister",
+   "designer": "Peter Wiegel",
+   "category": "blackletter",
+   "page": "https://fontain.org/grobe-deutschmeister/",
+   "upstream": "https://fontain.org/grobe-deutschmeister/",
+   "license": "SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "victors",
+   "name": "Victor's Pixel Font",
+   "designer": "Victor Einhardt License: Creative Commons 3.0 Attribution-ShareAlike Unported",
+   "category": "pixel",
+   "page": "https://fontain.org/victors/",
+   "upstream": "https://fontain.org/victors/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "pt-serif",
+   "name": "PT Serif",
+   "designer": "PT Sans and PT Serif were designed by Alexandra Korolkova with participation of ",
+   "category": "serif",
+   "page": "https://fontain.org/pt-serif/",
+   "upstream": "https://fontain.org/pt-serif/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ocr-a",
+   "name": "OCRA",
+   "designer": "John Sauter License: TODO var flowFontSelectR = 0; var flowFontSelectL = 0; var ",
+   "category": "sans-serif",
+   "page": "https://fontain.org/ocr-a/",
+   "upstream": "https://fontain.org/ocr-a/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "standard-graf",
+   "name": "Standard Graf",
+   "designer": "Peter Wiegel",
+   "category": "blackletter",
+   "page": "https://fontain.org/standard-graf/",
+   "upstream": "https://fontain.org/standard-graf/",
+   "license": "General Public License (GPL) with font exception AND SIL Open Font License (OFL)",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "fira-sans",
+   "name": "Fira Sans",
+   "designer": "Erik Spiekermann , Ralph du Carrois , Anja Meiners , Botio Nikoltchev (Carrois T",
+   "category": "sans-serif",
+   "page": "https://fontain.org/fira-sans/",
+   "upstream": "https://fontain.org/fira-sans/",
+   "license": "",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 32,
+    "variable": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "about": {
+  "name": "Collletttivo",
+  "url": "https://www.collletttivo.it/typefaces"
+ },
+ "fonts": [
+  {
+   "slug": "borges",
+   "name": "Borges",
+   "designer": "Matteo Bertin",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/borges",
+   "upstream": "https://github.com/collletttivo/borges",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ronzino",
+   "name": "Ronzino",
+   "designer": "Luigi Gorlero, Nunzio Mazzaferro",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/ronzino",
+   "upstream": "https://github.com/collletttivo/ronzino",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "variable": false
+   }
+  },
+  {
+   "slug": "aujournuit",
+   "name": "Aujournuit",
+   "designer": "Teo Gaudet",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/aujournuit",
+   "upstream": "https://github.com/collletttivo/aujournuit",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "variable": true
+   }
+  },
+  {
+   "slug": "absans",
+   "name": "Absans",
+   "designer": "Valerio Monopoli",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/absans",
+   "upstream": "https://github.com/collletttivo/absans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "mazius-display",
+   "name": "Mazius Display",
+   "designer": "Alberto Casagrande",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/mazius-display",
+   "upstream": "https://github.com/collletttivo/mazius-display",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ribes",
+   "name": "Ribes",
+   "designer": "Luigi Gorlero",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/ribes",
+   "upstream": "https://github.com/collletttivo/ribes",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "mattone",
+   "name": "Mattone",
+   "designer": "Nunzio Mazzaferro",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/mattone",
+   "upstream": "https://github.com/collletttivo/mattone",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "coconat",
+   "name": "Coconat",
+   "designer": "Sara Lavazza",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/coconat",
+   "upstream": "https://github.com/collletttivo/coconat",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   }
+  },
+  {
+   "slug": "sinistre",
+   "name": "Sinistre",
+   "designer": "Jules Durand",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/sinistre",
+   "upstream": "https://github.com/collletttivo/sinistre",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 3,
+    "variable": true
+   }
+  },
+  {
+   "slug": "apfel-grotezk",
+   "name": "Apfel Grotezk",
+   "designer": "Luigi Gorlero",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/apfel-grotezk",
+   "upstream": "https://github.com/collletttivo/apfel-grotezk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   }
+  },
+  {
+   "slug": "ortica",
+   "name": "Ortica",
+   "designer": "Ben Bovani",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/ortica",
+   "upstream": "https://github.com/collletttivo/ortica",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   }
+  },
+  {
+   "slug": "messapia",
+   "name": "Messapia",
+   "designer": "Luca Marsano",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/messapia",
+   "upstream": "https://github.com/collletttivo/messapia",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   }
+  },
+  {
+   "slug": "halibut",
+   "name": "Halibut",
+   "designer": "Matteo Maggi",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/halibut",
+   "upstream": "https://github.com/collletttivo/halibut",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 6,
+    "variable": true
+   }
+  },
+  {
+   "slug": "sprat",
+   "name": "Sprat",
+   "designer": "Ethan Nakache",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/sprat",
+   "upstream": "https://github.com/collletttivo/sprat",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 18,
+    "variable": true
+   }
+  },
+  {
+   "slug": "sneaky-times",
+   "name": "Sneaky Times",
+   "designer": "Jules Durand",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/sneaky-times",
+   "upstream": "https://github.com/collletttivo/sneaky-times",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  },
+  {
+   "slug": "necto-mono",
+   "name": "Necto Mono",
+   "designer": "Marco Condello",
+   "category": "",
+   "page": "https://www.collletttivo.it/typefaces/necto-mono",
+   "upstream": "https://github.com/collletttivo/necto-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "wordmark": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   }
+  }
+ ]
+}
