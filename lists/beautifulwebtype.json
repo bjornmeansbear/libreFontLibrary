@@ -1,0 +1,1547 @@
+{
+ "about": {
+  "name": "Beautiful Web Type",
+  "url": "https://www.beautifulwebtype.com/"
+ },
+ "fonts": [
+  {
+   "slug": "alegreya-sans",
+   "name": "Alegreya Sans",
+   "designer": "Huerta Tipográfica",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/alegreya-sans/",
+   "upstream": "https://github.com/huertatipografica/Alegreya-Sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/alegreya-sans/AlegreyaSans-Regular.woff2",
+   "wordmark": "",
+   "summary": "Alegreya Sans brings calligraphic rhythm to a humanist sans serif, with true italics and small capitals for editorial text, captions, and headings.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "alegreya",
+   "name": "Alegreya",
+   "designer": "Huerta Tipográfica",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/alegreya/",
+   "upstream": "https://github.com/huertatipografica/Alegreya",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/alegreya/Alegreya-Regular.woff2",
+   "wordmark": "",
+   "summary": "Alegreya is a calligraphic serif by Juan Pablo del Peral for literary reading, with lively italics, small capitals, and a varied rhythm in long passages.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "allo",
+   "name": "Allo",
+   "designer": "Josh Puckett",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/allo/",
+   "upstream": "https://allo.joshpuckett.me/",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/allo/AlloVariable.woff2",
+   "wordmark": "",
+   "summary": "Allo is Josh Puckett’s rounded sans serif for screens, with adjustable roundness, optical sizing, and drawn obliques from Thin to Black.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "archivo-black",
+   "name": "Archivo Black",
+   "designer": "Omnibus-Type",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/archivo-black/",
+   "upstream": "https://github.com/Omnibus-Type/ArchivoBlack",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/archivo-black/ArchivoBlack-Regular.woff2",
+   "wordmark": "",
+   "summary": "Archivo Black is a heavy display sans serif by Omnibus-Type, with dense strokes and compact counters for posters, packaging, and prominent web headings.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "archivo",
+   "name": "Archivo",
+   "designer": "Omnibus-Type",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/archivo/",
+   "upstream": "https://github.com/Omnibus-Type/Archivo",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/archivo/Archivo-Regular.woff2",
+   "wordmark": "",
+   "summary": "Archivo is a variable sans serif rooted in American commercial gothics, combining compact proportions with a broad weight range for text and headlines.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "aujournuit",
+   "name": "Aujournuit",
+   "designer": "Teo Gaudet",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/aujournuit/",
+   "upstream": "https://github.com/collletttivo/aujournuit",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/aujournuit/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Aujournuit is a calligraphic display face by Téo Gaudet, with a variable width axis that stretches its contrasting strokes from condensed to expansive forms.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "bricolage-grotesque",
+   "name": "Bricolage Grotesque",
+   "designer": "Mathieu Triay",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/bricolage-grotesque/",
+   "upstream": "https://github.com/ateliertriay/bricolage",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/bricolage-grotesque/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Bricolage Grotesque is Mathieu Triay’s variable display sans, combining British grotesque and French lettering influences with weight, width, and optical size.",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "commissioner",
+   "name": "Commissioner",
+   "designer": "Kostas Bartsokas",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/commissioner/",
+   "upstream": "https://github.com/kosbarts/Commissioner",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/commissioner/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Commissioner is Kostas Bartsokas’s variable sans serif, with flare and volume axes that shift its terminals from restrained text forms to inscriptional display.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "commit-mono",
+   "name": "Commit Mono",
+   "designer": "Eigil Nikolajsen",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/commit-mono/",
+   "upstream": "https://github.com/eigilnikolajsen/commit-mono",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/commit-mono/CommitMono.woff2",
+   "wordmark": "",
+   "summary": "Commit Mono is Eigil Nikolajsen’s restrained coding typeface, with variable weights, italics, character alternatives, and optional spacing features for fixed-width text.",
+   "styles": {
+    "count": 6,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "cooper-hewitt",
+   "name": "Cooper Hewitt",
+   "designer": "Chester Jenkins",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/cooper-hewitt/",
+   "upstream": "https://www.cooperhewitt.org/open-source-at-cooper-hewitt/cooper-hewitt-the-typeface-by-chester-jenkins/",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/cooper-hewitt/CooperHewitt-Book.woff2",
+   "wordmark": "",
+   "summary": "Cooper Hewitt is Chester Jenkins’s geometric sans serif for the Smithsonian Design Museum, with seven weights and obliques for signage, text, and headings.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "crimson-pro",
+   "name": "Crimson Pro",
+   "designer": "Jacques Le Bailly",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/crimson-pro/",
+   "upstream": "https://github.com/Fonthausen/CrimsonPro",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/crimson-pro/CrimsonPro-Roman-VF.woff2",
+   "wordmark": "",
+   "summary": "Crimson Pro is Jacques Le Bailly’s redrawing of Crimson Text, a warm Garalde serif with cursive italics and small capitals for books and editorial reading.",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "dm-sans",
+   "name": "DM Sans",
+   "designer": "Colophon Foundry",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/dm-sans/",
+   "upstream": "https://github.com/googlefonts/dm-fonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/dm-sans/DMSans.woff2",
+   "wordmark": "",
+   "summary": "DM Sans is Colophon Foundry’s geometric sans serif for interfaces and smaller text, with variable weight, optical size, italics, and eight stylistic sets.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "dm-serif-display",
+   "name": "DM Serif Display",
+   "designer": "Colophon Foundry",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/dm-serif-display/",
+   "upstream": "https://github.com/googlefonts/dm-fonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/dm-serif-display/DMSerifDisplay-Regular.woff2",
+   "wordmark": "",
+   "summary": "DM Serif Display is a high-contrast serif by Colophon Foundry, with fine hairlines and flowing italics for editorial mastheads, posters, and web headings.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "dm-serif-text",
+   "name": "DM Serif Text",
+   "designer": "Colophon Foundry",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/dm-serif-text/",
+   "upstream": "https://github.com/googlefonts/dm-fonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/dm-serif-text/DMSerifText-Regular.woff2",
+   "wordmark": "",
+   "summary": "DM Serif Text is Colophon Foundry’s lower-contrast companion to DM Serif Display, with reinforced details and an italic for subheadings and shorter passages.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "eb-garamond",
+   "name": "EB Garamond",
+   "designer": "Georg Duffner & Octavio Pardo",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/eb-garamond/",
+   "upstream": "https://github.com/octaviopardo/EBGaramond12",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/eb-garamond/EBGaramond.woff2",
+   "wordmark": "",
+   "summary": "EB Garamond revives Garamont’s Renaissance types, with Granjon-inspired italics, small capitals, and variable weights for literary and academic publishing.",
+   "styles": {
+    "count": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "familjen-grotesk",
+   "name": "Familjen Grotesk",
+   "designer": "Familjen STHLM",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/familjen-grotesk/",
+   "upstream": "https://github.com/Familjen-Sthlm/Familjen-Grotesk",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/familjen-grotesk/FamiljenGrotesk.woff2",
+   "wordmark": "",
+   "summary": "Familjen Grotesk is a variable sans serif from Stockholm, with prominent ink traps and matching italics for interfaces, editorial headings, and identities.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "fira-code",
+   "name": "Fira Code",
+   "designer": "Nikita Prokopov",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/fira-code/",
+   "upstream": "https://github.com/tonsky/FiraCode",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/fira-code/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Fira Code is a monospaced programming font by Nikita Prokopov, with contextual code ligatures, variable weight, and stylistic alternatives for code editors.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "firago",
+   "name": "FiraGO",
+   "designer": "bBox Type",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/firago/",
+   "upstream": "https://github.com/bBoxType/FiraGO",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/firago/FiraGO-Regular.woff2",
+   "wordmark": "",
+   "summary": "FiraGO is bBox Type’s multiscript humanist sans serif, extending the Fira family for wayfinding, maps, interfaces, and multilingual technical information.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "fivo-sans-modern",
+   "name": "Fivo Sans Modern",
+   "designer": "Alex Slobzheninov",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/fivo-sans-modern/",
+   "upstream": "https://www.behance.net/gallery/54442585/FIvo-Sans-Modern-Typeface",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/fivo-sans-modern/fivosansmodern-regular.woff2",
+   "wordmark": "",
+   "summary": "Fivo Sans Modern turns deep ink traps into graphic details, with five weights and matching obliques for posters, mastheads, and expressive display typography.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "fivo-sans",
+   "name": "Fivo Sans",
+   "designer": "Alex Slobzheninov",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/fivo-sans/",
+   "upstream": "https://www.behance.net/gallery/53653425/Fivo-Sans-Free-Font-Family",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/fivo-sans/fivosans-regular.woff2",
+   "wordmark": "",
+   "summary": "Fivo Sans is Alex Slobzheninov’s Swiss-inspired neo-grotesque, with seven weights and obliques for restrained editorial layouts, posters, and interface text.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "fraunces",
+   "name": "Fraunces",
+   "designer": "Undercase Type",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/fraunces/",
+   "upstream": "https://github.com/undercasetype/Fraunces",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/fraunces/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Fraunces is Undercase Type’s variable Old Style display serif, with weight, optical size, softness, and wonk controls for expressive editorial typography.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "geist-sans",
+   "name": "Geist Sans",
+   "designer": "Vercel & Basement Studio",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/geist-sans/",
+   "upstream": "https://github.com/vercel/geist-font",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/geist-sans/Geist.woff2",
+   "wordmark": "",
+   "summary": "Geist Sans is Vercel and Basement Studio’s Swiss-inspired sans serif, with variable weights, italics, and stylistic alternatives for interfaces and headlines.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "google-sans-code",
+   "name": "Google Sans Code",
+   "designer": "Google and Universal Thirst",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/google-sans-code/",
+   "upstream": "https://github.com/googlefonts/googlesans-code",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/google-sans-code/GoogleSansCode.woff2",
+   "wordmark": "",
+   "summary": "Google Sans Code brings the rounded forms of Google Sans to a fixed-width alphabet. Its spacing axis lets the same letters take on the narrower and wider proportions of a text face.",
+   "styles": {
+    "count": 6,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "google-sans-flex",
+   "name": "Google Sans Flex",
+   "designer": "Google",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/google-sans-flex/",
+   "upstream": "https://github.com/googlefonts/googlesans-flex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/google-sans-flex/GoogleSansFlex.woff2",
+   "wordmark": "",
+   "summary": "Google Sans Flex extends Google’s geometric brand typeface with variable width, optical size, and rounded terminals for interface text and display headings.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "hubot-sans",
+   "name": "Hubot Sans",
+   "designer": "GitHub & Degarism",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/hubot-sans/",
+   "upstream": "https://github.com/github/hubot-sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/hubot-sans/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Hubot Sans is GitHub and Degarism’s geometric display family, with squared curves and variable proportions for technical branding, gaming, and bold headings.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "ia-writer-quattro",
+   "name": "iA Writer Quattro",
+   "designer": "iA",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/ia-writer-quattro/",
+   "upstream": "https://github.com/iaolo/iA-Fonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/ia-writer-quattro/iAWriterQuattroV.woff2",
+   "wordmark": "",
+   "summary": "iA Writer Quattro is a four-width writing font derived from IBM Plex, balancing the structure of monospacing with more varied spacing for drafting and revision.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "ibm-plex-mono",
+   "name": "IBM Plex Mono",
+   "designer": "Mike Abbink & Bold Monday",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/ibm-plex-mono/",
+   "upstream": "https://github.com/IBM/plex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.woff2",
+   "wordmark": "",
+   "summary": "IBM Plex Mono pairs fixed-width spacing with engineered details and cursive italics, serving code editors, terminals, technical captions, and tabular data.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "ibm-plex-sans-condensed",
+   "name": "IBM Plex Sans Condensed",
+   "designer": "Mike Abbink & Bold Monday",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/ibm-plex-sans-condensed/",
+   "upstream": "https://github.com/IBM/plex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/ibm-plex-sans-condensed/IBMPlexSansCondensed-Regular.woff2",
+   "wordmark": "",
+   "summary": "IBM Plex Sans Condensed adapts the Plex family to narrow columns, with eight weights and true italics for data tables, sidebars, captions, and compact layouts.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "ibm-plex-sans",
+   "name": "IBM Plex Sans",
+   "designer": "Mike Abbink & Bold Monday",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/ibm-plex-sans/",
+   "upstream": "https://github.com/IBM/plex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/ibm-plex-sans/IBMPlexSans-Regular.woff2",
+   "wordmark": "",
+   "summary": "IBM Plex Sans combines industrial details with humanist curves and true italics, offering eight weights for interfaces, documentation, and editorial layouts.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "ibm-plex-serif",
+   "name": "IBM Plex Serif",
+   "designer": "Mike Abbink & Bold Monday",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/ibm-plex-serif/",
+   "upstream": "https://github.com/IBM/plex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/ibm-plex-serif/IBMPlexSerif-Regular.woff2",
+   "wordmark": "",
+   "summary": "IBM Plex Serif brings the Plex family’s engineered details to a transitional serif, with true italics and small capitals for editorial and technical publishing.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "inria-sans",
+   "name": "Inria Sans",
+   "designer": "BlackFoundry",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/inria-sans/",
+   "upstream": "https://github.com/BlackFoundry/InriaFonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/inria-sans/InriaSans-Regular.woff2",
+   "wordmark": "",
+   "summary": "Inria Sans is BlackFoundry’s humanist sans serif for scientific communication, with three weights and cursive italics that coordinate with Inria Serif.",
+   "styles": {
+    "count": 3,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "inria-serif",
+   "name": "Inria Serif",
+   "designer": "BlackFoundry",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/inria-serif/",
+   "upstream": "https://github.com/BlackFoundry/InriaFonts",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/inria-serif/InriaSerif-Regular.woff2",
+   "wordmark": "",
+   "summary": "Inria Serif is BlackFoundry’s contemporary serif for scholarly and editorial text, with three weights and cursive italics that coordinate with Inria Sans.",
+   "styles": {
+    "count": 3,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "instrument-sans",
+   "name": "Instrument Sans",
+   "designer": "Rodrigo Fuenzalida",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/instrument-sans/",
+   "upstream": "https://github.com/Instrument/instrument-sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/instrument-sans/InstrumentSans.woff2",
+   "wordmark": "",
+   "summary": "Instrument Sans is a variable grotesque by Rodrigo Fuenzalida, balancing restrained forms with stylistic alternatives for interfaces and editorial layouts.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "instrument-serif",
+   "name": "Instrument Serif",
+   "designer": "Rodrigo Fuenzalida",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/instrument-serif/",
+   "upstream": "https://github.com/Instrument/instrument-serif",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/instrument-serif/InstrumentSerif-Regular.woff2",
+   "wordmark": "",
+   "summary": "Instrument Serif is Rodrigo Fuenzalida’s narrow, high-contrast display serif, with a flowing italic for editorial headlines, mastheads, and short titles.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "intel-one-mono",
+   "name": "Intel One Mono",
+   "designer": "Frere-Jones Type",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/intel-one-mono/",
+   "upstream": "https://github.com/intel/intel-one-mono",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/intel-one-mono/IntelOneMono-Regular.woff2",
+   "wordmark": "",
+   "summary": "Intel One Mono is a coding typeface shaped by feedback from low-vision developers. Deeply curled braces and tall ascenders give its fixed-width characters distinctive silhouettes.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "inter",
+   "name": "Inter",
+   "designer": "Rasmus Andersson",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/inter/",
+   "upstream": "https://fonts.google.com/specimen/Inter",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/inter/Inter-roman.var.woff2",
+   "wordmark": "",
+   "summary": "Inter is Rasmus Andersson’s variable sans serif for screens, with a tall x-height, clear figures, and character alternatives for interfaces and dense data.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "le-murmure",
+   "name": "Le Murmure",
+   "designer": "Jérémy Landes",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/le-murmure/",
+   "upstream": "https://velvetyne.fr/fonts/le-murmure/",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/le-murmure/Le_Murmure-Regular.woff2",
+   "wordmark": "",
+   "summary": "Le Murmure is Jérémy Landes’s condensed display face, with unusual proportions and alternate glyphs for exhibition identities, posters, and editorial titles.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": false
+   }
+  },
+  {
+   "slug": "libre-caslon-condensed",
+   "name": "Libre Caslon Condensed",
+   "designer": "Ertekin Erdin",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/libre-caslon-condensed/",
+   "upstream": "https://github.com/ertekinno/libre-caslon-condensed",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/libre-caslon-condensed/LibreCaslonCondensed.woff2",
+   "wordmark": "",
+   "summary": "Libre Caslon Condensed adapts Caslon’s Old Style forms to narrow proportions, with variable weight and true italics for headlines, pull quotes, and packaging.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "libre-caslon-display",
+   "name": "Libre Caslon Display",
+   "designer": "Impallari & Fuenzalida",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/libre-caslon-display/",
+   "upstream": "https://github.com/impallari/Libre-Caslon-Display",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/libre-caslon-display/LibreCaslonDisplay-Regular.woff2",
+   "wordmark": "",
+   "summary": "Libre Caslon Display is a high-contrast interpretation of Caslon’s English Old Style, with fine hairlines and sharp serifs for large editorial titles.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": false,
+    "italic": false
+   }
+  },
+  {
+   "slug": "libre-caslon-text",
+   "name": "Libre Caslon Text",
+   "designer": "Impallari & Fuenzalida",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/libre-caslon-text/",
+   "upstream": "https://github.com/impallari/Libre-Caslon-Text",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/libre-caslon-text/LibreCaslonText-Regular.woff2",
+   "wordmark": "",
+   "summary": "Libre Caslon Text is an English Old Style revival by Impallari and Fuenzalida, with sturdy details and warm proportions for books, essays, and literary pages.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "libre-franklin",
+   "name": "Libre Franklin",
+   "designer": "Impallari Type",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/libre-franklin/",
+   "upstream": "https://github.com/impallari/Libre-Franklin",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/libre-franklin/LibreFranklin-Regular.woff2",
+   "wordmark": "",
+   "summary": "Libre Franklin expands Morris Fuller Benton’s American gothic into a broad family, with nine weights and a sturdy rhythm for interfaces and editorial text.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "literata",
+   "name": "Literata",
+   "designer": "TypeTogether",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/literata/",
+   "upstream": "https://github.com/googlefonts/literata",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/literata/Literata.woff2",
+   "wordmark": "",
+   "summary": "TypeTogether drew Literata for Google Play Books. Its hallmark is a nearly upright italic, with cursive letters that stand out in a line of prose.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "lora",
+   "name": "Lora",
+   "designer": "Cyreal",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/lora/",
+   "upstream": "https://github.com/cyrealtype/Lora-Cyrillic",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/lora/Lora-VF.woff2",
+   "wordmark": "",
+   "summary": "Lora is Cyreal’s calligraphic serif, combining brushed curves, firm serifs, and lively italics for articles, reflective prose, and long-form web reading.",
+   "styles": {
+    "count": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "luperca",
+   "name": "Luperca",
+   "designer": "Ariel Martín Pérez",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/luperca/",
+   "upstream": "https://www.tunera.xyz/fonts/luperca/",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/luperca/Luperca.woff2",
+   "wordmark": "",
+   "summary": "Luperca is Ariel Martín Pérez’s all-caps display face, mixing Roman inscriptional proportions with calligraphic details and optical sizes for large titles.",
+   "styles": {
+    "count": 1,
+    "weights": [
+     400
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "merriweather",
+   "name": "Merriweather",
+   "designer": "Eben Sorkin",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/merriweather/",
+   "upstream": "https://github.com/SorkinType/Merriweather",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/merriweather/Merriweather.woff2",
+   "wordmark": "",
+   "summary": "Eben Sorkin drew Merriweather for reading on screen. Its tall lowercase and compact proportions give a narrow column of text the presence of larger type.",
+   "styles": {
+    "count": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "messapia",
+   "name": "Messapia",
+   "designer": "Luca Marsano",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/messapia/",
+   "upstream": "https://www.collletttivo.it/typefaces/messapia",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/messapia/Messapia-Regular.woff2",
+   "wordmark": "",
+   "summary": "Messapia is a display family with sharp contrasts and inscriptional details, lending a chiseled texture to posters, cultural identities, and editorial titles.",
+   "styles": {
+    "count": 2,
+    "weights": [
+     400,
+     700
+    ],
+    "variable": false,
+    "italic": false
+   }
+  },
+  {
+   "slug": "mfb-oldstyle",
+   "name": "MFB Oldstyle",
+   "designer": "Daniel Benjamin Miller",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/mfb-oldstyle/",
+   "upstream": "https://github.com/dbenjaminmiller/mfb-oldstyle",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/mfb-oldstyle/MFBOldstyle-Regular.woff2",
+   "wordmark": "",
+   "summary": "MFB Oldstyle is Daniel Benjamin Miller’s revival of Century Oldstyle, a serif for book and editorial text with small capitals and polytonic Greek.",
+   "styles": {
+    "count": 2,
+    "weights": [
+     400,
+     700
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "mioya",
+   "name": "Mioya",
+   "designer": "Sora Sagano",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/mioya/",
+   "upstream": "https://dotcolon.net/fonts/mioya/",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/mioya/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Mioya is Sora Sagano’s display serif, balancing rounded contours with sharp wedge serifs across four named weights and a variable font for editorial headings.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "mona-sans",
+   "name": "Mona Sans",
+   "designer": "GitHub & Degarism",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/mona-sans/",
+   "upstream": "https://github.com/github/mona-sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/mona-sans/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Mona Sans is GitHub and Degarism’s variable sans serif, with industrial curves and flexible proportions for interfaces, developer tools, and brand headlines.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "newsreader",
+   "name": "Newsreader",
+   "designer": "Production Type",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/newsreader/",
+   "upstream": "https://github.com/productiontype/Newsreader",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/newsreader/Newsreader.woff2",
+   "wordmark": "",
+   "summary": "Newsreader is Production Type’s variable serif for screen reading, with optical sizes, true italics, and a broad weight range for articles and editorial titles.",
+   "styles": {
+    "count": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "oswald",
+   "name": "Oswald",
+   "designer": "Vernon Adams",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/oswald/",
+   "upstream": "https://github.com/googlefonts/OswaldFont",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/oswald/Oswald-Regular.woff2",
+   "wordmark": "",
+   "summary": "Oswald reworks early American condensed gothics for screens, offering narrow proportions and variable weight for headlines, navigation, and poster typography.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": false
+   }
+  },
+  {
+   "slug": "piazzolla",
+   "name": "Piazzolla",
+   "designer": "Juan Pablo del Peral",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/piazzolla/",
+   "upstream": "https://github.com/huertatipografica/piazzolla",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/piazzolla/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Piazzolla is Juan Pablo del Peral’s variable editorial serif, with weight and optical-size axes, small capitals, and true italics for reading and display.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "playfair",
+   "name": "Playfair",
+   "designer": "Claus Eggers Sørensen",
+   "category": "display",
+   "page": "https://www.beautifulwebtype.com/playfair/",
+   "upstream": "https://github.com/clauseggers/Playfair",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/playfair/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Playfair is a transitional serif with variable weight, width, and optical size for body text and display typography.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "poppins",
+   "name": "Poppins",
+   "designer": "Indian Type Foundry",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/poppins/",
+   "upstream": "https://github.com/itfoundry/Poppins",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/poppins/Poppins-Regular.woff2",
+   "wordmark": "",
+   "summary": "Poppins is Indian Type Foundry’s geometric sans serif for Latin and Devanagari, with circular forms and a broad weight range for interfaces and branding.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "recursive",
+   "name": "Recursive",
+   "designer": "Stephen Nixon",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/recursive/",
+   "upstream": "https://github.com/arrowtype/recursive",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/recursive/Recursive.woff2",
+   "wordmark": "",
+   "summary": "Recursive combines five variable axes in one font. Its brush-drawn Casual and square-ended Linear forms span the full range from proportional text to fixed-width code.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "roboto-flex",
+   "name": "Roboto Flex",
+   "designer": "Font Bureau",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/roboto-flex/",
+   "upstream": "https://github.com/googlefonts/roboto-flex",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/roboto-flex/RobotoFlex.woff2",
+   "wordmark": "",
+   "summary": "Font Bureau’s variable interpretation of Roboto gives designers independent control over the thickness of the strokes, the space inside the letters, and the proportions of capitals, lowercase, and figures.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "roboto-serif",
+   "name": "Roboto Serif",
+   "designer": "Greg Gazdowicz of Commercial Type",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/roboto-serif/",
+   "upstream": "https://github.com/googlefonts/roboto-serif",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/roboto-serif/RobotoSerif.woff2",
+   "wordmark": "",
+   "summary": "Greg Gazdowicz designed Roboto Serif for reading on screen. Its grade axis lightens or darkens a paragraph while keeping every line break in place.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "roboto",
+   "name": "Roboto",
+   "designer": "Christian Robertson",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/roboto/",
+   "upstream": "https://github.com/googlefonts/roboto-3-classic",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/roboto/Roboto.woff2",
+   "wordmark": "",
+   "summary": "Roboto 3 Classic brings Christian Robertson’s Android typeface into a variable family, with weight and width controls for interfaces, dashboards, and web text.",
+   "styles": {
+    "count": 9,
+    "weights": [
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "schibsted-grotesk",
+   "name": "Schibsted Grotesk",
+   "designer": "Bakken & Bæck",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/schibsted-grotesk/",
+   "upstream": "https://github.com/schibsted/schibsted-grotesk",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/schibsted-grotesk/SchibstedGrotesk.woff2",
+   "wordmark": "",
+   "summary": "Schibsted Grotesk is Bakken & Bæck’s variable sans serif, moving from restrained interface text to muscular newspaper-inspired headings with companion italics.",
+   "styles": {
+    "count": 6,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "source-code-pro",
+   "name": "Source Code Pro",
+   "designer": "Paul D. Hunt",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/source-code-pro/",
+   "upstream": "https://github.com/adobe-fonts/source-code-pro",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/source-code-pro/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Source Code Pro is Paul D. Hunt’s monospaced companion to Source Sans Pro, with clear punctuation, variable weight, and true italics for code and technical text.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "source-sans-pro",
+   "name": "Source Sans Pro",
+   "designer": "Paul D. Hunt",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/source-sans-pro/",
+   "upstream": "https://github.com/adobe-fonts/source-sans-pro",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/source-sans-pro/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Source Sans Pro is Paul D. Hunt’s humanist sans serif for Adobe, with open apertures, true italics, and a broad weight range for interfaces and continuous prose.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "source-serif-pro",
+   "name": "Source Serif Pro",
+   "designer": "Frank Grießhammer",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/source-serif-pro/",
+   "upstream": "https://github.com/adobe-fonts/source-serif-pro",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/source-serif-pro/SourceSerifVariable-Roman.ttf.woff2",
+   "wordmark": "",
+   "summary": "Source Serif Pro is Frank Grießhammer’s Fournier-inspired serif for Adobe, with optical sizes and cursive italics for books, articles, and editorial layouts.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "space-grotesk",
+   "name": "Space Grotesk",
+   "designer": "Florian Karsten",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/space-grotesk/",
+   "upstream": "https://github.com/floriankarsten/space-grotesk",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/space-grotesk/glyphs-regular.woff2",
+   "wordmark": "",
+   "summary": "Space Grotesk is Florian Karsten’s proportional adaptation of Space Mono, retaining mechanical quirks in a variable sans serif for web headings and identities.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "space-mono",
+   "name": "Space Mono",
+   "designer": "Colophon Foundry",
+   "category": "monospaced",
+   "page": "https://www.beautifulwebtype.com/space-mono/",
+   "upstream": "https://github.com/googlefonts/spacemono",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/space-mono/spacemono-regular.woff2",
+   "wordmark": "",
+   "summary": "Space Mono is Colophon Foundry’s monospaced display family, with geometric forms and retro-futuristic details for editorial headings, posters, and identities.",
+   "styles": {
+    "count": 2,
+    "weights": [
+     400,
+     700
+    ],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "strichpunkt-sans",
+   "name": "Strichpunkt Sans",
+   "designer": "René Bieder",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/strichpunkt-sans/",
+   "upstream": "https://github.com/strichpunkt-design/Strichpunkt_Sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/strichpunkt-sans/StrichpunktSans.woff2",
+   "wordmark": "",
+   "summary": "Strichpunkt Sans is René Bieder’s corporate sans serif, with balanced proportions and variable weight for branding, interfaces, exhibition graphics, and print.",
+   "styles": {
+    "count": 6,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "tasa-orbiter",
+   "name": "TASA Orbiter",
+   "designer": "Local Remote",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/tasa-orbiter/",
+   "upstream": "https://github.com/localremotetw/TASA-Typeface-Collection",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/tasa-orbiter/TASAOrbiter%5Bwght%5D.woff2",
+   "wordmark": "",
+   "summary": "TASA Orbiter is a sans serif developed for the Taiwan Space Agency, with open counters and elliptical curves for interfaces, technical text, and identities.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "tiktok-sans",
+   "name": "TikTok Sans",
+   "designer": "Grilli Type, Contrast Foundry & Type Network",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/tiktok-sans/",
+   "upstream": "https://github.com/tiktok/TikTokSans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/tiktok-sans/TikTokSans.woff2",
+   "wordmark": "",
+   "summary": "TikTok Sans is a variable sans serif developed for text over moving video, with open apertures and distinct characters for captions and compact interfaces.",
+   "styles": {
+    "count": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": false
+   }
+  },
+  {
+   "slug": "vollkorn",
+   "name": "Vollkorn",
+   "designer": "Friedrich Althausen",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/vollkorn/",
+   "upstream": "https://fonts.google.com/specimen/Vollkorn",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/vollkorn/Vollkorn-Regular.woff2",
+   "wordmark": "",
+   "summary": "Vollkorn is Friedrich Althausen’s sturdy text serif, with dark strokes, broad counters, small capitals, and cursive italics for literary and editorial reading.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  },
+  {
+   "slug": "work-sans",
+   "name": "Work Sans",
+   "designer": "Wei Huang",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/work-sans/",
+   "upstream": "https://github.com/weiweihuanghuang/Work-Sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/work-sans/WorkSans-Variable.woff2",
+   "wordmark": "",
+   "summary": "Work Sans is Wei Huang’s variable sans serif inspired by early industrial grotesques, balancing irregular details with clear text forms for screens and print.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "zalando-sans",
+   "name": "Zalando Sans",
+   "designer": "Jakob Ekelund · KH Type",
+   "category": "sans-serif",
+   "page": "https://www.beautifulwebtype.com/zalando-sans/",
+   "upstream": "https://github.com/zalando/sans",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/zalando-sans/ZalandoSans.woff2",
+   "wordmark": "",
+   "summary": "Zalando Sans is KH Type’s variable neo-grotesque for digital retail, with weight and width axes for product interfaces, compact data, and expressive headings.",
+   "styles": {
+    "count": 8,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900
+    ],
+    "variable": true,
+    "italic": true
+   }
+  },
+  {
+   "slug": "zilla-slab",
+   "name": "Zilla Slab",
+   "designer": "Typotheque",
+   "category": "serif",
+   "page": "https://www.beautifulwebtype.com/zilla-slab/",
+   "upstream": "https://github.com/mozilla/zilla-slab",
+   "license": "",
+   "specimen": "https://raw.githubusercontent.com/ubuwaits/beautiful-web-type/main/public/assets/fonts/zilla-slab/ZillaSlab-Regular.woff2",
+   "wordmark": "",
+   "summary": "Zilla Slab is Typotheque’s slab serif for Mozilla, combining firm horizontal serifs with curved joins and true italics for branding and editorial typography.",
+   "styles": {
+    "count": 1,
+    "weights": [],
+    "variable": false,
+    "italic": true
+   }
+  }
+ ]
+}

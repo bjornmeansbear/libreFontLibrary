@@ -9,18 +9,31 @@ The free/libre/open-source fonts I use on all my machines.
 
 **[libretype on are.na](https://www.are.na/kristian-bjornard/libretype)** is where finds land first — anything interesting, saved as it turns up.
 
-**`fonts.toml`** is the list. One entry per family: where it comes from, what license it carries, whether it's in this repo yet. It's the only file here edited by hand.
+**`fonts.toml`** is the list. One entry per family: where it comes from, what license it carries, whether it's in this repo yet.
 
 **`Families/`** holds the fonts: one folder per family, fetched from its upstream, with its license inside. That's the only folder that gets installed.
 
 **`Unsorted/`** holds files from the 2019 collection that haven't been fetched fresh yet — kept, not installed. `audit/AUDIT.md` has the history of how it got here.
+
+## Going through other people's lists
+
+```sh
+python3 lists.py     # pull the lists: my are.na channel, UNCUT.wtf, Beautiful Web Type, by womxn
+python3 styles.py    # weights, italics, variable axes
+python3 review.py    # one face at a time: would I use it?
+```
+
+`review.py` opens in the browser and asks about everything, the faces already here included. Answers are saved to `lists/decisions.json` as you go. A maybe changes nothing and can be revisited under "Show". A yes goes into `fonts.toml` and a no comes out of it (and out of installs; files in `Families/` stay until deleted by hand, and a machine that already has it keeps it until `./install.sh --remove && ./install.sh`). Then run the four commands under "Adding a font".
+
+The lists belong to the people who made them: [UNCUT.wtf](https://uncut.wtf/), [Beautiful Web Type](https://www.beautifulwebtype.com/) by Chad Mazzola, and [Libre fonts by womxn](https://www.design-research.be/by-womxn/) by Loraine Furter.
 
 ## Adding a font
 
 Save it to the are.na channel. A link to its GitHub repo or its Google Fonts specimen page is enough. Then:
 
 ```sh
-python3 build_manifest.py   # reads the channel back into fonts.toml
+python3 lists.py arena      # downloads the channel
+python3 build_manifest.py   # reads it into fonts.toml
 python3 verify.py           # checks each new family's license upstream
 python3 fetch.py            # downloads it, with its license, into Families/
 python3 build_manifest.py   # records what was fetched

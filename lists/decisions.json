@@ -1,0 +1,3922 @@
+{
+ "0xa000": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "0xA000",
+  "upstream": "http://pippin.gimp.org/0xA000"
+ },
+ "3270": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "3270",
+  "upstream": "https://github.com/rbanffy/3270font"
+ },
+ "36daysoffonts": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "36 days of fonts",
+  "upstream": "https://justinpenner.ca/fonts/36-days-of-fonts/"
+ },
+ "abeezee": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "ABeeZee",
+  "upstream": "https://fonts.google.com/specimen/ABeeZee"
+ },
+ "abhayalibre": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Abhaya Libre",
+  "upstream": "https://fonts.google.com/specimen/Abhaya+Libre"
+ },
+ "abordage": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Abordage",
+  "upstream": "https://velvetyne.fr/fonts/degheest/"
+ },
+ "aboreto": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Aboreto",
+  "upstream": "https://github.com/domija/Aboreto"
+ },
+ "abrilfatface": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Abril Fatface",
+  "upstream": "https://fonts.google.com/specimen/Abril+Fatface"
+ },
+ "alegreya": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Alegreya",
+  "upstream": "https://github.com/huertatipografica/Alegreya"
+ },
+ "alegreyasans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Alegreya Sans",
+  "upstream": "https://github.com/huertatipografica/Alegreya-Sans"
+ },
+ "alfphabet": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Alfphabet",
+  "upstream": "https://osp.kitchen/foundry/alfphabet"
+ },
+ "allo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Allo",
+  "upstream": "https://allo.joshpuckett.me/"
+ },
+ "almendra": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Almendra",
+  "upstream": "https://fonts.google.com/specimen/Almendra"
+ },
+ "almendradisplay": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Almendra Display",
+  "upstream": "https://fonts.google.com/specimen/Almendra+Display"
+ },
+ "amarante": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Amarante",
+  "upstream": "https://fonts.google.com/specimen/Amarante"
+ },
+ "amaranth": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Amaranth",
+  "upstream": "https://fonts.google.com/specimen/Amaranth"
+ },
+ "amdal": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Amdal",
+  "upstream": "https://gitlab.com/velvetyne/amdal"
+ },
+ "amiamie": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Amiamie",
+  "upstream": "https://typotheque.genderfluid.space/amiamie.html"
+ },
+ "amstelvar": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Amstelvar",
+  "upstream": "https://github.com/TypeNetwork/Amstelvar"
+ },
+ "andada": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Andada",
+  "upstream": "https://fonts.google.com/specimen/Andada"
+ },
+ "andersongrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Anderson Grotesk",
+  "upstream": "https://www.behance.net/gallery/58071711/Anderson-Grotesk-A-free-font-family"
+ },
+ "anthony": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Anthony",
+  "upstream": "https://gitlab.com/velvetyne/anthony"
+ },
+ "antonmogliaoninstagramlapremiereemissionopentypeanimeeparlifttypeestmaintenantdisponibleenreplaysurtw": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Anton Moglia on Instagram: “La première emission Open Type animée par @lifttype est maintenant disponible en replay sur Tw...",
+  "upstream": "https://www.instagram.com/p/CKw1ZZkBOeM/?hl=en"
+ },
+ "apfelgrotezk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Apfel Grotezk",
+  "upstream": "http://collletttivo.it/"
+ },
+ "arbutusslab": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Arbutus Slab",
+  "upstream": "https://fonts.google.com/specimen/Arbutus+Slab"
+ },
+ "archivo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Archivo",
+  "upstream": "https://github.com/Omnibus-Type/Archivo"
+ },
+ "archivoblack": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Archivo Black",
+  "upstream": "https://github.com/Omnibus-Type/ArchivoBlack"
+ },
+ "armata": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Armata",
+  "upstream": "https://fonts.google.com/specimen/Armata"
+ },
+ "aspekta": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Aspekta",
+  "upstream": "https://github.com/ivodolenc/aspekta"
+ },
+ "asul": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Asul",
+  "upstream": "https://fonts.google.com/specimen/Asul"
+ },
+ "atkinsonhyperlegible": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Atkinson Hyperlegible",
+  "upstream": "https://github.com/googlefonts/atkinson-hyperlegible"
+ },
+ "aujournuit": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Aujournuit",
+  "upstream": "https://github.com/collletttivo/aujournuit"
+ },
+ "authenticsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "AUTHENTIC Sans",
+  "upstream": "https://authentic.website/sans"
+ },
+ "avara": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Avara",
+  "upstream": "https://gitlab.com/velvetyne/Avara"
+ },
+ "aventine": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Aventine",
+  "upstream": "https://www.behance.net/gallery/69526881/AVENTINE-Free-Oldstyle-Typeface"
+ },
+ "avera": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Avería",
+  "upstream": "http://iotic.com/averia"
+ },
+ "azeretmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Azeret Mono",
+  "upstream": "https://displaay.net/typeface/azeret/azeret-mono/"
+ },
+ "backout": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "BackOut",
+  "upstream": "https://gitlab.com/velvetyne/backout"
+ },
+ "barlaxent": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Barlaxent",
+  "upstream": "http://typotheque.le75.be/#barlaxent"
+ },
+ "barlow": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Barlow",
+  "upstream": "https://github.com/jpt/barlow"
+ },
+ "basicallyamono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Basically A Mono",
+  "upstream": "https://experi.mentallydesigned.com/type/bam/"
+ },
+ "basteleur": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Basteleur",
+  "upstream": "https://gitlab.com/velvetyne/basteleur"
+ },
+ "bdogrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "BDO Grotesk",
+  "upstream": "https://lokalcontainer.com/Typeface"
+ },
+ "belgika": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Belgika",
+  "upstream": "https://github.com/osp/osp.foundry.belgica-belgika"
+ },
+ "berlingrotesk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Berlin Grotesk",
+  "upstream": "https://uncut.wtf/sans-serif/berlin-grotesk/"
+ },
+ "bertiogasans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Bertioga Sans",
+  "upstream": "https://github.com/cssobral2013/Bertioga-Sans"
+ },
+ "betatron": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Betatron",
+  "upstream": "https://cotypefoundry.com/our-fonts/betatron"
+ },
+ "bianzhidai": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "BianZhiDai",
+  "upstream": "https://github.com/sdfggvfvj/bianzhidai-2.0"
+ },
+ "bilboinc": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "BilboINC",
+  "upstream": "https://github.com/velvetyne/BilboINC"
+ },
+ "biorhyme": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "BioRhyme",
+  "upstream": "https://fonts.google.com/specimen/BioRhyme"
+ },
+ "bitter": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Bitter",
+  "upstream": "https://fonts.google.com/specimen/Bitter"
+ },
+ "bizudmincho": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "BIZ UDMincho",
+  "upstream": "https://fonts.google.com/specimen/BIZ+UDMincho"
+ },
+ "bizudpmincho": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "BIZ UDPMincho",
+  "upstream": "https://fonts.google.com/specimen/BIZ+UDPMincho"
+ },
+ "blocksonblocks": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Blocks on Blocks",
+  "upstream": "https://github.com/nervousattack/BLOCKS-ON-BLOCKS"
+ },
+ "bluunext": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Bluu Next",
+  "upstream": "https://github.com/velvetyne/BluuNext"
+ },
+ "boeticher": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Boeticher",
+  "upstream": "https://github.com/velvetyne/Boeticher"
+ },
+ "boris": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Boris",
+  "upstream": "https://www.behance.net/gallery/129274943/Boris-Free-Playful-Display-Font"
+ },
+ "brazil": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Brazil",
+  "upstream": "https://www.librarystack.org/brazil"
+ },
+ "breitegrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Breite Grotesk",
+  "upstream": "https://github.com/metapolator/Breite"
+ },
+ "bricolagegrotesque": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Bricolage Grotesque",
+  "upstream": "https://github.com/ateliertriay/bricolage"
+ },
+ "buffalogals": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "BuffaloGals",
+  "upstream": "https://github.com/TrueTyper/BuffaloGals"
+ },
+ "cakra": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Cakra",
+  "upstream": "https://www.cakra.oomtype.com/"
+ },
+ "caladea": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Caladea",
+  "upstream": "https://fonts.google.com/specimen/Caladea"
+ },
+ "cambay": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Cambay",
+  "upstream": "https://fonts.google.com/specimen/Cambay"
+ },
+ "cambo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Cambo",
+  "upstream": "https://fonts.google.com/specimen/Cambo"
+ },
+ "cambrian": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Cambrian",
+  "upstream": "https://uncut.wtf/display/cambrian/"
+ },
+ "cantarell": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Cantarell",
+  "upstream": "https://fonts.google.com/specimen/Cantarell"
+ },
+ "cantataone": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Cantata One",
+  "upstream": "https://fonts.google.com/specimen/Cantata+One"
+ },
+ "cantique": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Cantique",
+  "upstream": "https://gitlab.com/velvetyne/cantique"
+ },
+ "capriola": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Capriola",
+  "upstream": "https://fonts.google.com/specimen/Capriola"
+ },
+ "career": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Career",
+  "upstream": "https://github.com/Antoine-Gelgon/CareerFont"
+ },
+ "catamaran": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Catamaran",
+  "upstream": "https://fonts.google.com/specimen/Catamaran"
+ },
+ "cateckmann": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "CAT Eckmann",
+  "upstream": "http://www.peter-wiegel.de/eckmann.html"
+ },
+ "catneuzeit": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "CAT Neuzeit",
+  "upstream": "http://www.peter-wiegel.de/CAT_Neuzeit.html"
+ },
+ "charissil": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Charis SIL",
+  "upstream": "https://fonts.google.com/specimen/Charis+SIL"
+ },
+ "cherryswash": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Cherry Swash",
+  "upstream": "https://fonts.google.com/specimen/Cherry+Swash"
+ },
+ "cirruscumulus": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "CirrusCumulus",
+  "upstream": "https://gitlab.com/Clarasambot/cirruscumulus"
+ },
+ "combat": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Combat",
+  "upstream": "https://github.com/martindesinde/Combat"
+ },
+ "commissioner": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Commissioner",
+  "upstream": "https://github.com/kosbarts/Commissioner"
+ },
+ "commitmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "Commit Mono",
+  "upstream": "https://github.com/eigilnikolajsen/commit-mono"
+ },
+ "communenuitdebout": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Commune Nuit Debout",
+  "upstream": "https://github.com/velvetyne/Commune-Nuit-Debout"
+ },
+ "compagnon": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Compagnon",
+  "upstream": "https://gitlab.com/velvetyne/compagnon"
+ },
+ "cooperhewitt": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Cooper Hewitt",
+  "upstream": "https://github.com/cooperhewitt/cooperhewitt-typeface"
+ },
+ "cormorant": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Cormorant",
+  "upstream": "https://github.com/CatharsisFonts/Cormorant"
+ },
+ "counter": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Counter",
+  "upstream": "https://github.com/brycewilner/Counter"
+ },
+ "courgette": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Courgette",
+  "upstream": "https://fonts.google.com/specimen/Courgette"
+ },
+ "courrrier": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Courrrier",
+  "upstream": "https://github.com/velvetyne/courrrier"
+ },
+ "crimsonpro": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Crimson Pro",
+  "upstream": "https://fonts.google.com/specimen/Crimson+Pro"
+ },
+ "daubenton": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Daubenton",
+  "upstream": "https://github.com/velvetyne/Daubenton"
+ },
+ "dauphine": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Dauphine",
+  "upstream": "http://www.esad-gv.fr/media/images/Identite/%C3%89SAD%E2%80%A2%E2%80%A2_Dauphine_DEF.zip"
+ },
+ "degheest": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Degheest",
+  "upstream": "https://gitlab.com/Eugenie-B/degheest-types"
+ },
+ "dejavu": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "DejaVu",
+  "upstream": "https://github.com/dejavu-fonts/dejavu-fonts"
+ },
+ "delius": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Delius",
+  "upstream": "https://fonts.google.com/specimen/Delius"
+ },
+ "destra": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Destra",
+  "upstream": "http://fonderiz.fr/destra/"
+ },
+ "dindong": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "DINdong",
+  "upstream": "https://typotheque.genderfluid.space/DINdong.html"
+ },
+ "dmsans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "DM Sans",
+  "upstream": "https://github.com/googlefonts/dm-fonts"
+ },
+ "dmserifdisplay": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "DM Serif Display",
+  "upstream": "https://github.com/googlefonts/dm-fonts"
+ },
+ "dmseriftext": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "DM Serif Text",
+  "upstream": "https://github.com/googlefonts/dm-fonts"
+ },
+ "dosis": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Dosis",
+  "upstream": "https://github.com/impallari/Dosis"
+ },
+ "ebgaramond": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "EB Garamond",
+  "upstream": "https://fonts.google.com/specimen/EB+Garamond"
+ },
+ "emotionaltype": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Emotionaltype",
+  "upstream": "https://github.com/boomwooq/emotionaltype"
+ },
+ "epilogue": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Epilogue",
+  "upstream": "https://github.com/Etcetera-Type-Co/epilogue"
+ },
+ "equateur": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Equateur",
+  "upstream": "https://velvetyne.fr/fonts/degheest/"
+ },
+ "escapistdiaries": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Escapist Diaries",
+  "upstream": "https://www.suvatypefoundry.ee/escapistdiaries/"
+ },
+ "etcetceteratypecompany": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "ETC - Etcetera Type Company",
+  "upstream": "https://etceteratype.co/"
+ },
+ "euripedes": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Euripedes",
+  "upstream": "https://github.com/ny3t0/euripedes-"
+ },
+ "evening": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "uncut"
+  ],
+  "name": "Evening",
+  "upstream": "https://github.com/brycewilner/Evening"
+ },
+ "faade": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Façade",
+  "upstream": "https://gitlab.com/velvetyne/Facade-font"
+ },
+ "fablab": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Fablab",
+  "upstream": "https://gitlab.com/ameliedumont/fonts"
+ },
+ "fairfaxhd": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Fairfax HD",
+  "upstream": "http://www.kreativekorp.com/software/fonts/fairfaxhd.shtml"
+ },
+ "familjengrotesk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Familjen Grotesk",
+  "upstream": "https://github.com/Familjen-Sthlm/Familjen-Grotesk"
+ },
+ "fengardoneue": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Fengardo Neue",
+  "upstream": "https://fontlibrary.org/en/font/fengardo-neue"
+ },
+ "feroniapi": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Feroniapi",
+  "upstream": "https://gitlab.com/velvetyne/feroniapi"
+ },
+ "fibelnord": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Fibel Nord",
+  "upstream": "http://www.peter-wiegel.de/Fibel.html"
+ },
+ "fira": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Fira",
+  "upstream": "https://github.com/mozilla/Fira"
+ },
+ "firacode": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "FiraCode",
+  "upstream": "https://github.com/tonsky/FiraCode"
+ },
+ "firago": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "FiraGO",
+  "upstream": "https://github.com/bBoxType/FiraGO"
+ },
+ "firasans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Fira Sans",
+  "upstream": "https://fonts.google.com/specimen/Fira+Sans"
+ },
+ "firasansbboxtype": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "FiraSans - bBox Type",
+  "upstream": "https://bboxtype.com/typefaces/FiraSans/#!layout=specimen"
+ },
+ "fivosans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Fivo Sans",
+  "upstream": "https://www.behance.net/gallery/53653425/Fivo-Sans-Free-Font-Family"
+ },
+ "fivosansmodern": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Fivo Sans Modern",
+  "upstream": "https://www.behance.net/gallery/54442585/FIvo-Sans-Modern-Typeface"
+ },
+ "fjord": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Fjord",
+  "upstream": "https://fonts.google.com/specimen/Fjord"
+ },
+ "florderuina": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Flor de ruina",
+  "upstream": "https://gitlab.com/velvetyne/flor-des-ruina"
+ },
+ "fontestypothquebbb": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Fontes | Typothèque BBB",
+  "upstream": "https://typotheque.genderfluid.space/fr"
+ },
+ "fontlab": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Fontlab",
+  "upstream": "https://github.com/brycewilner/Fontlab-Font"
+ },
+ "format1452": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Format 1452",
+  "upstream": "https://gitlab.com/velvetyne/format-1452"
+ },
+ "foundationconcepts": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Foundation Concepts",
+  "upstream": "http://opentypecookbook.com/foundation-concepts/"
+ },
+ "fr33fontzzz4u": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "FR33FONTZZZ4U",
+  "upstream": "https://fr33fontzzz4u.xyz/?fbclid=PAAaYpQo6oCWFLMYSIzuEDXUVcZx9adBKmMKncWdNROUnqHUjeWsSYsrUfUb4_aem_AWv0s6LyReYJyQ0-a5V4ea-xhSlZPDyZ7k4TQ9q2VKkoxowE-61ewq1uI7Q1fVwFoWs"
+ },
+ "fragmentmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Fragment Mono",
+  "upstream": "https://github.com/weiweihuanghuang/fragment-mono"
+ },
+ "fraunces": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "Fraunces",
+  "upstream": "https://github.com/undercasetype/Fraunces"
+ },
+ "fredokaone": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Fredoka One",
+  "upstream": "https://fonts.google.com/specimen/Fredoka+One"
+ },
+ "free": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Free",
+  "upstream": "https://github.com/jenskutilek/free-fonts"
+ },
+ "freemono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "FreeMono",
+  "upstream": "https://ftp.gnu.org/gnu/freefont/"
+ },
+ "freesans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "FreeSans",
+  "upstream": "https://ftp.gnu.org/gnu/freefont/"
+ },
+ "freeserif": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "FreeSerif",
+  "upstream": "https://ftp.gnu.org/gnu/freefont/"
+ },
+ "frick": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Frick",
+  "upstream": "https://github.com/dennisgrauel/Frick"
+ },
+ "fruktur": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Fruktur",
+  "upstream": "https://fonts.google.com/specimen/Fruktur"
+ },
+ "fudd": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Fudd",
+  "upstream": "https://squaregear.net/fonts/fudd.html"
+ },
+ "fungal": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Fungal",
+  "upstream": "https://gitlab.com/velvetyne/fungal"
+ },
+ "fungalpage": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "fungal.page",
+  "upstream": "https://fungal.page/"
+ },
+ "fungis": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "FUNGIS",
+  "upstream": "https://www.behance.net/gallery/119722547/FUNGIS-Free-Typeface"
+ },
+ "galgo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Galgo",
+  "upstream": "https://uncut.wtf/display/galgo/"
+ },
+ "gapsans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Gap Sans",
+  "upstream": "https://github.com/Interstices-/GapSans"
+ },
+ "garamondt": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Garamon(d/t)",
+  "upstream": "https://fonderie.download/garamondt.html"
+ },
+ "geist": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Geist",
+  "upstream": "https://vercel.com/font"
+ },
+ "geistmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Geist Mono",
+  "upstream": "https://vercel.com/font/mono"
+ },
+ "geistsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Geist Sans",
+  "upstream": "https://github.com/vercel/geist-font"
+ },
+ "gemini": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Gemini",
+  "upstream": "https://hiyaaaaa.com/gemini/"
+ },
+ "gemunulibre": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Gemunu Libre",
+  "upstream": "https://fonts.google.com/specimen/Gemunu+Libre"
+ },
+ "geneve1564": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Geneve 1564",
+  "upstream": "https://github.com/raphink/geneve_1564"
+ },
+ "gentium": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Gentium",
+  "upstream": "https://software.sil.org/gentium/download"
+ },
+ "geom": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Geom",
+  "upstream": "https://github.com/D0MIN0KID/GEOM"
+ },
+ "getaigroteskdisplay": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Getai Grotesk Display",
+  "upstream": "https://deathoftypography.com/getai-grotesk-display/"
+ },
+ "gidole": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Gidole",
+  "upstream": "https://github.com/larsenwork/Gidole"
+ },
+ "giphurs": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Giphurs",
+  "upstream": "https://github.com/Corne2Plum3/Giphurs"
+ },
+ "gloock": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Gloock",
+  "upstream": "https://github.com/duartp/gloock"
+ },
+ "glyphrstudiofontdesignonline": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Glyphr Studio - font design, online",
+  "upstream": "http://glyphrstudio.com/"
+ },
+ "gnugrotesk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "GNU Grotesk",
+  "upstream": "https://github.com/eliheuer/gnugrotesk"
+ },
+ "go": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Go",
+  "upstream": "https://go.dev/blog/go-fonts"
+ },
+ "gofontsthegoprogramminglanguage": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Go fonts - The Go Programming Language",
+  "upstream": "https://go.dev/blog/go-fonts"
+ },
+ "googlesanscode": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Google Sans Code",
+  "upstream": "https://github.com/googlefonts/googlesans-code"
+ },
+ "googlesansflex": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Google Sans Flex",
+  "upstream": "https://github.com/googlefonts/googlesans-flex"
+ },
+ "granturismo": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Granturismo",
+  "upstream": "https://nathanlaurent.github.io/granturismo.html"
+ },
+ "grenze": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Grenze",
+  "upstream": "https://github.com/Omnibus-Type/Grenze"
+ },
+ "grobedeutschmeister": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Grobe Deutschmeister",
+  "upstream": "https://fontlibrary.org/en/font/grobe-deutschmeister"
+ },
+ "grotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Grotesk",
+  "upstream": "https://gitlab.com/velvetyne/grotesk"
+ },
+ "gtl001": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "GTL001",
+  "upstream": "https://github.com/eliheuer/GTL001"
+ },
+ "gtl001alphazoracreator": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "GTL001 Alpha · ZORA Creator",
+  "upstream": "https://create.zora.co/collections/0xb013e4f218760bb72f63f8d78a82b546c91897ef"
+ },
+ "gudea": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Gudea",
+  "upstream": "https://fonts.google.com/specimen/Gudea"
+ },
+ "gulax": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Gulax",
+  "upstream": "https://gitlab.com/velvetyne/Gulax"
+ },
+ "hack": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Hack",
+  "upstream": "https://github.com/source-foundry/Hack"
+ },
+ "half": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Half",
+  "upstream": "https://github.com/brycewilner/Half"
+ },
+ "halibut": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Halibut",
+  "upstream": "http://collletttivo.it/"
+ },
+ "handjet": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Handjet",
+  "upstream": "https://github.com/rosettatype/handjet"
+ },
+ "hangul": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Hangul",
+  "upstream": "https://github.com/velvetyne/Hangul"
+ },
+ "happymonkey": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Happy Monkey",
+  "upstream": "https://fonts.google.com/specimen/Happy+Monkey"
+ },
+ "happytimesattheikob": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Happy-Times-at-the-IKOB",
+  "upstream": "https://gitlab.com/velvetyne/Happy-Times-at-the-IKOB"
+ },
+ "harmattan": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Harmattan",
+  "upstream": "https://fonts.google.com/specimen/Harmattan"
+ },
+ "hasky": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Hasköy",
+  "upstream": "https://haskoy.ertekinn.com/"
+ },
+ "hasubimono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Hasubi Mono",
+  "upstream": "https://github.com/eliheuer/hasubi-mono"
+ },
+ "hauorasans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Hauora Sans",
+  "upstream": "https://github.com/WCYS-Co/Hauora-Sans"
+ },
+ "healtheweb": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Heal the Web",
+  "upstream": "https://healtheweb.site/"
+ },
+ "hedvigletterssans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Hedvig Letters Sans",
+  "upstream": "https://github.com/KanonFoundry/HedvigLetters"
+ },
+ "hedviglettersserif": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Hedvig Letters Serif",
+  "upstream": "https://github.com/KanonFoundry/HedvigLetters"
+ },
+ "helmet": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Helmet",
+  "upstream": "https://github.com/carlenlund/helmet"
+ },
+ "helvetiaverbundene": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Helvetia Verbundene",
+  "upstream": ""
+ },
+ "heming": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Heming",
+  "upstream": "https://uncut.wtf/monospace/heming/"
+ },
+ "heptaslab": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Hepta Slab",
+  "upstream": "https://github.com/mjlagattuta/Hepta-Slab"
+ },
+ "hersheynoailles": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Hershey Noailles",
+  "upstream": "http://hershey-noailles.luuse.io/www"
+ },
+ "hikarumono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "HIKARU MONO",
+  "upstream": "https://github.com/AntoineVRM/VRM-HIKARU"
+ },
+ "hind": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Hind",
+  "upstream": "https://fonts.google.com/specimen/Hind"
+ },
+ "hkgrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "HK Grotesk",
+  "upstream": "https://hanken.co/products/hk-grotesk"
+ },
+ "home": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Home",
+  "upstream": "http://www.velvetyne.fr/"
+ },
+ "honey": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Honey",
+  "upstream": "https://www.onlyanother.co/honey"
+ },
+ "hubotsans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Hubot Sans",
+  "upstream": "https://github.com/github/hubot-sans"
+ },
+ "huertatipogrfica": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Huerta Tipográfica",
+  "upstream": "https://github.com/huertatipografica"
+ },
+ "hyperscrypt": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Hyper Scrypt",
+  "upstream": "https://gitlab.com/StudioTriple/Hyper-Scrypt"
+ },
+ "iawriterquattro": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "iA Writer Quattro",
+  "upstream": "https://github.com/iaolo/iA-Fonts"
+ },
+ "ibmplex": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "IBM Plex",
+  "upstream": "https://github.com/IBM/plex"
+ },
+ "image": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Image",
+  "upstream": "https://github.com/golang/image"
+ },
+ "imagomundimei": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "imago-mundi-mei",
+  "upstream": "https://gitlab.com/velvetyne/imago-mundi-mei"
+ },
+ "imogen": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Imogen",
+  "upstream": "https://www.suvatypefoundry.ee/imogen/"
+ },
+ "inclusivesans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Inclusive Sans",
+  "upstream": "https://github.com/LivKing/Inclusive-Sans"
+ },
+ "infini": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Infini",
+  "upstream": "https://www.cnap.fr/infini"
+ },
+ "inika": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Inika",
+  "upstream": "https://fonts.google.com/specimen/Inika"
+ },
+ "inria": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Inria",
+  "upstream": "https://github.com/BlackFoundry/InriaFonts"
+ },
+ "instrumentsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "Instrument Sans",
+  "upstream": "https://github.com/Instrument/instrument-sans"
+ },
+ "instrumentserif": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "Instrument Serif",
+  "upstream": "https://github.com/Instrument/instrument-serif"
+ },
+ "intelonemono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Intel One Mono",
+  "upstream": "https://github.com/intel/intel-one-mono"
+ },
+ "inter": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Inter",
+  "upstream": "https://github.com/rsms/inter"
+ },
+ "interlope": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Interlope",
+  "upstream": "https://gitlab.com/velvetyne/interlope"
+ },
+ "jgsfont": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Jgs font",
+  "upstream": "https://gitlab.com/velvetyne/jgs"
+ },
+ "jost": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Jost",
+  "upstream": "https://github.com/indestructible-type/Jost"
+ },
+ "junction": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Junction",
+  "upstream": "https://fonts.google.com/specimen/Junction"
+ },
+ "kaerukaeru": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Kaeru Kaeru",
+  "upstream": "https://gitlab.com/velvetyne/kaerukaeru"
+ },
+ "karma": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Karma",
+  "upstream": "https://fonts.google.com/specimen/Karma"
+ },
+ "karrik": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Karrik",
+  "upstream": "https://gitlab.com/phantomfoundry/karrik_fonts"
+ },
+ "kavoon": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Kavoon",
+  "upstream": "https://fonts.google.com/specimen/Kavoon"
+ },
+ "keaniaone": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Keania One",
+  "upstream": "https://fonts.google.com/specimen/Keania+One"
+ },
+ "khula": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Khula",
+  "upstream": "https://fonts.google.com/specimen/Khula"
+ },
+ "konstantgroteskneue": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Konstant Grotesk Neue",
+  "upstream": "https://www.behance.net/gallery/79470103/Konstant-Grotesk-Neue-Free-Font"
+ },
+ "kottaone": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Kotta One",
+  "upstream": "https://fonts.google.com/specimen/Kotta+One"
+ },
+ "krayewskiopen": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Krayewski Open",
+  "upstream": "https://github.com/laictype/Krayewski_Open"
+ },
+ "kreon": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Kreon",
+  "upstream": "https://fonts.google.com/specimen/Kreon"
+ },
+ "kronaone": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Krona One",
+  "upstream": "https://fonts.google.com/specimen/Krona+One"
+ },
+ "kulimpark": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Kulim Park",
+  "upstream": "https://github.com/noponies/Kulim-Park"
+ },
+ "kultre": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Kultüre",
+  "upstream": "https://uncut.wtf/display/kulture-type/"
+ },
+ "labmono": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Lab Mono",
+  "upstream": "https://github.com/hatsumatsu/Lab-Mono"
+ },
+ "lack": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Lack",
+  "upstream": "https://gitlab.com/velvetyne/lack"
+ },
+ "latitude": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Latitude",
+  "upstream": "https://velvetyne.fr/fonts/degheest/"
+ },
+ "lcmogi": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "LC Mogi",
+  "upstream": "https://lokalcontainer.com/Typeface"
+ },
+ "leaguegothic": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "League Gothic",
+  "upstream": "https://github.com/theleagueof/league-gothic"
+ },
+ "leaguemono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "League Mono",
+  "upstream": "https://github.com/sursly/leaguemono"
+ },
+ "leaguespartan": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "womxn"
+  ],
+  "name": "League Spartan",
+  "upstream": "https://github.com/sursly/league-spartan"
+ },
+ "lemurmure": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "Le Murmure",
+  "upstream": "https://gitlab.com/velvetyne/murmure"
+ },
+ "lessonsfromthelibretypeworkshop": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Lessons from the Libre Type Workshop",
+  "upstream": "https://ms-studio.net/notes/lessons-from-the-libre-type-workshop/"
+ },
+ "letters": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Letters",
+  "upstream": "https://gitlab.com/velvetyne/letters"
+ },
+ "liberationfonts": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Liberation Fonts",
+  "upstream": "https://github.com/liberationfonts/liberation-fonts"
+ },
+ "libertinage": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Libertinage",
+  "upstream": "http://osp.kitchen/foundry/libertinage/"
+ },
+ "librebaskerville": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Libre Baskerville",
+  "upstream": "https://github.com/impallari/Libre-Baskerville"
+ },
+ "librebodoni": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Libre Bodoni",
+  "upstream": "https://github.com/impallari/Libre-Bodoni"
+ },
+ "librecasloncondensed": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Libre Caslon Condensed",
+  "upstream": "https://github.com/ertekinno/libre-caslon-condensed"
+ },
+ "librecaslondisplay": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Libre Caslon Display",
+  "upstream": "https://github.com/impallari/Libre-Caslon-Display"
+ },
+ "librecaslontext": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Libre Caslon Text",
+  "upstream": "https://github.com/impallari/Libre-Caslon-Text"
+ },
+ "libreclarendon": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Libre Clarendon",
+  "upstream": "https://github.com/impallari/Libre-Clarendon"
+ },
+ "librefranklin": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Libre Franklin",
+  "upstream": "https://github.com/impallari/Libre-Franklin"
+ },
+ "libreofficesans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Libre Office Sans",
+  "upstream": "https://www.suvatypefoundry.ee/libre-office-sans/"
+ },
+ "ligasans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Liga Sans",
+  "upstream": "https://github.com/NathanLaurent/Liga-Sans"
+ },
+ "lilgrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Lil Grotesk",
+  "upstream": "https://github.com/noirblancrouge/LilGrotesk"
+ },
+ "lilyscript": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Lily Script",
+  "upstream": "https://fonts.google.com/specimen/Lily+Script"
+ },
+ "lincolnmitre": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Lincoln MITRE",
+  "upstream": "https://www.librarystack.org/lincolnmitre"
+ },
+ "lineal": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Lineal",
+  "upstream": "https://gitlab.com/velvetyne/lineal"
+ },
+ "linuxlibertine": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Linux Libertine",
+  "upstream": "http://libertine-fonts.org"
+ },
+ "literata": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Literata",
+  "upstream": "https://github.com/googlefonts/literata"
+ },
+ "lithops": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Lithops",
+  "upstream": "https://gitlab.com/daytonamess/lithops"
+ },
+ "lment": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Lment",
+  "upstream": "https://github.com/velvetyne/Lment_"
+ },
+ "logisoso": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Logisoso",
+  "upstream": "http://osp.kitchen/foundry/logisoso/"
+ },
+ "lora": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Lora",
+  "upstream": "https://github.com/cyrealtype/Lora-Cyrillic"
+ },
+ "louise": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Louise",
+  "upstream": "https://velvetyne.fr/fonts/degheest/"
+ },
+ "ltinstitute": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "LT Institute",
+  "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts"
+ },
+ "ltremark": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "LT Remark",
+  "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts"
+ },
+ "ltsuperiormono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "LT Superior Mono",
+  "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts"
+ },
+ "lunchtype": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Lunchtype",
+  "upstream": "http://lunchtype.com"
+ },
+ "luperca": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Luperca",
+  "upstream": "https://www.tunera.xyz/fonts/luperca/"
+ },
+ "lusitana": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Lusitana",
+  "upstream": "https://fonts.google.com/specimen/Lusitana"
+ },
+ "mackinac1895": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Mackinac 1895",
+  "upstream": "https://www.miacinelli.com/Mackinac-1895"
+ },
+ "maname": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Maname",
+  "upstream": "https://github.com/mooniak/maname-font"
+ },
+ "manfredkleintypoasis2003": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Manfred Klein @ typOasis - 2003",
+  "upstream": "http://moorstation.org/typoasis/designers/klein03/index.htm"
+ },
+ "manifontgrotesk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Manifont Grotesk",
+  "upstream": "https://github.com/Interstices-/Manifont-Grotesk"
+ },
+ "manrope": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Manrope",
+  "upstream": "https://fonts.google.com/specimen/Manrope"
+ },
+ "marcel": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Marcel",
+  "upstream": "https://github.com/velvetyne/marcel"
+ },
+ "markazitext": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Markazitext",
+  "upstream": "https://github.com/BornaIz/markazitext"
+ },
+ "martianmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Martian Mono",
+  "upstream": "https://github.com/evilmartians/mono"
+ },
+ "marvel": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Marvel",
+  "upstream": "https://fonts.google.com/specimen/Marvel"
+ },
+ "marynata": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Marynata",
+  "upstream": "https://github.com/kasiawojciechowska/Marynata-Typeface"
+ },
+ "maxhana": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Max Hana",
+  "upstream": "https://github.com/max32002/max-hana"
+ },
+ "merriweather": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Merriweather",
+  "upstream": "https://github.com/SorkinType/Merriweather"
+ },
+ "mess": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Mess",
+  "upstream": "https://gitlab.com/velvetyne/Mess"
+ },
+ "messapia": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Messapia",
+  "upstream": "https://www.collletttivo.it/typefaces/messapia"
+ },
+ "metaoldfrench": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Meta Old French",
+  "upstream": "https://gitlab.com/Luuse/foundry/meta-old-french"
+ },
+ "metropolis": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Metropolis",
+  "upstream": "https://github.com/chrismsimpson/Metropolis"
+ },
+ "mfboldstyle": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "MFB Oldstyle",
+  "upstream": "https://github.com/dbenjaminmiller/mfb-oldstyle"
+ },
+ "microgrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Micro Grotesk",
+  "upstream": "https://github.com/eliheuer/micro-grotesk"
+ },
+ "miedinger": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Miedinger*",
+  "upstream": "https://github.com/indestructible-type/Miedinger"
+ },
+ "milford": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Milford",
+  "upstream": "https://uncut.wtf/sans-serif/milford/"
+ },
+ "milkman": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Milkman",
+  "upstream": "https://uncut.wtf/sans-serif/milkman/"
+ },
+ "minipax": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Minipax",
+  "upstream": "https://github.com/ronotypo/Minipax"
+ },
+ "mioya": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Mioya",
+  "upstream": "https://dotcolon.net/fonts/mioya/"
+ },
+ "mixo": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Mixo",
+  "upstream": ""
+ },
+ "monasans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Mona Sans",
+  "upstream": "https://github.com/github/mona-sans"
+ },
+ "monor": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Monor",
+  "upstream": "https://fonderiz.fr/monor/"
+ },
+ "monotypeprototypevariable": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Monotype prototype variable",
+  "upstream": "https://github.com/Monotype/Monotype_prototype_variable_fonts"
+ },
+ "montaga": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Montaga",
+  "upstream": "https://fonts.google.com/specimen/Montaga"
+ },
+ "montisans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Monti Sans",
+  "upstream": "https://www.librarystack.org/monti-sans"
+ },
+ "montisanslibrarystack": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Monti Sans | LIBRARYSTACK∎",
+  "upstream": "https://www.librarystack.org/monti-sans/"
+ },
+ "montserrat": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Montserrat",
+  "upstream": "https://fonts.google.com/specimen/Montserrat"
+ },
+ "montserratalternate": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Montserrat Alternate",
+  "upstream": "https://fonts.google.com/specimen/Montserrat+Alternate"
+ },
+ "mourier": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Mourier",
+  "upstream": "https://gitlab.com/velvetyne/mourier"
+ },
+ "multiscriptes": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "MULTISCRIPTES",
+  "upstream": "https://www.design-research.be/multiscriptes/"
+ },
+ "mutatorsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "mutatorSans",
+  "upstream": "https://github.com/LettError/mutatorSans"
+ },
+ "nadiaserif": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Nadia Serif",
+  "upstream": "https://fonts.google.com/specimen/Nadia+Serif"
+ },
+ "nationalpark": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "National Park",
+  "upstream": "https://fonts.google.com/specimen/National+Park"
+ },
+ "nectomono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Necto Mono",
+  "upstream": "https://www.collletttivo.it/"
+ },
+ "newheterodoxmono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "New Heterodox Mono",
+  "upstream": "https://github.com/hckiang/font-new-heterodox-mono"
+ },
+ "newsreader": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Newsreader",
+  "upstream": "https://github.com/productiontype/Newsreader"
+ },
+ "notcouriersans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Not Courier Sans",
+  "upstream": "http://ospublish.constantvzw.org/foundry/notcouriersans"
+ },
+ "noto": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Noto",
+  "upstream": "https://fonts.google.com/noto"
+ },
+ "nultien": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "NulTien",
+  "upstream": "https://uncut.wtf/display/nultien/"
+ },
+ "nyghtserif": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Nyght Serif",
+  "upstream": "https://www.tunera.xyz/fonts/nyght-serif/"
+ },
+ "oleo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Oleo,",
+  "upstream": "https://fontlibrary.org/en/font/Oleo+Script"
+ },
+ "oleoscriptswashcaps": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Oleo Script Swash Caps,",
+  "upstream": "https://fontlibrary.org/en/font/Oleo+Script+Swash+Caps"
+ },
+ "openbaskerville": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Open Baskerville",
+  "upstream": "https://github.com/klepas/open-baskerville"
+ },
+ "opendyslexic": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "OpenDyslexic",
+  "upstream": "https://github.com/antijingoist/opendyslexic"
+ },
+ "openiconic": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Open Iconic",
+  "upstream": "https://github.com/iconic/open-iconic"
+ },
+ "openinghourssans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Opening Hours Sans",
+  "upstream": "https://github.com/opening-hours-studio/opening-hours-sans"
+ },
+ "opensans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Open Sans",
+  "upstream": "https://github.com/googlefonts/opensans"
+ },
+ "opticiansans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Optician Sans",
+  "upstream": "https://github.com/anewtypeofinterference/Optician-Sans"
+ },
+ "ortica": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Ortica",
+  "upstream": "http://collletttivo.it/"
+ },
+ "ospdin": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "OSP-DIN",
+  "upstream": "https://fontlibrary.org/en/font/osp-din"
+ },
+ "oswald": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Oswald",
+  "upstream": "https://github.com/googlefonts/OswaldFont"
+ },
+ "ouroboros": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Ouroboros",
+  "upstream": "https://gitlab.com/velvetyne/ouroboros"
+ },
+ "outward": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Outward",
+  "upstream": "https://github.com/raoulaudouin/Outward"
+ },
+ "ouvrires": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Ouvrières",
+  "upstream": "https://github.com/laureazz/Ouvrieres"
+ },
+ "overpass": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Overpass",
+  "upstream": "https://github.com/RedHatOfficial/Overpass"
+ },
+ "overusedgrotesk": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Overused Grotesk",
+  "upstream": "https://github.com/RandomMaerks/Overused-Grotesk"
+ },
+ "ovo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Ovo",
+  "upstream": "https://fonts.google.com/specimen/Ovo"
+ },
+ "palanquin": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Palanquin",
+  "upstream": "https://fonts.google.com/specimen/Palanquin"
+ },
+ "panamera": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Panamera",
+  "upstream": "https://github.com/noirblancrouge/Panamera"
+ },
+ "paragon": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Paragon",
+  "upstream": "https://fonderiz.fr/paragon/"
+ },
+ "pecita": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Pecita",
+  "upstream": "http://pecita.eu/police-en.php"
+ },
+ "perun": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Perun",
+  "upstream": "https://github.com/StefanPeev/Perun"
+ },
+ "petrona": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Petrona",
+  "upstream": "https://github.com/RingoSeeber/Petrona"
+ },
+ "phosphne": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Phosphène",
+  "upstream": "https://uncut.wtf/display/phosphene/"
+ },
+ "piazzolla": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Piazzolla",
+  "upstream": "https://github.com/huertatipografica/piazzolla"
+ },
+ "piazzollatypesystem": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Piazzolla Type System",
+  "upstream": "https://piazzolla.huertatipografica.com/"
+ },
+ "picnic": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "PicNic",
+  "upstream": "https://gitlab.com/mariellenils/PicNic"
+ },
+ "pictoporn": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Pictoporn",
+  "upstream": "https://github.com/velvetyne/Pictoporn"
+ },
+ "pilowlava": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Pilowlava",
+  "upstream": "https://gitlab.com/StudioTriple/pilowlava"
+ },
+ "pinyonscript": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Pinyon Script",
+  "upstream": "https://fonts.google.com/specimen/Pinyon+Script"
+ },
+ "playersansmono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Player Sans Mono",
+  "upstream": "https://github.com/justinpenner/player-sans-mono"
+ },
+ "playfairdisplay": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Playfair Display",
+  "upstream": "https://fonts.google.com/specimen/Playfair+Display"
+ },
+ "pollerone": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Poller One",
+  "upstream": "https://fonts.google.com/specimen/Poller+One"
+ },
+ "pompiere": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Pompiere",
+  "upstream": "https://fonts.google.com/specimen/Pompiere"
+ },
+ "poppins": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Poppins",
+  "upstream": "https://fonts.google.com/specimen/Poppins"
+ },
+ "porpora": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Porpora",
+  "upstream": "http://collletttivo.it/"
+ },
+ "pretendard": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Pretendard",
+  "upstream": "https://github.com/orioncactus/pretendard"
+ },
+ "primaryfoundryarena": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Primary Foundry — Arena",
+  "upstream": "http://primary-foundry.com/typefaces/arena/"
+ },
+ "prodigysans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Prodigy Sans",
+  "upstream": "https://github.com/weiweihuanghuang/Prodigy-Sans"
+ },
+ "projectblackbird": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Project Blackbird",
+  "upstream": "https://uncut.wtf/sans-serif/project-blackbird/"
+ },
+ "ptsans": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "PT Sans",
+  "upstream": "https://fonts.google.com/specimen/PT+Sans"
+ },
+ "ptserif": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "PT Serif",
+  "upstream": "https://fonts.google.com/specimen/PT+Serif"
+ },
+ "publicsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Public Sans",
+  "upstream": "https://github.com/uswds/public-sans"
+ },
+ "quando": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Quando",
+  "upstream": "https://fonts.google.com/specimen/Quando"
+ },
+ "quattrocento": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Quattrocento",
+  "upstream": "https://fonts.google.com/specimen/Quattrocento"
+ },
+ "queering": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Queering",
+  "upstream": "https://www.adamnac.com/queering"
+ },
+ "rag": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Rag",
+  "upstream": "https://github.com/dennisgrauel/Rag"
+ },
+ "rasa": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Rasa",
+  "upstream": "https://fonts.google.com/specimen/Rasa"
+ },
+ "recursive": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Recursive",
+  "upstream": "https://github.com/arrowtype/recursive"
+ },
+ "redaction": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Redaction",
+  "upstream": "https://www.redaction.us/"
+ },
+ "redhat": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Red Hat",
+  "upstream": "https://github.com/RedHatOfficial/RedHatFont"
+ },
+ "reglo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Reglo",
+  "upstream": "http://osp.kitchen/foundry/reglo/"
+ },
+ "renner": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Renner",
+  "upstream": "http://indestructibletype.com/Renner.html"
+ },
+ "ribes": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Ribes",
+  "upstream": "http://collletttivo.it/"
+ },
+ "roberte": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Roberte",
+  "upstream": "https://typotheque.genderfluid.space/roberte.html"
+ },
+ "roboto": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Roboto",
+  "upstream": "https://github.com/googlefonts/roboto-3-classic"
+ },
+ "robotoflex": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Roboto Flex",
+  "upstream": "https://github.com/googlefonts/roboto-flex"
+ },
+ "robotoserif": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Roboto Serif",
+  "upstream": "https://github.com/googlefonts/roboto-serif"
+ },
+ "rsistance": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Résistance",
+  "upstream": "https://github.com/velvetyne/resistance-generale"
+ },
+ "ruda": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "ruda",
+  "upstream": "https://fonts.google.com/specimen/ruda"
+ },
+ "runic": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Runic",
+  "upstream": "https://github.com/velvetyne/runic"
+ },
+ "saint": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Saint",
+  "upstream": "https://uncut.wtf/display/saint/"
+ },
+ "saintjean": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Saintjean",
+  "upstream": "https://github.com/velvetyne/saintjean"
+ },
+ "savate": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Savate",
+  "upstream": "https://fonts.google.com/specimen/Savate"
+ },
+ "schibstedgrotesk": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Schibsted Grotesk",
+  "upstream": "https://github.com/schibsted/schibsted-grotesk"
+ },
+ "section": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Section",
+  "upstream": "https://github.com/brycewilner/Section"
+ },
+ "signika": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Signika",
+  "upstream": "https://fonts.google.com/specimen/Signika"
+ },
+ "sinkinsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Sinkin Sans",
+  "upstream": "https://www.k-type.com/fonts/sinkin-sans"
+ },
+ "slibinas": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Slibinas",
+  "upstream": "https://www.behance.net/gallery/139952349/Slibinas-%28free-typeface%29"
+ },
+ "sligoil": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Sligoil",
+  "upstream": "https://gitlab.com/velvetyne/sligoil"
+ },
+ "snapitmono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Snap-it Mono",
+  "upstream": "https://usemodify.com/fonts/snap-it"
+ },
+ "sniglet": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Sniglet",
+  "upstream": "https://fonts.google.com/specimen/Sniglet"
+ },
+ "solidemirage": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Solide Mirage",
+  "upstream": "https://gitlab.com/StudioTriple/Solide-Mirage"
+ },
+ "solitus": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Solitus",
+  "upstream": "https://github.com/jhudson100/Solitus-font"
+ },
+ "sono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Sono",
+  "upstream": "https://github.com/sursly/sono"
+ },
+ "sourcecodepro": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Source Code Pro",
+  "upstream": "https://github.com/adobe-fonts/source-code-pro"
+ },
+ "sourcesans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Source Sans",
+  "upstream": "https://github.com/adobe-fonts/source-sans-pro"
+ },
+ "sourceserif": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Source Serif",
+  "upstream": "https://github.com/adobe-fonts/source-serif-pro"
+ },
+ "spacegrotesk": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "beautifulwebtype"
+  ],
+  "name": "Space Grotesk",
+  "upstream": "https://github.com/floriankarsten/space-grotesk"
+ },
+ "spacemono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Space Mono",
+  "upstream": "https://github.com/googlefonts/spacemono"
+ },
+ "spectral": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Spectral",
+  "upstream": "https://github.com/productiontype/spectral"
+ },
+ "spinnaker": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Spinnaker",
+  "upstream": "https://fonts.google.com/specimen/Spinnaker"
+ },
+ "spleen": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Spleen",
+  "upstream": "https://github.com/fcambus/spleen"
+ },
+ "sportinggrotesque": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Sporting-Grotesque",
+  "upstream": "https://gitlab.com/velvetyne/Sporting-Grotesque"
+ },
+ "sprat": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Sprat",
+  "upstream": "https://github.com/EthanNakache/Sprat-type"
+ },
+ "standard": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "uncut"
+  ],
+  "name": "Standard",
+  "upstream": "https://github.com/brycewilner/Standard"
+ },
+ "startseitelobbby24com": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Startseite — lobbby24.com",
+  "upstream": "https://lobbby24.com/Startseite"
+ },
+ "steinbeck": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Steinbeck",
+  "upstream": "http://letters.temporarystate.net/entry/2"
+ },
+ "stepsmono": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Steps Mono",
+  "upstream": "https://gitlab.com/raphaelbastide/steps-mono"
+ },
+ "strichpunktsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Strichpunkt Sans",
+  "upstream": "https://github.com/strichpunkt-design/Strichpunkt_Sans"
+ },
+ "sudo": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Sudo",
+  "upstream": "https://github.com/jenskutilek/sudo-font"
+ },
+ "sundaymasthead": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Sunday Masthead",
+  "upstream": "https://github.com/dennisgrauel/The-Sunday-Paper-fonts"
+ },
+ "swansea": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Swansea",
+  "upstream": "https://uncut.wtf/sans-serif/swansea/"
+ },
+ "tanklager": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Tanklager",
+  "upstream": "https://www.tunera.xyz/fonts/tanklager/"
+ },
+ "tasaorbiter": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype",
+   "uncut"
+  ],
+  "name": "TASA Orbiter",
+  "upstream": "https://github.com/localremotetw/TASA-Typeface-Collection"
+ },
+ "tauri": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Tauri",
+  "upstream": "https://fonts.google.com/specimen/Tauri"
+ },
+ "terminalgrotesque": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Terminal Grotesque",
+  "upstream": "https://gitlab.com/raphaelbastide/Terminal-Grotesque"
+ },
+ "textrenderingtests": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Text Rendering Tests",
+  "upstream": "https://github.com/unicode-org/text-rendering-tests"
+ },
+ "tiktoksans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "TikTok Sans",
+  "upstream": "https://github.com/tiktok/TikTokSans"
+ },
+ "tillana": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Tillana",
+  "upstream": "https://fonts.google.com/specimen/Tillana"
+ },
+ "timesdot": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Times Dot",
+  "upstream": "https://www.librarystack.org/times-dot/"
+ },
+ "timesnewerroman": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Times Newer Roman",
+  "upstream": "https://timesnewerroman.com/"
+ },
+ "tiny": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "TINY",
+  "upstream": "https://github.com/jckfa/tinyfonts"
+ },
+ "trickster": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Trickster",
+  "upstream": "https://gitlab.com/velvetyne/Trickster"
+ },
+ "trille": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Trille",
+  "upstream": "https://trille.xyz/"
+ },
+ "trueno": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Trueno",
+  "upstream": "https://fontlibrary.org/en/font/trueno"
+ },
+ "tulpen": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Tulpen",
+  "upstream": "https://fonts.google.com/specimen/Tulpen"
+ },
+ "typefesse": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Typefesse",
+  "upstream": "https://github.com/velvetyne/Typefesse"
+ },
+ "typismindex": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "typism / index",
+  "upstream": "https://typism.appspot.com/fonts/index"
+ },
+ "ubuntu": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Ubuntu",
+  "upstream": "https://fonts.google.com/specimen/Ubuntu"
+ },
+ "uncutplan8": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Uncut Plan8",
+  "upstream": "https://github.com/kaspernordkvist/uncut_plan8"
+ },
+ "uncutsans": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Uncut Sans",
+  "upstream": "https://github.com/kaspernordkvist/uncut_sans"
+ },
+ "unifrakturcook": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "UnifrakturCook",
+  "upstream": "https://fonts.google.com/specimen/UnifrakturCook"
+ },
+ "unsorted": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Unsorted",
+  "upstream": ""
+ },
+ "urbanist": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Urbanist",
+  "upstream": "https://github.com/coreyhu/Urbanist"
+ },
+ "urwgaramond": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Urw Garamond",
+  "upstream": "https://github.com/rbrito/urw-garamond"
+ },
+ "utara": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Utara",
+  "upstream": "https://lokalcontainer.com/Typeface"
+ },
+ "varfontsofl": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Varfonts Ofl",
+  "upstream": "https://github.com/twardoch/varfonts-ofl"
+ },
+ "vastshadow": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Vast Shadow",
+  "upstream": "https://fonts.google.com/specimen/Vast+Shadow"
+ },
+ "velvelyne": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Velvelyne",
+  "upstream": "https://gitlab.com/mariellenils/Velvelyne"
+ },
+ "vercetti": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Vercetti",
+  "upstream": "https://filipposfragkogiannis.com/fonts/vercetti-regular/"
+ },
+ "vg5000": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "VG5000",
+  "upstream": "https://gitlab.com/velvetyne/vg5000"
+ },
+ "victorianna": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "Victorianna",
+  "upstream": "https://github.com/velvetyne/Victorianna"
+ },
+ "victormono": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "uncut"
+  ],
+  "name": "Victor Mono",
+  "upstream": "https://github.com/rubjo/victor-mono"
+ },
+ "violetsans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena",
+   "uncut"
+  ],
+  "name": "Violet Sans",
+  "upstream": "https://github.com/violetoffice/violet_sans"
+ },
+ "vollkorn": {
+  "choice": "maybe",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Vollkorn",
+  "upstream": "https://fonts.google.com/specimen/Vollkorn"
+ },
+ "voltaire": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Voltaire",
+  "upstream": "https://fonts.google.com/specimen/Voltaire"
+ },
+ "vorsik": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Vorsik",
+  "upstream": "https://www.suvatypefoundry.ee/vorsik/"
+ },
+ "vremenagrotesk": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Vremena Grotesk",
+  "upstream": "https://www.fontspring.com/fonts/abstrkt/vremena"
+ },
+ "wallingford": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Wallingford",
+  "upstream": "https://github.com/eliheuer/wallingford"
+ },
+ "wdrogeitinerary": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [],
+  "name": "W Droge Itinerary",
+  "upstream": ""
+ },
+ "whois": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Whois",
+  "upstream": "https://github.com/raphaelbastide/Whois-mono"
+ },
+ "williwaw": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Williwaw",
+  "upstream": "https://www.behance.net/gallery/60195151/WILLIWAW-A-free-old-style-typeface"
+ },
+ "worksans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Work Sans",
+  "upstream": "https://github.com/weiweihuanghuang/Work-Sans"
+ },
+ "wremena": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Wremena",
+  "upstream": "http://typefaces.temporarystate.net/preview/Wremena"
+ },
+ "wu3segments": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Wu3 Segments",
+  "upstream": "https://github.com/gheja/wu3-segments"
+ },
+ "yaldevi": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Yaldevi",
+  "upstream": "https://github.com/mooniak/yaldevi-fonts"
+ },
+ "yantramanav": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "arena"
+  ],
+  "name": "Yantramanav",
+  "upstream": "https://fonts.google.com/specimen/Yantramanav"
+ },
+ "yatraone": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "womxn"
+  ],
+  "name": "Yatra One",
+  "upstream": "https://fonts.google.com/specimen/Yatra+One"
+ },
+ "youngserif": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Young Serif",
+  "upstream": "https://fonts.google.com/specimen/Young+Serif"
+ },
+ "zalandosans": {
+  "choice": "yes",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Zalando Sans",
+  "upstream": "https://github.com/zalando/sans"
+ },
+ "zarathustra": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut",
+   "womxn"
+  ],
+  "name": "Zarathustra",
+  "upstream": "https://github.com/lorene-cn/zarathustra-typeface"
+ },
+ "zenkakugothicnew": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "uncut"
+  ],
+  "name": "Zen Kaku Gothic New",
+  "upstream": "https://fonts.google.com/specimen/Zen+Kaku+Gothic+New"
+ },
+ "zillaslab": {
+  "choice": "no",
+  "date": "2026-12-08",
+  "lists": [
+   "beautifulwebtype"
+  ],
+  "name": "Zilla Slab",
+  "upstream": "https://github.com/mozilla/zilla-slab"
+ }
+}

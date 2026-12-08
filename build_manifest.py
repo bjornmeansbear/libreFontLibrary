@@ -5,6 +5,7 @@
   audit/libretype-channel.json    the are.na channel — where finds land first
   audit/velvetyne-*.json          Velvetyne, taken whole: site catalog + GitLab
   google-fonts.txt                Google Fonts picks (embed URL or names)
+  lists/decisions.json            yes and no answers from review.py
   audit/google-fonts.json         Google's catalog — resolves names and unknowns
   the font files in this repo     what's actually installed today
 
@@ -52,6 +53,8 @@ VELVETYNE_GH_ALIAS = {"BluuNext": "Bluu Next", "resistance-generale": "Résistan
 
 RENAME = {"plex": "IBM Plex", "cormorantgaramond": "Cormorant", "dejavu": "DejaVu",
           "gnugrotesk": "GNU Grotesk", "redhat": "Red Hat"}
+
+DROPPED = {"Garamond No. 8", "Urw Garamond"}   # removed 2026-11-24
 
 # One list entry that is really several upstreams.
 SPLIT = {
@@ -146,6 +149,8 @@ HAND_LICENSE = {
 }
 
 NOTES = {
+    "EB Garamond": "Added 2026-11-24 for the bjorn-design roster. Georg Duffner, Octavio Pardo. "
+                   "OFL confirmed from google/fonts ofl/ebgaramond (OFL.txt, METADATA.pb).",
     "Jabin": "Not libre. Personal use only, all rights reserved; take it out of this public repo.",
     "HK Grotesk": "Hanken Grotesk on Google Fonts is its OFL successor.",
     "Minipax": "Retired from Velvetyne's catalogue; still available.",
@@ -317,6 +322,14 @@ if picks.exists():
             else:
                 unknown_picks.append(n)
 
+# --- 4b. faces said yes to in review.py, from other people's lists (lists.py)
+yes = ROOT / "lists/decisions.json"
+if yes.exists():
+    for d in json.loads(yes.read_text()).values():
+        if d["choice"] == "yes":
+            for source in d["lists"]:
+                add(d["name"], d["upstream"], source)
+
 # --- 5. known upstreams, umbrella prefixes, local names
 for name, url in UPSTREAM.items():
     add(name)["upstream"] = clean_url(url)   # curated: overrides the sources
@@ -330,6 +343,13 @@ for prefix, name in LOCAL.items():
 for src in sorted((ROOT / "Families").glob("*/.source.json")):
     d = json.loads(src.read_text())
     add(d["name"], d["upstream"], "Families")
+
+# Taken out on purpose, here or by a "no" in review.py. Their old sources still
+# name them, so drop them here. Files already in Families/ are left alone.
+dropped = {norm(n) for n in DROPPED}
+if yes.exists():
+    dropped |= {norm(d["name"]) for d in json.loads(yes.read_text()).values() if d["choice"] == "no"}
+families = {k: f for k, f in families.items() if norm(f["name"]) not in dropped}
 
 # --- 6. claim this repo's files by longest matching prefix
 files = sorted(p for p in ROOT.rglob("*") if p.suffix.lower() in FONT_EXT
@@ -457,6 +477,8 @@ skip_globs = [l.strip() for l in skip_file.read_text().splitlines()
 install, skipped, held = [], 0, 0
 for src in sorted((ROOT / "Families").glob("*/.source.json")):
     d = json.loads(src.read_text())
+    if norm(d["name"]) in dropped:
+        continue
     var = [f for f in d["files"] if IS_VAR.search(f)]
     covered = {base_prefix(f) for f in var}
     for f in d["files"]:

@@ -1,0 +1,2450 @@
+{
+ "about": {
+  "name": "UNCUT.wtf",
+  "url": "https://uncut.wtf/"
+ },
+ "fonts": [
+  {
+   "slug": "trille",
+   "name": "Trille",
+   "designer": "Paw Poulsen",
+   "category": "display",
+   "page": "https://uncut.wtf/display/trille/",
+   "upstream": "https://trille.xyz/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 8,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/trille.svg"
+  },
+  {
+   "slug": "cambrian",
+   "name": "Cambrian",
+   "designer": "Andy Li",
+   "category": "display",
+   "page": "https://uncut.wtf/display/cambrian/",
+   "upstream": "https://uncut.wtf/display/cambrian/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/cambrian.svg"
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini",
+   "designer": "Hiya Singh",
+   "category": "display",
+   "page": "https://uncut.wtf/display/gemini/",
+   "upstream": "https://hiyaaaaa.com/gemini/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gemini.svg"
+  },
+  {
+   "slug": "gloock",
+   "name": "Gloock",
+   "designer": "Duarte Pinto",
+   "category": "display",
+   "page": "https://uncut.wtf/display/gloock/",
+   "upstream": "https://github.com/duartp/gloock",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/duartp/gloock/HEAD/fonts/otf/Gloock-Regular.otf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gloock.svg"
+  },
+  {
+   "slug": "gap-sans",
+   "name": "Gap Sans",
+   "designer": "Antoine Sigur",
+   "category": "display",
+   "page": "https://uncut.wtf/display/gap-sans/",
+   "upstream": "https://github.com/Interstices-/GapSans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Interstices-/GapSans/HEAD/fonts/webfont/gapsans-webfont.woff2",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gap-sans.svg"
+  },
+  {
+   "slug": "hikaru-mono",
+   "name": "HIKARU MONO",
+   "designer": "Antoine Sigur",
+   "category": "display",
+   "page": "https://uncut.wtf/display/hikaru-mono/",
+   "upstream": "https://github.com/AntoineVRM/VRM-HIKARU",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/AntoineVRM/VRM-HIKARU/HEAD/HIKARUMONO-Regular.otf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/hikaru-mono.svg"
+  },
+  {
+   "slug": "galgo",
+   "name": "Galgo",
+   "designer": "Giulia Boggio",
+   "category": "display",
+   "page": "https://uncut.wtf/display/galgo/",
+   "upstream": "https://uncut.wtf/display/galgo/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/galgo.svg"
+  },
+  {
+   "slug": "granturismo",
+   "name": "Granturismo",
+   "designer": "Nathan Laurent",
+   "category": "display",
+   "page": "https://uncut.wtf/display/granturismo/",
+   "upstream": "https://nathanlaurent.github.io/granturismo.html",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 7,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/granturismo.svg"
+  },
+  {
+   "slug": "sunday-masthead",
+   "name": "Sunday Masthead",
+   "designer": "Dennis Grauel",
+   "category": "display",
+   "page": "https://uncut.wtf/display/sunday-masthead/",
+   "upstream": "https://github.com/dennisgrauel/The-Sunday-Paper-fonts",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/dennisgrauel/The-Sunday-Paper-fonts/HEAD/Sunday%20TB%20Hand/fonts/woff/SundayTBHand-Regular.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/sunday-masthead.svg"
+  },
+  {
+   "slug": "frick",
+   "name": "Frick",
+   "designer": "Dennis Grauel",
+   "category": "display",
+   "page": "https://uncut.wtf/display/frick/",
+   "upstream": "https://github.com/dennisgrauel/Frick",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/dennisgrauel/Frick/HEAD/fonts/woff/Frick0.3-Regular.woff2",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/frick.svg"
+  },
+  {
+   "slug": "utara",
+   "name": "Utara",
+   "designer": "Deni Anggara, Fadhl Haqq",
+   "category": "display",
+   "page": "https://uncut.wtf/display/utara/",
+   "upstream": "https://lokalcontainer.com/Typeface",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/utara.svg"
+  },
+  {
+   "slug": "lc-mogi",
+   "name": "LC Mogi",
+   "designer": "Deni Anggara, Fadhl Haqq",
+   "category": "display",
+   "page": "https://uncut.wtf/display/lc-mogi/",
+   "upstream": "https://lokalcontainer.com/Typeface",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lc-mogi.svg"
+  },
+  {
+   "slug": "heal-the-web",
+   "name": "Heal the Web",
+   "designer": "Rainbow Unicorn, Jakub Kanior",
+   "category": "display",
+   "page": "https://uncut.wtf/display/heal-the-web/",
+   "upstream": "https://healtheweb.site/",
+   "license": "Mozilla Public License Version 2.0",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/heal-the-web.svg"
+  },
+  {
+   "slug": "roberte",
+   "name": "Roberte",
+   "designer": "Eugénie Bidaut",
+   "category": "display",
+   "page": "https://uncut.wtf/display/roberte/",
+   "upstream": "https://typotheque.genderfluid.space/roberte.html",
+   "license": "Open Inclusifve Fonte License",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/roberte.svg"
+  },
+  {
+   "slug": "queering",
+   "name": "Queering",
+   "designer": "Adam Naccarato",
+   "category": "display",
+   "page": "https://uncut.wtf/display/queering/",
+   "upstream": "https://www.adamnac.com/queering",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/queering.svg"
+  },
+  {
+   "slug": "slibinas",
+   "name": "Slibinas",
+   "designer": "Maksim Nikiškin",
+   "category": "display",
+   "page": "https://uncut.wtf/display/slibinas/",
+   "upstream": "https://www.behance.net/gallery/139952349/Slibinas-%28free-typeface%29",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/slibinas.svg"
+  },
+  {
+   "slug": "garamon-d-t",
+   "name": "Garamon(d/t)",
+   "designer": "Paul Tubert",
+   "category": "display",
+   "page": "https://uncut.wtf/display/garamon-d-t/",
+   "upstream": "https://fonderie.download/garamondt.html",
+   "license": "WTFPL",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/garamon-d-t.svg"
+  },
+  {
+   "slug": "cakra",
+   "name": "Cakra",
+   "designer": "OomType",
+   "category": "display",
+   "page": "https://uncut.wtf/display/cakra/",
+   "upstream": "https://www.cakra.oomtype.com/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/cakra.svg"
+  },
+  {
+   "slug": "blocks-on-blocks",
+   "name": "Blocks on Blocks",
+   "designer": "Rory King",
+   "category": "display",
+   "page": "https://uncut.wtf/display/blocks-on-blocks/",
+   "upstream": "https://github.com/nervousattack/BLOCKS-ON-BLOCKS",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/nervousattack/BLOCKS-ON-BLOCKS/HEAD/BLOCKS-ONBLOCKS.otf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/blocks-on-blocks.svg"
+  },
+  {
+   "slug": "geom",
+   "name": "Geom",
+   "designer": "cedric-muuller",
+   "category": "display",
+   "page": "https://uncut.wtf/display/geom/",
+   "upstream": "https://github.com/D0MIN0KID/GEOM",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/D0MIN0KID/GEOM/HEAD/GEOM_REGULAR/WEB/CMGeom-Regular.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/geom.svg"
+  },
+  {
+   "slug": "gtl001",
+   "name": "GTL001",
+   "designer": "Eli Heuer",
+   "category": "display",
+   "page": "https://uncut.wtf/display/gtl001/",
+   "upstream": "https://github.com/eliheuer/GTL001",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/eliheuer/GTL001/HEAD/documentation/specimen_fonts/GTL001-Regular.ttf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gtl001.svg"
+  },
+  {
+   "slug": "saint",
+   "name": "Saint",
+   "designer": "Liza Dushnota",
+   "category": "display",
+   "page": "https://uncut.wtf/display/saint/",
+   "upstream": "https://uncut.wtf/display/saint/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/saint.svg"
+  },
+  {
+   "slug": "getai-grotesk-display",
+   "name": "Getai Grotesk Display",
+   "designer": "Sylvester Tan",
+   "category": "display",
+   "page": "https://uncut.wtf/display/getai-grotesk-display/",
+   "upstream": "https://deathoftypography.com/getai-grotesk-display/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/getai-grotesk-display.svg"
+  },
+  {
+   "slug": "destra",
+   "name": "Destra",
+   "designer": "Cédric Rossignol-Brunet",
+   "category": "display",
+   "page": "https://uncut.wtf/display/destra/",
+   "upstream": "http://fonderiz.fr/destra/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/destra.svg"
+  },
+  {
+   "slug": "basteleur",
+   "name": "Basteleur",
+   "designer": "Keussel",
+   "category": "display",
+   "page": "https://uncut.wtf/display/basteleur/",
+   "upstream": "https://velvetyne.fr/fonts/basteleur/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/basteleur.svg"
+  },
+  {
+   "slug": "louise",
+   "name": "Louise",
+   "designer": "Ange Degheest, Eugénie Bidaut",
+   "category": "display",
+   "page": "https://uncut.wtf/display/louise/",
+   "upstream": "https://velvetyne.fr/fonts/degheest/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/louise.svg"
+  },
+  {
+   "slug": "picnic",
+   "name": "PicNic",
+   "designer": "Marielle Nils",
+   "category": "display",
+   "page": "https://uncut.wtf/display/picnic/",
+   "upstream": "https://velvetyne.fr/fonts/picnic/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/picnic.svg"
+  },
+  {
+   "slug": "aventine",
+   "name": "Aventine",
+   "designer": "Stephen French",
+   "category": "display",
+   "page": "https://uncut.wtf/display/aventine/",
+   "upstream": "https://www.behance.net/gallery/69526881/AVENTINE-Free-Oldstyle-Typeface",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/aventine.svg"
+  },
+  {
+   "slug": "betatron",
+   "name": "Betatron",
+   "designer": "CoType Foundry",
+   "category": "display",
+   "page": "https://uncut.wtf/display/betatron/",
+   "upstream": "https://cotypefoundry.com/our-fonts/betatron/",
+   "license": "Attribution-NoDerivatives 4.0 International",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/betatron.svg"
+  },
+  {
+   "slug": "kulture-type",
+   "name": "Kultüre",
+   "designer": "Leonit Gashi",
+   "category": "display",
+   "page": "https://uncut.wtf/display/kulture-type/",
+   "upstream": "https://uncut.wtf/display/kulture-type/",
+   "license": "GNU General Public License v3.0",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/kulture-type.svg"
+  },
+  {
+   "slug": "honey",
+   "name": "Honey",
+   "designer": "Melina Sweet",
+   "category": "display",
+   "page": "https://uncut.wtf/display/honey/",
+   "upstream": "https://www.onlyanother.co/honey",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/honey.svg"
+  },
+  {
+   "slug": "fablab",
+   "name": "Fablab",
+   "designer": "Amélie Dumont",
+   "category": "display",
+   "page": "https://uncut.wtf/display/fablab/",
+   "upstream": "https://gitlab.com/ameliedumont/fonts",
+   "license": "GNU General Public License v3.0",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fablab.svg"
+  },
+  {
+   "slug": "solide",
+   "name": "Solide Mirage",
+   "designer": "Jérémy Landes, Walid Bouchouchi",
+   "category": "display",
+   "page": "https://uncut.wtf/display/solide/",
+   "upstream": "https://velvetyne.fr/fonts/solide-mirage/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/solide.svg"
+  },
+  {
+   "slug": "le-murmure",
+   "name": "Le Murmure",
+   "designer": "Jérémy Landes, Alex Slobzheninov, George Triantafyllakos",
+   "category": "display",
+   "page": "https://uncut.wtf/display/le-murmure/",
+   "upstream": "http://velvetyne.fr/fonts/le-murmure/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/le-murmure.svg"
+  },
+  {
+   "slug": "format-1452",
+   "name": "format 1452",
+   "designer": "Frank Adebiaye, Anton Moglia",
+   "category": "display",
+   "page": "https://uncut.wtf/display/format-1452/",
+   "upstream": "https://www.velvetyne.fr/fonts/format-1452/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/format-1452.svg"
+  },
+  {
+   "slug": "cirruscumulus",
+   "name": "CirrusCumulus",
+   "designer": "Clara Sambot",
+   "category": "display",
+   "page": "https://uncut.wtf/display/cirruscumulus/",
+   "upstream": "https://www.velvetyne.fr/fonts/cirruscumulus/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/cirruscumulus.svg"
+  },
+  {
+   "slug": "cat-eckmann",
+   "name": "CAT Eckmann",
+   "designer": "Peter Wiegel",
+   "category": "display",
+   "page": "https://uncut.wtf/display/cat-eckmann/",
+   "upstream": "http://www.peter-wiegel.de/eckmann.html",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/cat-eckmann.svg"
+  },
+  {
+   "slug": "ribes",
+   "name": "Ribes",
+   "designer": "Luigi Gorlero",
+   "category": "display",
+   "page": "https://uncut.wtf/display/ribes/",
+   "upstream": "http://collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/ribes.svg"
+  },
+  {
+   "slug": "phosphene",
+   "name": "Phosphène",
+   "designer": "Jeanne Saliou",
+   "category": "display",
+   "page": "https://uncut.wtf/display/phosphene/",
+   "upstream": "https://uncut.wtf/display/phosphene/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/phosphene.svg"
+  },
+  {
+   "slug": "boris",
+   "name": "Boris",
+   "designer": "Giulia Boggio",
+   "category": "display",
+   "page": "https://uncut.wtf/display/boris/",
+   "upstream": "https://www.behance.net/gallery/129274943/Boris-Free-Playful-Display-Font",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/boris.svg"
+  },
+  {
+   "slug": "handjet",
+   "name": "Handjet",
+   "designer": "David Březina",
+   "category": "display",
+   "page": "https://uncut.wtf/display/handjet/",
+   "upstream": "https://github.com/rosettatype/handjet",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/rosettatype/handjet/HEAD/fonts/Handjet%5BELGR%2CELSH%2Cwght%5D.woff2",
+   "styles": {
+    "count": 9,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/handjet.svg"
+  },
+  {
+   "slug": "nultien",
+   "name": "NulTien",
+   "designer": "Constantine Belias",
+   "category": "display",
+   "page": "https://uncut.wtf/display/nultien/",
+   "upstream": "https://uncut.wtf/display/nultien/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/nultien.svg"
+  },
+  {
+   "slug": "ouroboros",
+   "name": "Ouroboros",
+   "designer": "ariel-martín-pérez",
+   "category": "display",
+   "page": "https://uncut.wtf/display/ouroboros/",
+   "upstream": "https://velvetyne.fr/fonts/ouroboros/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/ouroboros.svg"
+  },
+  {
+   "slug": "escapist-diaries",
+   "name": "Escapist Diaries",
+   "designer": "Alíz Stocker",
+   "category": "display",
+   "page": "https://uncut.wtf/display/escapist-diaries/",
+   "upstream": "https://www.suvatypefoundry.ee/escapistdiaries/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/escapist-diaries.svg"
+  },
+  {
+   "slug": "gulax",
+   "name": "Gulax",
+   "designer": "Morgan Gilbert, Anton Moglia",
+   "category": "display",
+   "page": "https://uncut.wtf/display/gulax/",
+   "upstream": "https://velvetyne.fr/fonts/gulax/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gulax.svg"
+  },
+  {
+   "slug": "trickster",
+   "name": "Trickster",
+   "designer": "Jean-Baptiste Morizot",
+   "category": "display",
+   "page": "https://uncut.wtf/display/trickster/",
+   "upstream": "https://velvetyne.fr/fonts/trickster/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/trickster.svg"
+  },
+  {
+   "slug": "outward",
+   "name": "Outward",
+   "designer": "Raoul Audouin",
+   "category": "display",
+   "page": "https://uncut.wtf/display/outward/",
+   "upstream": "https://velvetyne.fr/fonts/outward/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/outward.svg"
+  },
+  {
+   "slug": "tanklager",
+   "name": "Tanklager",
+   "designer": "Ariel Martín Pérez",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/tanklager/",
+   "upstream": "https://www.tunera.xyz/fonts/tanklager/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/tanklager.svg"
+  },
+  {
+   "slug": "opening-hours-sans",
+   "name": "Opening Hours Sans",
+   "designer": "Opening Hours Studio",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/opening-hours-sans/",
+   "upstream": "https://github.com/opening-hours-studio/opening-hours-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/opening-hours-studio/opening-hours-sans/HEAD/fonts/OpeningHoursSans-Regular.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/opening-hours-sans.svg"
+  },
+  {
+   "slug": "lt-institute",
+   "name": "LT Institute",
+   "designer": "Daniel Lyons",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/lt-institute/",
+   "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lt-institute.svg"
+  },
+  {
+   "slug": "geist",
+   "name": "Geist",
+   "designer": "Vercel, Basement Studio",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/geist/",
+   "upstream": "https://vercel.com/font",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 9,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/geist.svg"
+  },
+  {
+   "slug": "berlin-grotesk",
+   "name": "Berlin Grotesk",
+   "designer": "Christopher Dalamagas",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/berlin-grotesk/",
+   "upstream": "https://uncut.wtf/sans-serif/berlin-grotesk/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/berlin-grotesk.svg"
+  },
+  {
+   "slug": "hedvig-letters-sans",
+   "name": "Hedvig Letters Sans",
+   "designer": "Kanon Foundry",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/hedvig-letters-sans/",
+   "upstream": "https://github.com/KanonFoundry/HedvigLetters",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/KanonFoundry/HedvigLetters/HEAD/fonts/HedvigLettersSans/webfonts/HedvigLettersSans-Regular.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/hedvig-letters-sans.svg"
+  },
+  {
+   "slug": "liga-sans",
+   "name": "Liga Sans",
+   "designer": "Nathan Laurent",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/liga-sans/",
+   "upstream": "https://github.com/NathanLaurent/Liga-Sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/NathanLaurent/Liga-Sans/HEAD/LigaSans-Bold.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/liga-sans.svg"
+  },
+  {
+   "slug": "overused-grotesk",
+   "name": "Overused Grotesk",
+   "designer": "RandomMaerks",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/overused-grotesk/",
+   "upstream": "https://github.com/RandomMaerks/Overused-Grotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/HEAD/fonts/variable/OverusedGrotesk-VF.woff2",
+   "styles": {
+    "count": 16,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/overused-grotesk.svg"
+  },
+  {
+   "slug": "rag",
+   "name": "Rag",
+   "designer": "Dennis Grauel",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/rag/",
+   "upstream": "https://github.com/dennisgrauel/Rag",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/dennisgrauel/Rag/HEAD/fonts/woff/Rag-Regular.woff2",
+   "styles": {
+    "count": 7,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/rag.svg"
+  },
+  {
+   "slug": "inclusive-sans",
+   "name": "Inclusive Sans",
+   "designer": "Olivia King",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/inclusive-sans/",
+   "upstream": "https://github.com/LivKing/Inclusive-Sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/LivKing/Inclusive-Sans/HEAD/fonts/webfonts/InclusiveSans%5Bwght%5D.woff2",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/inclusive-sans.svg"
+  },
+  {
+   "slug": "bdo-grotesk",
+   "name": "BDO Grotesk",
+   "designer": "Deni Anggara, Fadhl Haqq",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/bdo-grotesk/",
+   "upstream": "https://lokalcontainer.com/Typeface",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 7,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/bdo-grotesk.svg"
+  },
+  {
+   "slug": "tasa-orbiter",
+   "name": "TASA Orbiter",
+   "designer": "Local Remote",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/tasa-orbiter/",
+   "upstream": "https://github.com/adrianzwz/TASA-Typeface-Collection",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 13,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/tasa-orbiter.svg"
+  },
+  {
+   "slug": "giphurs",
+   "name": "Giphurs",
+   "designer": "Corne2Plum3",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/giphurs/",
+   "upstream": "https://github.com/Corne2Plum3/Giphurs",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Corne2Plum3/Giphurs/HEAD/fonts/webfonts/Giphurs%5Bwght%5D.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/giphurs.svg"
+  },
+  {
+   "slug": "instrument-sans",
+   "name": "Instrument Sans",
+   "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/instrument-sans/",
+   "upstream": "https://github.com/Instrument/instrument-sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Instrument/instrument-sans/HEAD/fonts/webfonts/InstrumentSans-Regular.woff2",
+   "styles": {
+    "count": 24,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/instrument-sans.svg"
+  },
+  {
+   "slug": "amiamie",
+   "name": "Amiamie",
+   "designer": "Mirat Masson",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/amiamie/",
+   "upstream": "https://typotheque.genderfluid.space/amiamie.html",
+   "license": "Open Inclusifve Fonte License",
+   "specimen": "",
+   "styles": {
+    "count": 10,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/amiamie.svg"
+  },
+  {
+   "slug": "haskoy",
+   "name": "Hasköy",
+   "designer": "Ertekin Erdin",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/haskoy/",
+   "upstream": "https://haskoy.ertekinn.com/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 16,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/haskoy.svg"
+  },
+  {
+   "slug": "vercetti",
+   "name": "Vercetti",
+   "designer": "Filippos Fragkogiannis, Richard Mandona",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/vercetti/",
+   "upstream": "https://filipposfragkogiannis.com/fonts/vercetti-regular/",
+   "license": "Licence Amicale V.0.2",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/vercetti.svg"
+  },
+  {
+   "slug": "aspekta",
+   "name": "Aspekta",
+   "designer": "Ivo Dolenc",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/aspekta/",
+   "upstream": "https://github.com/ivodolenc/aspekta",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/ivodolenc/aspekta/HEAD/packages/fonts/variable/AspektaVF.woff2",
+   "styles": {
+    "count": 10,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/aspekta.svg"
+  },
+  {
+   "slug": "barlaxent",
+   "name": "Barlaxent",
+   "designer": "Jeremy Tribby",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/barlaxent/",
+   "upstream": "http://typotheque.le75.be/#barlaxent",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/barlaxent.svg"
+  },
+  {
+   "slug": "swansea",
+   "name": "Swansea",
+   "designer": "Roger White",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/swansea/",
+   "upstream": "https://uncut.wtf/sans-serif/swansea/",
+   "license": "Public domain",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/swansea.svg"
+  },
+  {
+   "slug": "milford",
+   "name": "Milford",
+   "designer": "Roger White",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/milford/",
+   "upstream": "https://uncut.wtf/sans-serif/milford/",
+   "license": "Public domain",
+   "specimen": "",
+   "styles": {
+    "count": 12,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/milford.svg"
+  },
+  {
+   "slug": "dindong",
+   "name": "DINdong",
+   "designer": "Clara Sambot",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/dindong/",
+   "upstream": "https://typotheque.genderfluid.space/DINdong.html",
+   "license": "Open Inclusifve Fonte License",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/dindong.svg"
+  },
+  {
+   "slug": "perun",
+   "name": "Perun",
+   "designer": "Stefan Peev",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/perun/",
+   "upstream": "https://github.com/StefanPeev/Perun",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/StefanPeev/Perun/HEAD/fontra_alternative_build/Normal/variable_woff2/Perun-VF.woff2",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/perun.svg"
+  },
+  {
+   "slug": "bertioga-sans",
+   "name": "Bertioga Sans",
+   "designer": "Cristiano Sobral",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/bertioga-sans/",
+   "upstream": "https://github.com/cssobral2013/Bertioga-Sans",
+   "license": "GNU General Public License v2.0",
+   "specimen": "https://raw.githubusercontent.com/cssobral2013/Bertioga-Sans/HEAD/web/BertiogaSans-Regular.woff2",
+   "styles": {
+    "count": 16,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/bertioga-sans.svg"
+  },
+  {
+   "slug": "fudd",
+   "name": "Fudd",
+   "designer": "Matthew Welch",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/fudd/",
+   "upstream": "https://squaregear.net/fonts/fudd.html",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fudd.svg"
+  },
+  {
+   "slug": "marynata",
+   "name": "Marynata",
+   "designer": "Kasia Wojciechowska",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/marynata/",
+   "upstream": "https://github.com/kasiawojciechowska/Marynata-Typeface",
+   "license": "Attribution 4.0 International",
+   "specimen": "https://raw.githubusercontent.com/kasiawojciechowska/Marynata-Typeface/HEAD/Marynata-BETA-Regular.otf",
+   "styles": null,
+   "wordmark": "https://uncut.wtf/assets/images/marynata.svg"
+  },
+  {
+   "slug": "pretendard",
+   "name": "Pretendard",
+   "designer": "Hyung-jin Kil",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/pretendard/",
+   "upstream": "https://github.com/orioncactus/pretendard",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/orioncactus/pretendard/HEAD/packages/pretendard/dist/web/static/woff2/Pretendard-Regular.woff2",
+   "styles": {
+    "count": 9,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/pretendard.svg"
+  },
+  {
+   "slug": "solitus",
+   "name": "Solitus",
+   "designer": "J Hudson",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/solitus/",
+   "upstream": "https://github.com/jhudson100/Solitus-font",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/jhudson100/Solitus-font/HEAD/Solitus.ttf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/solitus.svg"
+  },
+  {
+   "slug": "abordage",
+   "name": "Abordage",
+   "designer": "Ange Degheest, Eugénie Bidaut",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/abordage/",
+   "upstream": "https://velvetyne.fr/fonts/degheest/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/abordage.svg"
+  },
+  {
+   "slug": "uncut-sans",
+   "name": "Uncut Sans",
+   "designer": "UNCUT.wtf",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/uncut-sans/",
+   "upstream": "https://github.com/kaspernordkvist/uncut_sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/kaspernordkvist/uncut_sans/HEAD/Webfonts/UncutSans-Regular.woff2",
+   "styles": {
+    "count": 12,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/uncut-sans.svg"
+  },
+  {
+   "slug": "zen-kaku-gothic-new",
+   "name": "Zen Kaku Gothic New",
+   "designer": "Yoshimichi Ohira",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/zen-kaku-gothic-new/",
+   "upstream": "https://fonts.google.com/specimen/Zen+Kaku+Gothic+New",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/zen-kaku-gothic-new.svg"
+  },
+  {
+   "slug": "miedinger",
+   "name": "Miedinger*",
+   "designer": "Owen Earl",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/miedinger/",
+   "upstream": "https://github.com/indestructible-type/Miedinger",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/indestructible-type/Miedinger/HEAD/Finished/Bold/Miedinger%2A-Bold.otf",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/miedinger.svg"
+  },
+  {
+   "slug": "porpora",
+   "name": "Porpora",
+   "designer": "Davide Montesano",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/porpora/",
+   "upstream": "http://collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/porpora.svg"
+  },
+  {
+   "slug": "milkman",
+   "name": "Milkman",
+   "designer": "Giulia Boggio",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/milkman/",
+   "upstream": "https://uncut.wtf/sans-serif/milkman/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/milkman.svg"
+  },
+  {
+   "slug": "fungis",
+   "name": "FUNGIS",
+   "designer": "Milena Leimig",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/fungis/",
+   "upstream": "https://www.behance.net/gallery/119722547/FUNGIS-Free-Typeface",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fungis.svg"
+  },
+  {
+   "slug": "konstant-grotesk",
+   "name": "Konstant Grotesk Neue",
+   "designer": "Stephen French",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/konstant-grotesk/",
+   "upstream": "https://www.behance.net/gallery/79470103/Konstant-Grotesk-Neue-Free-Font",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/konstant-grotesk.svg"
+  },
+  {
+   "slug": "anderson-grotesk",
+   "name": "Anderson Grotesk",
+   "designer": "Stephen French",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/anderson-grotesk/",
+   "upstream": "https://www.behance.net/gallery/58071711/Anderson-Grotesk-A-free-font-family",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 9,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/anderson-grotesk.svg"
+  },
+  {
+   "slug": "reglo",
+   "name": "Reglo",
+   "designer": "Sebastien Sanfilippo",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/reglo/",
+   "upstream": "http://osp.kitchen/foundry/reglo/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/reglo.svg"
+  },
+  {
+   "slug": "alfphabet",
+   "name": "Alfphabet",
+   "designer": "Karl Bassil, Pierre Huyghebaert, Ludi Loiseau, Jérémy Landes",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/alfphabet/",
+   "upstream": "http://osp.kitchen/foundry/alfphabet/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/alfphabet.svg"
+  },
+  {
+   "slug": "project-blackbird",
+   "name": "Project Blackbird",
+   "designer": "Leonit Gashi",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/project-blackbird/",
+   "upstream": "https://uncut.wtf/sans-serif/project-blackbird/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/project-blackbird.svg"
+  },
+  {
+   "slug": "fibel-nord",
+   "name": "Fibel Nord",
+   "designer": "Peter Wiegel",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/fibel-nord/",
+   "upstream": "http://www.peter-wiegel.de/Fibel.html",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fibel-nord.svg"
+  },
+  {
+   "slug": "cat-neuzeit",
+   "name": "CAT Neuzeit",
+   "designer": "Peter Wiegel",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/cat-neuzeit/",
+   "upstream": "http://www.peter-wiegel.de/CAT_Neuzeit.html",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/cat-neuzeit.svg"
+  },
+  {
+   "slug": "dauphine",
+   "name": "Dauphine",
+   "designer": "Charles Mazé, Coline Sunier, Alexandre Leray, Stéphanie Vilayphiou",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/dauphine/",
+   "upstream": "http://www.esad-gv.fr/media/images/Identite/%C3%89SAD%E2%80%A2%E2%80%A2_Dauphine_DEF.zip",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/dauphine.svg"
+  },
+  {
+   "slug": "hauora-sans",
+   "name": "Hauora Sans",
+   "designer": "Wayne Shih",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/hauora-sans/",
+   "upstream": "https://github.com/WCYS-Co/Hauora-Sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/WCYS-Co/Hauora-Sans/HEAD/fonts/webfonts/Hauora-Regular.woff2",
+   "styles": {
+    "count": 7,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/hauora-sans.svg"
+  },
+  {
+   "slug": "optician-sans",
+   "name": "Optician Sans",
+   "designer": "Simen Schikulski",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/optician-sans/",
+   "upstream": "https://github.com/anewtypeofinterference/Optician-Sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/anewtypeofinterference/Optician-Sans/HEAD/Web-PS/Optician-Sans.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/optician-sans.svg"
+  },
+  {
+   "slug": "prodigy-sans",
+   "name": "Prodigy Sans",
+   "designer": "Wei Huang",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/prodigy-sans/",
+   "upstream": "https://github.com/weiweihuanghuang/Prodigy-Sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/weiweihuanghuang/Prodigy-Sans/HEAD/fonts/webfonts/WOFF2/ProdigySans-Regular.woff2",
+   "styles": {
+    "count": 19,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/prodigy-sans.svg"
+  },
+  {
+   "slug": "micro-grotesk",
+   "name": "Micro Grotesk",
+   "designer": "Eli Heuer",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/micro-grotesk/",
+   "upstream": "https://github.com/eliheuer/micro-grotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/eliheuer/micro-grotesk/HEAD/fonts/MicroGrotesk%5Bwght%5D.ttf",
+   "styles": {
+    "count": 9,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/micro-grotesk.svg"
+  },
+  {
+   "slug": "gnu-grotesk",
+   "name": "Gnu Grotesk",
+   "designer": "Eli Heuer",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/gnu-grotesk/",
+   "upstream": "https://github.com/eliheuer/gnugrotesk",
+   "license": "Unspecified",
+   "specimen": "https://raw.githubusercontent.com/eliheuer/gnugrotesk/HEAD/fonts/GNUGrotesk-VF.ttf",
+   "styles": {
+    "count": 2,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/gnu-grotesk.svg"
+  },
+  {
+   "slug": "vorsik",
+   "name": "Vorsik",
+   "designer": "Karri Kaljend",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/vorsik/",
+   "upstream": "https://www.suvatypefoundry.ee/vorsik/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/vorsik.svg"
+  },
+  {
+   "slug": "libre-office-sans",
+   "name": "Libre Office Sans",
+   "designer": "Andree Paat",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/libre-office-sans/",
+   "upstream": "https://www.suvatypefoundry.ee/libre-office-sans/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/libre-office-sans.svg"
+  },
+  {
+   "slug": "lunchtype",
+   "name": "Lunchtype",
+   "designer": "Stefan Wetterstrand",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/lunchtype/",
+   "upstream": "https://uncut.wtf/sans-serif/lunchtype/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 12,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lunchtype.svg"
+  },
+  {
+   "slug": "logisoso",
+   "name": "Logisoso",
+   "designer": "Mathieu Gabiot",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/logisoso/",
+   "upstream": "http://osp.kitchen/foundry/logisoso/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/logisoso.svg"
+  },
+  {
+   "slug": "breite-grotesk",
+   "name": "Breite Grotesk",
+   "designer": "Nicolas Franck Pauly",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/breite-grotesk/",
+   "upstream": "https://github.com/metapolator/Breite",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/metapolator/Breite/HEAD/Output/Regular.otf",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/breite-grotesk.svg"
+  },
+  {
+   "slug": "vremena-grotesk",
+   "name": "Vremena Grotesk",
+   "designer": "Roman Gornitsky",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/vremena-grotesk/",
+   "upstream": "https://www.fontspring.com/fonts/abstrkt/vremena",
+   "license": "Fontspring Desktop EULA v1.70",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/vremena-grotesk.svg"
+  },
+  {
+   "slug": "kulim-park",
+   "name": "Kulim Park",
+   "designer": "Dale Sattler",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/kulim-park/",
+   "upstream": "https://github.com/noponies/Kulim-Park",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/noponies/Kulim-Park/HEAD/fonts/otf/KulimPark-Regular.otf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/kulim-park.svg"
+  },
+  {
+   "slug": "manifont-grotesk",
+   "name": "Manifont Grotesk",
+   "designer": "Alexandre Liziard, Etienne Ozeary",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/manifont-grotesk/",
+   "upstream": "https://github.com/Interstices-/Manifont-Grotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Interstices-/Manifont-Grotesk/HEAD/fontes/OTF/ManifontGroteskBold.otf",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/manifont-grotesk.svg"
+  },
+  {
+   "slug": "freesans",
+   "name": "FreeSans",
+   "designer": "Primož Peterlin, Steve White",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/freesans/",
+   "upstream": "https://ftp.gnu.org/gnu/freefont/",
+   "license": "GNU General Public License v2.0",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/freesans.svg"
+  },
+  {
+   "slug": "panamera",
+   "name": "Panamera",
+   "designer": "Bastien Sozeau",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/panamera/",
+   "upstream": "https://github.com/noirblancrouge/Panamera",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/noirblancrouge/Panamera/HEAD/fonts/webfonts/Panamera%5Bwght%5D.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/panamera.svg"
+  },
+  {
+   "slug": "lil-grotesk",
+   "name": "Lil Grotesk",
+   "designer": "Bastien Sozeau",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/lil-grotesk/",
+   "upstream": "https://github.com/noirblancrouge/LilGrotesk",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/HEAD/fonts/webfonts/LilGrotesk%5Bwght%5D.woff2",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lil-grotesk.svg"
+  },
+  {
+   "slug": "apfel-grotezk",
+   "name": "Apfel Grotezk",
+   "designer": "Luigi Gorlero",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/apfel-grotezk/",
+   "upstream": "http://collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/apfel-grotezk.svg"
+  },
+  {
+   "slug": "helmet",
+   "name": "Helmet",
+   "designer": "Carl Enlund",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/helmet/",
+   "upstream": "https://github.com/carlenlund/helmet",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/carlenlund/helmet/HEAD/Helmet-Regular.ttf",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/helmet.svg"
+  },
+  {
+   "slug": "evening",
+   "name": "Evening",
+   "designer": "Bryce Wilner",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/evening/",
+   "upstream": "https://github.com/brycewilner/Evening",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/brycewilner/Evening/HEAD/Evening%20Webfont%20Kit/evening-regular-webfont.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/evening.svg"
+  },
+  {
+   "slug": "karrik",
+   "name": "Karrik",
+   "designer": "Jean-Baptiste Morizot, Lucas Le Bihan",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/karrik/",
+   "upstream": "https://velvetyne.fr/fonts/karrik/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/karrik.svg"
+  },
+  {
+   "slug": "authentic-sans",
+   "name": "AUTHENTIC Sans",
+   "designer": "Christina Janus, Desmond Wong",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/authentic-sans/",
+   "upstream": "https://authentic.website/sans",
+   "license": "WTFPL",
+   "specimen": "",
+   "styles": {
+    "count": 8,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/authentic-sans.svg"
+  },
+  {
+   "slug": "violet-sans",
+   "name": "Violet Sans",
+   "designer": "Violet Office",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/violet-sans/",
+   "upstream": "https://github.com/violetoffice/violet_sans",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/violetoffice/violet_sans/HEAD/fonts/WOFF2/VioletSans-Regular.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/violet-sans.svg"
+  },
+  {
+   "slug": "standard",
+   "name": "Standard",
+   "designer": "Bryce Wilner",
+   "category": "sans-serif",
+   "page": "https://uncut.wtf/sans-serif/standard/",
+   "upstream": "https://github.com/brycewilner/Standard",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/brycewilner/Standard/HEAD/webfonts/standard-bold-webfont.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/standard.svg"
+  },
+  {
+   "slug": "maname",
+   "name": "Maname",
+   "designer": "mooniak",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/maname/",
+   "upstream": "https://github.com/mooniak/maname-font",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/maname.svg"
+  },
+  {
+   "slug": "lt-remark",
+   "name": "LT Remark",
+   "designer": "Daniel Lyons",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/lt-remark/",
+   "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lt-remark.svg"
+  },
+  {
+   "slug": "hedvig-letters-serif",
+   "name": "Hedvig Letters Serif",
+   "designer": "Kanon Foundry",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/hedvig-letters-serif/",
+   "upstream": "https://github.com/KanonFoundry/HedvigLetters",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/KanonFoundry/HedvigLetters/HEAD/fonts/HedvigLettersSans/webfonts/HedvigLettersSans-Regular.woff2",
+   "styles": {
+    "count": 5,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/hedvig-letters-serif.svg"
+  },
+  {
+   "slug": "instrument-serif",
+   "name": "Instrument Serif",
+   "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/instrument-serif/",
+   "upstream": "https://github.com/Instrument/instrument-serif",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Instrument/instrument-serif/HEAD/fonts/webfonts/InstrumentSerif-Regular.woff2",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/instrument-serif.svg"
+  },
+  {
+   "slug": "nyght-serif",
+   "name": "Nyght Serif",
+   "designer": "Maksym Kobuzan",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/nyght-serif/",
+   "upstream": "https://www.tunera.xyz/fonts/nyght-serif/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/nyght-serif.svg"
+  },
+  {
+   "slug": "redaction",
+   "name": "Redaction",
+   "designer": "Jeremy Mickel, Forest Young",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/redaction/",
+   "upstream": "https://www.redaction.us/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 21,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/redaction.svg"
+  },
+  {
+   "slug": "biz-udpmincho",
+   "name": "BIZ UDPMincho",
+   "designer": "TypeBank Co., Ltd",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/biz-udpmincho/",
+   "upstream": "https://fonts.google.com/specimen/BIZ+UDPMincho",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/biz-udpmincho.svg"
+  },
+  {
+   "slug": "latitude",
+   "name": "Latitude",
+   "designer": "Ange Degheest, Eugénie Bidaut",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/latitude/",
+   "upstream": "https://velvetyne.fr/fonts/degheest/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/latitude.svg"
+  },
+  {
+   "slug": "equateur",
+   "name": "Equateur",
+   "designer": "Ange Degheest, Eugénie Bidaut",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/equateur/",
+   "upstream": "https://velvetyne.fr/fonts/degheest/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/equateur.svg"
+  },
+  {
+   "slug": "paragon",
+   "name": "Paragon",
+   "designer": "Cédric Rossignol-Brunet",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/paragon/",
+   "upstream": "https://fonderiz.fr/paragon/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/paragon.svg"
+  },
+  {
+   "slug": "times-dot",
+   "name": "Times Dot",
+   "designer": "Laurel Schwulst",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/times-dot/",
+   "upstream": "https://www.librarystack.org/times-dot/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/times-dot.svg"
+  },
+  {
+   "slug": "times-newer-roman",
+   "name": "Times Newer Roman",
+   "designer": "MSCHF",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/times-newer-roman/",
+   "upstream": "https://timesnewerroman.com/",
+   "license": "GNU General Public License v2.0",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/times-newer-roman.svg"
+  },
+  {
+   "slug": "meta-old-french",
+   "name": "Meta Old French",
+   "designer": "Luuse",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/meta-old-french/",
+   "upstream": "https://gitlab.com/Luuse/foundry/meta-old-french",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/meta-old-french.svg"
+  },
+  {
+   "slug": "williwaw",
+   "name": "Williwaw",
+   "designer": "Stephen French",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/williwaw/",
+   "upstream": "https://www.behance.net/gallery/60195151/WILLIWAW-A-free-old-style-typeface",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/williwaw.svg"
+  },
+  {
+   "slug": "wremena",
+   "name": "Wremena",
+   "designer": "Roman Gornitsky",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/wremena/",
+   "upstream": "https://typefaces.temporarystate.net/preview/Wremena",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/wremena.svg"
+  },
+  {
+   "slug": "halibut",
+   "name": "Halibut",
+   "designer": "Matteo Maggi",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/halibut/",
+   "upstream": "http://collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 6,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/halibut.svg"
+  },
+  {
+   "slug": "libertinage",
+   "name": "Libertinage",
+   "designer": "Ethan Nakache",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/libertinage/",
+   "upstream": "http://osp.kitchen/foundry/libertinage/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 28,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/libertinage.svg"
+  },
+  {
+   "slug": "sprat",
+   "name": "Sprat",
+   "designer": "Ethan Nakache",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/sprat/",
+   "upstream": "https://github.com/EthanNakache/Sprat-type",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/EthanNakache/Sprat-type/HEAD/Sprat-Regular.otf",
+   "styles": {
+    "count": 18,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/sprat.svg"
+  },
+  {
+   "slug": "happy-times",
+   "name": "Happy Times at the IKOB",
+   "designer": "Lucas Le Bihan",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/happy-times/",
+   "upstream": "https://velvetyne.fr/fonts/happy-times/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/happy-times.svg"
+  },
+  {
+   "slug": "career",
+   "name": "Career",
+   "designer": "Antoine Gelgon",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/career/",
+   "upstream": "https://github.com/Antoine-Gelgon/CareerFont",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/Antoine-Gelgon/CareerFont/HEAD/Career-font-V.1/webfontkit/Career-webfont.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/career.svg"
+  },
+  {
+   "slug": "zarathustra",
+   "name": "Zarathustra",
+   "designer": "Lorène Picard",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/zarathustra/",
+   "upstream": "https://github.com/lorene-cn/zarathustra-typeface",
+   "license": "Unspecified",
+   "specimen": "https://raw.githubusercontent.com/lorene-cn/zarathustra-typeface/HEAD/ZAR_font/zarathustra-v01.otf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/zarathustra.svg"
+  },
+  {
+   "slug": "ortica",
+   "name": "Ortica",
+   "designer": "Benedetta Bovani",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/ortica/",
+   "upstream": "http://collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/ortica.svg"
+  },
+  {
+   "slug": "imogen",
+   "name": "Imogen",
+   "designer": "Aleksander Alev",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/imogen/",
+   "upstream": "https://www.suvatypefoundry.ee/imogen/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/imogen.svg"
+  },
+  {
+   "slug": "minipax",
+   "name": "Minipax",
+   "designer": "Raphaël Ronot",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/minipax/",
+   "upstream": "https://velvetyne.fr/fonts/minipax/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/minipax.svg"
+  },
+  {
+   "slug": "young-serif",
+   "name": "Young Serif",
+   "designer": "Bastien Sozeau",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/young-serif/",
+   "upstream": "https://github.com/noirblancrouge/YoungSerif",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/HEAD/fonts/webfonts/Young-Serif%5Bwght%5D.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/young-serif.svg"
+  },
+  {
+   "slug": "freeserif",
+   "name": "FreeSerif",
+   "designer": "Primož Peterlin, Steve White",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/freeserif/",
+   "upstream": "https://ftp.gnu.org/gnu/freefont/",
+   "license": "GNU General Public License v2.0",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/freeserif.svg"
+  },
+  {
+   "slug": "fraunces",
+   "name": "Fraunces",
+   "designer": "Flavia Zimbardi, Phaedra Charles",
+   "category": "serif",
+   "page": "https://uncut.wtf/serif/fraunces/",
+   "upstream": "https://github.com/undercasetype/Fraunces",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/undercasetype/Fraunces/HEAD/fonts/webfonts/Fraunces9pt-Regular.woff2",
+   "styles": {
+    "count": 108,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fraunces.svg"
+  },
+  {
+   "slug": "lt-superior-mono",
+   "name": "LT Superior Mono",
+   "designer": "Daniel Lyons",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/lt-superior-mono/",
+   "upstream": "https://lyonstype4.wixsite.com/lyonstype-beta/fonts",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lt-superior-mono.svg"
+  },
+  {
+   "slug": "uncut-plan8",
+   "name": "Uncut Plan8",
+   "designer": "UNCUT.wtf",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/uncut-plan8/",
+   "upstream": "https://github.com/kaspernordkvist/uncut_plan8",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/kaspernordkvist/uncut_plan8/HEAD/Webfonts/UncutPlan8-Regular.woff2",
+   "styles": {
+    "count": 2,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/uncut-plan8.svg"
+  },
+  {
+   "slug": "geist-mono",
+   "name": "Geist Mono",
+   "designer": "Vercel, Basement Studio",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/geist-mono/",
+   "upstream": "https://vercel.com/font/mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 9,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/geist-mono.svg"
+  },
+  {
+   "slug": "new-heterodox-mono",
+   "name": "New Heterodox Mono",
+   "designer": "Hao Chi",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/new-heterodox-mono/",
+   "upstream": "https://github.com/hckiang/font-new-heterodox-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/hckiang/font-new-heterodox-mono/HEAD/NewHeterodoxMono-Bold.otf",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/new-heterodox-mono.svg"
+  },
+  {
+   "slug": "commit-mono",
+   "name": "Commit Mono",
+   "designer": "Eigil Nikolajsen",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/commit-mono/",
+   "upstream": "https://commitmono.com/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/commit-mono.svg"
+  },
+  {
+   "slug": "basically-a-mono",
+   "name": "Basically A Mono",
+   "designer": "Hyung-Suk Kim",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/basically-a-mono/",
+   "upstream": "https://experi.mentallydesigned.com/type/bam/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 7,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/basically-a-mono.svg"
+  },
+  {
+   "slug": "necto-mono",
+   "name": "Necto Mono",
+   "designer": "Marco Condello",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/necto-mono/",
+   "upstream": "https://www.collletttivo.it/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/necto-mono.svg"
+  },
+  {
+   "slug": "fragment-mono",
+   "name": "Fragment Mono",
+   "designer": "Wei Huang",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/fragment-mono/",
+   "upstream": "https://github.com/weiweihuanghuang/fragment-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/weiweihuanghuang/fragment-mono/HEAD/fonts/webfonts/FragmentMono-Regular.woff2",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fragment-mono.svg"
+  },
+  {
+   "slug": "max-hana",
+   "name": "Max Hana",
+   "designer": "Max",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/max-hana/",
+   "upstream": "https://github.com/max32002/max-hana",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/max32002/max-hana/HEAD/webfont/B2Hana-Regular.woff2",
+   "styles": {
+    "count": 11,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/max-hana.svg"
+  },
+  {
+   "slug": "fairfax-hd",
+   "name": "Fairfax HD",
+   "designer": "Rebecca Bettencourt",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/fairfax-hd/",
+   "upstream": "http://www.kreativekorp.com/software/fonts/fairfaxhd.shtml",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 3,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/fairfax-hd.svg"
+  },
+  {
+   "slug": "sligoil",
+   "name": "Sligoil",
+   "designer": "ariel-martín-pérez",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/sligoil/",
+   "upstream": "https://velvetyne.fr/fonts/sligoil/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/sligoil.svg"
+  },
+  {
+   "slug": "martian-mono",
+   "name": "Martian Mono",
+   "designer": "Roman Shamin",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/martian-mono/",
+   "upstream": "https://github.com/evilmartians/mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/evilmartians/mono/HEAD/fonts/webfonts/MartianMono-Regular.woff2",
+   "styles": {
+    "count": 28,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/martian-mono.svg"
+  },
+  {
+   "slug": "biz-udmincho",
+   "name": "BIZ UDMincho",
+   "designer": "TypeBank Co., Ltd",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/biz-udmincho/",
+   "upstream": "https://fonts.google.com/specimen/BIZ+UDMincho",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/biz-udmincho.svg"
+  },
+  {
+   "slug": "monor",
+   "name": "Monor",
+   "designer": "Cédric Rossignol-Brunet",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/monor/",
+   "upstream": "https://fonderiz.fr/monor/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/monor.svg"
+  },
+  {
+   "slug": "heming",
+   "name": "Heming",
+   "designer": "Görzsöny Ádám",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/heming/",
+   "upstream": "https://uncut.wtf/monospace/heming/",
+   "license": "Unspecified",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/heming.svg"
+  },
+  {
+   "slug": "azeret-mono",
+   "name": "Azeret Mono",
+   "designer": "Martin Vácha, Daniel Quisek",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/azeret-mono/",
+   "upstream": "https://displaay.net/typeface/azeret/azeret-mono/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 18,
+    "variable": true
+   },
+   "wordmark": "https://uncut.wtf/assets/images/azeret-mono.svg"
+  },
+  {
+   "slug": "lab-mono",
+   "name": "Lab Mono",
+   "designer": "Martin Wecke",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/lab-mono/",
+   "upstream": "https://github.com/hatsumatsu/Lab-Mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/hatsumatsu/Lab-Mono/HEAD/webfont/labmono-regular-web.woff2",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/lab-mono.svg"
+  },
+  {
+   "slug": "whois",
+   "name": "Whois",
+   "designer": "Raphaël Bastide",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/whois/",
+   "upstream": "https://github.com/raphaelbastide/Whois-mono",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "https://raw.githubusercontent.com/raphaelbastide/Whois-mono/HEAD/whois-mono.ttf",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/whois.svg"
+  },
+  {
+   "slug": "compagnon",
+   "name": "Compagnon",
+   "designer": "Chloé Lozano, Juliette Duhé, Léa Pradine, Sébastien Riollier, Valentin Papon",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/compagnon/",
+   "upstream": "http://compagnon.eesab.fr/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 5,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/compagnon.svg"
+  },
+  {
+   "slug": "victor-mono",
+   "name": "Victor Mono",
+   "designer": "Rune B",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/victor-mono/",
+   "upstream": "https://rubjo.github.io/victor-mono/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 21,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/victor-mono.svg"
+  },
+  {
+   "slug": "snapit-mono",
+   "name": "Snap-it Mono",
+   "designer": "Corentin Moussard, Morgane Bartoli",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/snapit-mono/",
+   "upstream": "https://gitlab.com/Alune/snap-it-mono-font",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 1,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/snapit-mono.svg"
+  },
+  {
+   "slug": "steps-mono",
+   "name": "Steps-Mono",
+   "designer": "Raphaël Bastide",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/steps-mono/",
+   "upstream": "https://velvetyne.fr/fonts/steps-mono/",
+   "license": "SIL Open Font License 1.1",
+   "specimen": "",
+   "styles": {
+    "count": 2,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/steps-mono.svg"
+  },
+  {
+   "slug": "freemono",
+   "name": "FreeMono",
+   "designer": "Primož Peterlin, Steve White",
+   "category": "monospace",
+   "page": "https://uncut.wtf/monospace/freemono/",
+   "upstream": "https://ftp.gnu.org/gnu/freefont/",
+   "license": "GNU General Public License v2.0",
+   "specimen": "",
+   "styles": {
+    "count": 4,
+    "variable": false
+   },
+   "wordmark": "https://uncut.wtf/assets/images/freemono.svg"
+  }
+ ]
+}

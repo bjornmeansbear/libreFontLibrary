@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Would you use it? — libreFontLibrary</title>
+<link rel="stylesheet" href="/kit.css">
+<style>
+  @font-face { font-family: Basteleur; src: url("/basteleur.otf"); font-weight: 700; }
+
+  body { margin: 0; padding: 1.5rem 1rem; }
+  .page { display: grid; gap: 1.5rem; max-width: 90rem; margin: 0 auto; }
+  @media (min-width: 55rem) {
+    body { padding: 1.5rem; }
+    .page { grid-template-columns: 16rem minmax(0, 1fr); align-items: start; }
+  }
+
+  h1 { font-family: Basteleur, var(--font-sans); margin: 0 0 0.75rem; }
+  label { display: block; font-size: var(--text-sm); line-height: var(--leading-sm); margin: 0.75rem 0 0; }
+  input, select, button.plain {
+    font: inherit; color: var(--color-text); background: var(--color-bg);
+    border: 2px solid var(--color-frame); border-radius: 0; padding: 0.375rem 0.5rem; min-height: 2.75rem;
+  }
+  input, select { width: 100%; box-sizing: border-box; }
+  button { cursor: pointer; }
+  summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: underline; }
+  @media (min-width: 55rem) { summary { display: none; } }
+  button.plain:hover:not(:disabled) { background: var(--color-text); color: var(--color-bg); }
+  button:disabled { opacity: 0.5; cursor: default; }
+
+  /* The card keeps its own paper and ink in dark mode, on a pile offset behind it. */
+  .pile { position: relative; isolation: isolate; margin: 0.5rem 0.5rem 0; }
+  .pile::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; background: var(--wjerk-goldenrod);
+    transform: translate(0.375rem, 0.375rem) rotate(0.8deg);
+  }
+  .card {
+    background: var(--wjerk-white); color: var(--wjerk-black);
+    border: 2px solid var(--wjerk-black); padding: 1rem; overflow-wrap: anywhere;
+  }
+  @media (min-width: 40rem) { .card { padding: 1.5rem; } }
+  .card a { color: inherit; }
+  .card a:focus-visible { outline-color: var(--wjerk-black); }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.375rem 1.5rem; align-items: baseline; }
+  .meta h2 { margin: 0; }
+  .meta p, .links, .license, .summary { margin: 0; }
+  .summary { max-width: 40rem; margin-top: 0.75rem; }
+  .sample { margin: 1.5rem 0; min-height: 15rem; border-block: 1px solid var(--wjerk-black); padding: 1rem 0; }
+  .big { font-size: clamp(2.5rem, 9vw, 7rem); line-height: 1.05; margin: 0 0 1rem; }
+  .set { font-size: 1.25rem; line-height: 1.5; max-width: 38rem; margin: 0 0 0.75rem; }
+  .small { font-size: 0.8125rem; line-height: 1.4; max-width: 30rem; margin: 0; }
+  .sample img { display: block; width: min(100%, 32rem); height: auto; margin: 2rem 0; }
+  .license { margin-top: 0.375rem; }
+  .sample img { max-height: 20rem; width: auto; max-width: 100%; object-fit: contain; }
+  .card input { background: var(--wjerk-white); color: var(--wjerk-black); border-color: var(--wjerk-black); max-width: 24rem; }
+  .card input:focus-visible { outline-color: var(--wjerk-black); }
+  .have { font-weight: 700; margin: 0.75rem 0 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.375rem; list-style: none; margin: 0.75rem 0 0; padding: 0; }
+  .tags li { border: 2px solid var(--wjerk-black); border-radius: 999px; padding: 0.125rem 0.75rem; font-size: var(--text-sm); line-height: var(--leading-sm); }
+  .tags .loud { background: var(--wjerk-black); color: var(--wjerk-white); }
+  .tags .flat { border-style: dashed; }
+  .ladder { margin-top: 1.5rem; }
+  .rung { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; border-top: 1px solid var(--wjerk-black); }
+  .rung span:first-child { flex: 0 0 9rem; font-size: var(--text-sm); }
+  .rung span:last-child { font-size: 2rem; line-height: 1.3; min-width: 0; }
+  .warn { border-left: 0.375rem solid var(--wjerk-black); padding-left: 0.75rem; font-weight: 700; }
+
+  /* The stamp, from wjavelength. */
+  .votes { display: flex; flex-wrap: wrap; gap: 1rem clamp(0.5rem, 3vw, 2rem); align-items: center; justify-content: center; margin-top: 1rem; padding: 1rem 0; position: sticky; bottom: 0; z-index: 1; background: var(--color-bg);}
+  /* keep a focused link from hiding under the stamps */
+  html { scroll-padding-bottom: 7rem; }
+  .stamp {
+    font-family: Basteleur, var(--font-sans); font-size: clamp(1.25rem, 6vw, 2.25rem); line-height: 1; text-transform: uppercase;
+    min-width: clamp(4.5rem, 22vw, 8rem); padding: 0.75rem clamp(0.5rem, 3vw, 1.5rem); border: 2px solid var(--wjerk-black); border-radius: 0;
+    color: var(--wjerk-white); transform: rotate(-8deg);
+  }
+  .yes { background: var(--wjerk-navy); }
+  .no { background: var(--red-7); transform: rotate(6deg); }
+  .maybe { background: var(--wjerk-goldenrod); color: var(--wjerk-black); transform: rotate(-2deg); }
+  .stamp:hover:not(:disabled) { background: var(--wjerk-black); color: var(--wjerk-white); }
+  .stamp:active:not(:disabled) { background: var(--wjerk-white); color: var(--wjerk-black); }
+  @media (prefers-color-scheme: dark) { .stamp { border-color: var(--color-text); } }
+  .hit { animation: hit 160ms ease-out; }
+  @keyframes hit { from { scale: 1.3; } }
+  @media (prefers-reduced-motion: reduce) { .hit { animation: none; } }
+  .below { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.5rem; }
+  .status { min-height: 1.5rem; text-align: center; margin: 0.75rem 0 0; }
+  code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="page">
+  <section aria-label="Filters">
+    <h1>Would you use it?</h1>
+    <p id="count"></p>
+    <details id="tools">
+    <summary>Filters, sample text, next steps</summary>
+    <label for="show">Show</label>
+    <select id="show">
+      <option value="">Not answered yet</option>
+      <option value="maybe">My maybes</option>
+    </select>
+    <label for="list">List</label>
+    <select id="list"><option value="">All lists</option></select>
+    <label for="category">Category</label>
+    <select id="category"><option value="">Everything</option></select>
+    <label for="range">Range</label>
+    <select id="range">
+      <option value="">Anything</option>
+      <option value="wide">Variable or wide range</option>
+      <option value="not-single">Anything but single style</option>
+      <option value="single">Single style only</option>
+      <option value="unknown">Not known</option>
+    </select>
+    <label for="text">Sample text</label>
+    <input id="text" placeholder="Type to test the face">
+    <p><small>Arrow keys: right is yes, left is no.</small></p>
+    <p><small>When you're done:<br><code>python3 build_manifest.py<br>python3 verify.py<br>python3 fetch.py<br>python3 build_manifest.py</code></small></p>
+    </details>
+  </section>
+
+  <section aria-label="Typeface">
+    <div class="pile"><article class="card" id="card"></article></div>
+    <div class="votes">
+      <button type="button" class="stamp no" id="no">No</button>
+      <button type="button" class="stamp maybe" id="maybe">Maybe</button>
+      <button type="button" class="stamp yes" id="yes">Yes</button>
+    </div>
+    <div class="below">
+      <button type="button" class="plain" id="undo" disabled>Undo</button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...kids);
+  return node;
+};
+const web = (url) => (/^https?:\/\//.test(url) ? url : '#');
+const link = (url, text) => el('a', { href: web(url), target: '_blank', rel: 'noopener', textContent: text });
+const OPEN = /open font|\bofl\b|\blal\b|\bufl\b|\bbsd\b|bitstream|apache|\bmit\b|gnu|gpl|\bcc0\b|cc.?by.?sa|public domain|free art|art libre|ubuntu/i;
+const PARAGRAPH = 'Hamburgefonstiv. The quick brown fox jumps over the lazy dog, then files 1,234,567,890 invoices (twice) before 12:56 — “fine, officially,” said Zoë.';
+
+let faces = [], queue = [], history = [], busy = false, loaded = 0;
+
+const AXES = { wght: 'weight', wdth: 'width', opsz: 'optical size', slnt: 'slant', ital: 'italic', GRAD: 'grade', ROND: 'roundness', SOFT: 'softness' };
+const axisName = (tag) => AXES[tag] ?? tag;
+
+function range(s) {
+  if (!s) return 'unknown';
+  if (s.variable || (s.weights?.length ?? 0) >= 3 || s.count >= 4) return 'wide';
+  return s.count <= 1 ? 'single' : 'some';
+}
+
+function tags(s) {
+  const tag = (text, className = '') => el('li', { textContent: text, className });
+  if (!s) return el('ul', { className: 'tags' }, tag('Weights not known', 'flat'));
+  const out = [];
+  if (s.variable) {
+    out.push(tag('Variable', 'loud'));
+    const axes = s.axes ?? [];
+    for (const a of axes.slice(0, 4)) out.push(tag(a.min === undefined ? axisName(a.tag) : `${axisName(a.tag)} ${a.min}${a.min < 0 || a.max < 0 ? ' to ' : '–'}${a.max}`));
+    if (axes.length > 4) out.push(tag(`${axes.length - 4} more axes`, 'loud'));
+  }
+  const w = s.weights ?? [];
+  if (!s.variable) {
+    if (w.length > 1) out.push(tag(`${w.length} weights, ${w[0]}–${w.at(-1)}`, w.length >= 3 ? 'loud' : ''));
+    if (s.count > Math.max(w.length, 1)) out.push(tag(`${s.count} styles`, s.count >= 4 ? 'loud' : ''));
+    if (s.count <= 1) out.push(tag('Single style', 'flat'));
+  }
+  if (s.italic || s.axes?.some((a) => a.tag === 'ital')) out.push(tag('Italic'));
+  else if (s.italic === false) out.push(tag('No italic', 'flat'));
+  return el('ul', { className: 'tags' }, ...out);
+}
+
+/* The range, set in the face itself: named cuts, or steps along each axis. */
+async function ladder(face, box) {
+  const s = face.styles, name = $('text').value || face.name;
+  if (!s?.cuts?.length || range(s) === 'single') return;
+  const rows = [];
+  const load = async (url, descriptors) => {
+    const family = `cut-${++loaded}`;
+    const src = url.startsWith('/file/') ? url : web(url);
+    document.fonts.add(await new FontFace(family, `url(${JSON.stringify(src)})`, descriptors).load());
+    return family;
+  };
+  const row = (label, family, style) => {
+    const sample = el('span', { textContent: name });
+    sample.dataset.sample = face.name;
+    Object.assign(sample.style, { fontFamily: `"${family}"`, ...style });
+    rows.push(el('div', { className: 'rung' }, el('span', { textContent: label }), sample));
+  };
+  if (s.variable) {
+    const cut = s.cuts.find((c) => !c.italic) ?? s.cuts[0];
+    const family = await load(cut.url, { weight: '1 1000', stretch: '1% 1000%' }).catch(() => null);
+    if (!family) return;
+    for (const a of (s.axes ?? []).filter((a) => a.min !== undefined && a.tag !== 'ital').slice(0, 4)) {
+      const steps = a.tag === 'wght' ? [0, 0.25, 0.5, 0.75, 1] : [0, 1];
+      for (const t of steps) {
+        const value = Math.round(a.min + (a.max - a.min) * t);
+        row(`${axisName(a.tag)} ${value}`, family, { fontVariationSettings: `"${a.tag}" ${value}` });
+      }
+    }
+  } else {
+    const upright = s.cuts.filter((c) => !c.italic);
+    const pick = upright.length <= 9 ? upright
+      : Array.from({ length: 9 }, (_, i) => upright[Math.round((i * (upright.length - 1)) / 8)]);
+    const families = await Promise.all(pick.map((c) => load(c.url).catch(() => null)));
+    pick.forEach((c, i) => families[i] && row(c.label, families[i], {}));
+  }
+  box.replaceChildren(...rows);
+}
+
+function build() {
+  const show_ = $('show').value, list = $('list').value, category = $('category').value, want = $('range').value;
+  queue = faces.filter((f) => (show_ ? f.decided === show_ : !f.decided)
+    && (!list || f.lists.some((l) => l.id === list))
+    && (!category || f.category === category)
+    && (!want || (want === 'not-single' ? ['wide', 'some'].includes(range(f.styles)) : range(f.styles) === want)));
+  show();
+}
+
+function count() {
+  const yes = faces.filter((f) => f.decided === 'yes').length;
+  const done = faces.filter((f) => f.decided).length;
+  const maybes = faces.filter((f) => f.decided === 'maybe').length;
+  $('count').textContent = `${queue.length} to go. ${done} answered: ${yes} yes, ${maybes} maybe.`;
+}
+
+function sampleText() {
+  const typed = $('text').value;
+  for (const node of document.querySelectorAll('[data-sample]')) node.textContent = typed || node.dataset.sample;
+}
+
+function show() {
+  const face = queue[0], card = $('card');
+  count();
+  $('yes').disabled = $('no').disabled = $('maybe').disabled = !face;
+  $('undo').disabled = !history.length;
+  if (!face) {
+    card.replaceChildren(el('p', { textContent: 'Nothing left to ask about here.' }));
+    return;
+  }
+  const license = face.license
+    ? (OPEN.test(face.license)
+      ? el('p', { className: 'license', textContent: `License: ${face.license}` })
+      : el('p', { className: 'license warn', textContent: `License: ${face.license}. It may not be allowed in a public repo; fetch.py will check.` }))
+    : el('p', { className: 'license', textContent: 'No license noted yet; verify.py and fetch.py will check.' });
+  const steps = el('div', { className: 'ladder' });
+  const sample = el('div', { className: 'sample' }, el('p', { textContent: 'Loading the face…' }));
+  card.replaceChildren(
+    el('div', { className: 'meta' },
+      el('h2', { textContent: face.name }),
+      el('p', { textContent: [face.designer, face.category].filter(Boolean).join(', ') })),
+    tags(face.styles),
+    ...(face.owned ? [el('p', { className: 'have', textContent: 'Already in your library. Yes keeps it; No takes it off the list and out of installs (files stay).' })] : []),
+    ...(face.lead ? [
+      el('p', { className: 'have', textContent: 'This link is a page, not clearly one face. For a Yes, name the face; for a foundry or an article, say No or Later.' }),
+      el('label', { htmlFor: 'name', textContent: 'Face name' }),
+      el('input', { id: 'name', value: face.name })] : []),
+    ...(face.summary ? [el('p', { className: 'summary', textContent: face.summary })] : []),
+    sample,
+    steps,
+    el('p', { className: 'links' }, 'Listed in ',
+      ...face.lists.flatMap((l, i) => [i ? ', ' : '', link(l.page, l.name)]),
+      ' · ', link(face.upstream, 'source')),
+    license);
+  specimen(face, sample);
+  ladder(face, steps);
+}
+
+async function specimen(face, box) {
+  const family = `review-${++loaded}`;
+  const google = face.upstream.match(/fonts\.google\.com\/specimen\/([^/?#]+)/);
+  if (face.specimen || google) {
+    try {
+      let use = family;
+      if (face.specimen) {
+        const url = face.specimen.startsWith('/font/') ? face.specimen : web(face.specimen);
+        document.fonts.add(await new FontFace(family, `url(${JSON.stringify(url)})`).load());
+      } else {
+        use = decodeURIComponent(google[1].replaceAll('+', ' '));
+        await new Promise((resolve, reject) => document.head.append(el('link', {
+          rel: 'stylesheet', onload: resolve, onerror: reject,
+          href: `https://fonts.googleapis.com/css2?family=${google[1]}`,
+        })));
+        if (!(await document.fonts.load(`1rem "${use}"`)).length) throw new Error('not served');
+      }
+      const line = (className, text) => {
+        const p = el('p', { className, textContent: text });
+        p.dataset.sample = text;
+        p.style.fontFamily = `"${use}"`;
+        return p;
+      };
+      box.replaceChildren(line('big', face.name), line('set', PARAGRAPH), line('small', PARAGRAPH));
+      sampleText();
+      return;
+    } catch { /* fall back to the picture below */ }
+  }
+  const note = el('p', { textContent: 'No live sample for this one. Open its page to see it set.' });
+  box.replaceChildren(...(face.wordmark
+    ? [el('img', { src: web(face.wordmark), alt: `${face.name}, set in itself` }), note]
+    : [note]));
+}
+
+async function save(key, choice, name) {
+  const r = await fetch('/decide', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ key, choice, name }),
+  }).catch(() => null);
+  if (!r?.ok) $('status').textContent = 'Not saved. Is review.py still running?';
+  return r?.ok;
+}
+
+async function vote(choice) {
+  const face = queue[0];
+  if (!face || busy) return;
+  busy = true;
+  const button = $(choice);
+  button.classList.remove('hit');
+  void button.offsetWidth;
+  button.classList.add('hit');
+  if (await save(face.key, choice, $('name')?.value)) {
+    history.push({ face, before: face.decided });
+    face.decided = choice;
+    queue.shift();
+    show();
+    $('status').textContent = `${face.name}: ${choice}. Now: ${queue[0]?.name ?? 'nothing left'}.`;
+  }
+  busy = false;
+}
+
+async function undo() {
+  const last = history.at(-1);
+  if (!last || busy) return;
+  busy = true;
+  const { face, before } = last;
+  if (await save(face.key, before, face.name)) {
+    history.pop();
+    face.decided = before;
+    queue.unshift(face);
+    show();
+    $('status').textContent = `Took back the answer on ${face.name}.`;
+  }
+  busy = false;
+}
+
+$('yes').onclick = () => vote('yes');
+$('no').onclick = () => vote('no');
+$('maybe').onclick = () => vote('maybe');
+$('undo').onclick = undo;
+$('text').oninput = sampleText;
+$('show').onchange = $('list').onchange = $('category').onchange = $('range').onchange = build;
+document.addEventListener('keydown', (e) => {
+  if (e.target.closest('input, select, textarea') || e.repeat || e.altKey || e.shiftKey) return;
+  if (e.key === 'z' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); undo(); return; }
+  if (e.metaKey || e.ctrlKey) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); vote('yes'); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); vote('no'); }
+});
+
+const wide = matchMedia('(min-width: 55rem)');
+const fold = () => { $('tools').open = wide.matches; };
+wide.addEventListener('change', fold);
+fold();
+
+async function start() {
+  const d = await (await fetch('/data')).json();
+  // what I already have first, then my are.na finds, then other people's;
+  // links that are only a page go last
+  const mine = (f) => (f.lead ? -1 : f.owned ? 2 : Number(f.lists.some((l) => l.id === 'arena')));
+  faces = d.faces.sort(() => Math.random() - 0.5).sort((a, b) => mine(b) - mine(a));
+  const lists = new Map(faces.flatMap((f) => f.lists.map((l) => [l.id, l.name])));
+  for (const [id, name] of lists) $('list').add(new Option(name, id));
+  for (const c of [...new Set(faces.map((f) => f.category))].filter(Boolean).sort()) $('category').add(new Option(c, c));
+  build();
+}
+start();
+</script>
+</body>
+</html>
