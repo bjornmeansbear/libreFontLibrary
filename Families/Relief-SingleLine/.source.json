@@ -1,0 +1,18 @@
+{
+ "name": "Relief SingleLine",
+ "upstream": "https://github.com/isdat-type/Relief-SingleLine",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-08",
+ "files": [
+  "ReliefSingleLineOTF-SVG-Regular.otf",
+  "ReliefSingleLineOTF-SVGOrnament-Regular.otf",
+  "ReliefSingleLine-Ornament.ttf",
+  "ReliefSingleLineCAD-Regular.ttf",
+  "ReliefSingleLineOrnamentOutline-Regular.otf",
+  "ReliefSingleLineOutline-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

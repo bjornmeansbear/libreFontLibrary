@@ -1,0 +1,140 @@
+{
+ "about": {
+  "name": "v-fonts, open source",
+  "url": "https://v-fonts.com/licenses/open-source"
+ },
+ "fonts": [
+  {
+   "slug": "tiltwarp",
+   "name": "Tilt Warp",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Tilt+Warp",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Rotates the letters in 3D."
+  },
+  {
+   "slug": "tiltprism",
+   "name": "Tilt Prism",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Tilt+Prism",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Rotates the letters in 3D."
+  },
+  {
+   "slug": "tiltneon",
+   "name": "Tilt Neon",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Tilt+Neon",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Rotates the letters in 3D."
+  },
+  {
+   "slug": "sixtyfour",
+   "name": "Sixtyfour",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Sixtyfour",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Pixel type with scanline and ink-bleed axes."
+  },
+  {
+   "slug": "workbench",
+   "name": "Workbench",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Workbench",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Pixel type with scanline and ink-bleed axes."
+  },
+  {
+   "slug": "sciencegothic",
+   "name": "Science Gothic",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Science+Gothic",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Weight, width, contrast and slant."
+  },
+  {
+   "slug": "linefont",
+   "name": "Linefont",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Linefont",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Text becomes line charts."
+  },
+  {
+   "slug": "wavefont",
+   "name": "Wavefont",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://fonts.google.com/specimen/Wavefont",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": "",
+   "summary": "Text becomes waveforms."
+  },
+  {
+   "slug": "decovar",
+   "name": "Decovar",
+   "designer": "David Berlow",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://github.com/googlefonts/decovar",
+   "license": "OFL-1.1",
+   "specimen": "https://raw.githubusercontent.com/googlefonts/decovar/HEAD/fonts/DecovarAlpha-VF.ttf",
+   "wordmark": "",
+   "summary": "Morphs between decorative styles: inline, stripes, slabs."
+  },
+  {
+   "slug": "gnomon",
+   "name": "Gnomon",
+   "designer": "Owen Earl",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://github.com/indestructible-type/Gnomon",
+   "license": "OFL-1.1",
+   "specimen": "https://raw.githubusercontent.com/indestructible-type/Gnomon/HEAD/Source/Gnomon*%20Web/Gnomon*-Web.ttf",
+   "wordmark": "",
+   "summary": "Layered shadows that move with the time of day."
+  },
+  {
+   "slug": "nualfabet",
+   "name": "Nu Alfabet",
+   "designer": "",
+   "category": "display",
+   "page": "https://v-fonts.com/licenses/open-source",
+   "upstream": "https://github.com/bghryct/nu-alfabet",
+   "license": "OFL-1.1",
+   "specimen": "https://raw.githubusercontent.com/bghryct/nu-alfabet/HEAD/variable_ttf/nu-alfabet-VF.ttf",
+   "wordmark": "",
+   "summary": "Wim Crouwel's New Alphabet, stretchable both ways."
+  }
+ ]
+}

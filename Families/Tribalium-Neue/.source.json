@@ -1,0 +1,14 @@
+{
+ "name": "Tribalium Neue",
+ "upstream": "https://fonderie.download/tribaliumneue.html",
+ "license": "WTFPL",
+ "license_file_reads_as": "WTFPL",
+ "fetched": "2026-12-08",
+ "files": [
+  "TribaliumNeue-Poster.otf",
+  "TribaliumNeue-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

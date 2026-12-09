@@ -1,0 +1,15 @@
+{
+ "name": "PropCourier Sans",
+ "upstream": "https://manufacturaindependente.org/propcourier-sans/",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-08",
+ "files": [
+  "PropCourierSans-Bold.otf",
+  "PropCourierSans-Medium.otf",
+  "PropCourierSans-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -136,6 +136,7 @@ UPSTREAM = {
 # Licenses read by hand off a foundry page, for upstreams verify.py can't check.
 # Only used while the manifest still says "unverified".
 HAND_LICENSE = {
+    "Mackinac 1895": "unclear",       # Mia Cinelli: free to use, no redistribution; kept in Local/
     "HK Grotesk": "OFL-1.1",          # hanken.co
     "Sinkin Sans": "Apache-2.0",      # k-type.com
     "Jabin": "personal-use-only",     # Frida Medrano: all rights reserved, paid commercial license
@@ -357,7 +358,7 @@ families = {k: f for k, f in families.items() if norm(f["name"]) not in dropped}
 
 # --- 6. claim this repo's files by longest matching prefix
 files = sorted(p for p in ROOT.rglob("*") if p.suffix.lower() in FONT_EXT
-               and not {".git", "audit", "Families"} & set(p.parts))
+               and not {".git", "audit", "Families", "Local"} & set(p.parts))
 claimed = {}
 for p in files:
     stem = norm(p.stem)

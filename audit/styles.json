@@ -15256,5 +15256,3494 @@
     "label": "Regular"
    }
   ]
+ },
+ "family:decovar": {
+  "count": 1,
+  "weights": [],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "BLDA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMD",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMC",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLD",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRML",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMF",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMK",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "BLDB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "WMX2",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMG",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRME",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   }
+  ],
+  "cuts": [
+   {
+    "url": "/file/Families/Decovar/DecovarAlpha-VF.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "family:propcouriersans": {
+  "count": 3,
+  "weights": [
+   400,
+   500,
+   700
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "/file/Families/PropCourier-Sans/PropCourierSans-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "/file/Families/PropCourier-Sans/PropCourierSans-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "/file/Families/PropCourier-Sans/PropCourierSans-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   }
+  ]
+ },
+ "https://gitlab.com/bye-bye-binary/dindong": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fdindong/repository/files/otf%2FDINdong.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/bye-bye-binary/crozet-te": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fcrozet-te/repository/files/otf%2FCrozet-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/bye-bye-binary/bbb-poppins-tn": {
+  "count": 8,
+  "weights": [
+   400,
+   600,
+   700,
+   900
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-DisplayRegular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "DisplayRegular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-TextRegular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "TextRegular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-DisplaySemiBold.otf/raw?ref=HEAD",
+    "weight": 600,
+    "italic": false,
+    "label": "DisplaySemiBold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-TextSemiBold.otf/raw?ref=HEAD",
+    "weight": 600,
+    "italic": false,
+    "label": "TextSemiBold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-DisplayBold.otf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "DisplayBold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-TextBold.otf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "TextBold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-DisplayBlack.otf/raw?ref=HEAD",
+    "weight": 900,
+    "italic": false,
+    "label": "DisplayBlack"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fbbb-poppins-tn/repository/files/otf%2FBBBPoppinsTN-TextBlack.otf/raw?ref=HEAD",
+    "weight": 900,
+    "italic": false,
+    "label": "TextBlack"
+   }
+  ]
+ },
+ "https://gitlab.com/Eugenie-B/roberte": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/Eugenie-B%2Froberte/repository/files/otf%2FRoberte-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/bye-bye-binary/homoneta": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bye-bye-binary%2Fhomoneta/repository/files/otf%2FHomoneta-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/bye-bye-binary/baskervvol": null,
+ "https://gitlab.com/Mirat-Masson1/Amiamie-Typeface": {
+  "count": 5,
+  "weights": [
+   300,
+   400,
+   900
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/Mirat-Masson1%2FAmiamie-Typeface/repository/files/otf%2FAmiamie-Light.otf/raw?ref=HEAD",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/Mirat-Masson1%2FAmiamie-Typeface/repository/files/otf%2FAmiamie-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/Mirat-Masson1%2FAmiamie-Typeface/repository/files/otf%2FAmiamie-RegularRound.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "RegularRound"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/Mirat-Masson1%2FAmiamie-Typeface/repository/files/otf%2FAmiamie-Black.otf/raw?ref=HEAD",
+    "weight": 900,
+    "italic": false,
+    "label": "Black"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/Mirat-Masson1%2FAmiamie-Typeface/repository/files/otf%2FAmiamie-BlackRound.otf/raw?ref=HEAD",
+    "weight": 900,
+    "italic": false,
+    "label": "BlackRound"
+   }
+  ]
+ },
+ "https://gitlab.com/maxlilllo/escabeau": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/maxlilllo%2Fescabeau/repository/files/otf%2FEscabeau.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Tilt+Warp": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "XROT",
+    "min": -45,
+    "max": 45
+   },
+   {
+    "tag": "YROT",
+    "min": -45,
+    "max": 45
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/tiltwarp/TiltWarp%5BXROT%2CYROT%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Tilt+Prism": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "XROT",
+    "min": -45,
+    "max": 45
+   },
+   {
+    "tag": "YROT",
+    "min": -45,
+    "max": 45
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/tiltprism/TiltPrism%5BXROT%2CYROT%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Tilt+Neon": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "XROT",
+    "min": -45,
+    "max": 45
+   },
+   {
+    "tag": "YROT",
+    "min": -45,
+    "max": 45
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/tiltneon/TiltNeon%5BXROT%2CYROT%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Sixtyfour": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "BLED",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "SCAN",
+    "min": -53,
+    "max": 100
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sixtyfour/Sixtyfour%5BBLED%2CSCAN%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Workbench": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "BLED",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "SCAN",
+    "min": -53,
+    "max": 100
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/workbench/Workbench%5BBLED%2CSCAN%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Science+Gothic": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "CTRS",
+    "min": 0,
+    "max": 85
+   },
+   {
+    "tag": "slnt",
+    "min": -10,
+    "max": 0
+   },
+   {
+    "tag": "wdth",
+    "min": 50,
+    "max": 200
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sciencegothic/ScienceGothic%5BCTRS%2Cslnt%2Cwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Linefont": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 25,
+    "max": 200
+   },
+   {
+    "tag": "wght",
+    "min": 4,
+    "max": 1000
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/linefont/Linefont%5Bwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Wavefont": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "ROND",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "YELA",
+    "min": -100,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 4,
+    "max": 1000
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/wavefont/Wavefont%5BROND%2CYELA%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/googlefonts/decovar": {
+  "count": 8,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "BLDA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMD",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMC",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLD",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRML",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMF",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMK",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "BLDB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "WMX2",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMA",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "SKLB",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRMG",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   },
+   {
+    "tag": "TRME",
+    "min": 0,
+    "max": 1000,
+    "default": 0
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/googlefonts/decovar/HEAD/fonts/DecovarAlpha-VF.subset.ttf",
+    "italic": false,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/googlefonts/decovar/HEAD/fonts/DecovarAlpha-VF.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/indestructible-type/Gnomon": null,
+ "https://github.com/bghryct/nu-alfabet": {
+  "count": 12,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "VTUN",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "tag": "HTUN",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/bghryct/nu-alfabet/HEAD/variable_ttf/nu-alfabet-VF.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "family:grenzegotisch": {
+  "count": 1,
+  "weights": [],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "/file/Families/Grenze-Gotisch/GrenzeGotisch%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "family:gtl001": {
+  "count": 7,
+  "weights": [
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "/file/Families/GTL001/Hasubi-Mono%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "family:reliefsingleline": {
+  "count": 6,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLine-Ornament.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Ornament"
+   },
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLineCAD-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLineOTF-SVG-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLineOTF-SVGOrnament-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLineOrnamentOutline-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "/file/Families/Relief-SingleLine/ReliefSingleLineOutline-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/lascuolaopensource/bca-font-Adaxi": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/lascuolaopensource/bca-font-Adaxi/HEAD/fonts/ttf/ADAXI.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/abrudz/APL386": {
+  "count": 2,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/abrudz/APL386/HEAD/APL385.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abrudz/APL386/HEAD/APL386.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/Luuse/foundry/Autopia": {
+  "count": 2,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/Luuse%2Ffoundry%2FAutopia/repository/files/autopia%2FAutopia-Regular%2FAutopia-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/Luuse%2Ffoundry%2FAutopia/repository/files/autopia%2FAutopia-Bold%2FAutopia-Bold.otf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   }
+  ]
+ },
+ "https://gitlab.com/velvetyne/Avara": {
+  "count": 2,
+  "weights": [
+   700,
+   900
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/velvetyne%2FAvara/repository/files/fonts%2FAvara-Bold.otf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/velvetyne%2FAvara/repository/files/fonts%2FAvara-Black.otf/raw?ref=HEAD",
+    "weight": 900,
+    "italic": false,
+    "label": "Black"
+   }
+  ]
+ },
+ "https://github.com/sebsan/Bagnard": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/sebsan/Bagnard/HEAD/Bagnard.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://gitlab.com/bonjour-monde/fonderie/banquise-typeface": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bonjour-monde%2Ffonderie%2Fbanquise-typeface/repository/files/fonts%2Fotf%2FBanquise-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/jpt/barlow": {
+  "count": 28,
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-Thin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "Thin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-Thin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "Thin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-Thin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "Thin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-ExtraLight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "ExtraLight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-ExtraLight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "ExtraLight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-ExtraLight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "ExtraLight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/gx/BarlowGX.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-SemiBold.otf",
+    "weight": 600,
+    "italic": false,
+    "label": "SemiBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-SemiBold.otf",
+    "weight": 600,
+    "italic": false,
+    "label": "SemiBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-SemiBold.otf",
+    "weight": 600,
+    "italic": false,
+    "label": "SemiBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowSemiCondensed-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/Barlow-ExtraBold.otf",
+    "weight": 800,
+    "italic": false,
+    "label": "ExtraBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jpt/barlow/HEAD/fonts/otf/BarlowCondensed-ExtraBold.otf",
+    "weight": 800,
+    "italic": false,
+    "label": "ExtraBold"
+   }
+  ]
+ },
+ "https://github.com/RosaWagner/Borel": {
+  "count": 21,
+  "weights": [
+   300,
+   400,
+   700
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100,
+    "default": 100
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 700,
+    "default": 300
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/RosaWagner/Borel/HEAD/BorelGuides/fonts/variable/BorelGuides%5Bwdth%2Cwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/metapolator/canola": {
+  "count": 135,
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-CompressedThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "CompressedThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-CondensedThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "CondensedThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-NarrowThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "NarrowThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-NormalThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "NormalThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-WideThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "WideThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-CompressedThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "CompressedThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-CondensedThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "CondensedThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-NarrowThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "NarrowThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-NormalThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "NormalThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-WideThin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "WideThin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/ttf_instances/sans/CompressedThin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/ttf_instances/sans/CondensedThin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/ttf_instances/sans/NarrowThin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/ttf_instances/sans/NormalThin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/ttf_instances/sans/WideThin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-CompressedExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "CompressedExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-CondensedExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "CondensedExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-NarrowExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "NarrowExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-NormalExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "NormalExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Sans/Instances/OTF/SeanSans-WideExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "WideExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/beta/Slab/Instances/OTF/SeanSlab-CondensedExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "CondensedExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-CompressedExtralight.ttf",
+    "weight": 200,
+    "italic": false,
+    "label": "CompressedExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-NarrowExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "NarrowExtralight"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/metapolator/canola/HEAD/project_sean/demo/slab/SeanSlab-NormalExtralight.otf",
+    "weight": 200,
+    "italic": false,
+    "label": "NormalExtralight"
+   }
+  ]
+ },
+ "https://gitlab.com/swrs/cmrdd": {
+  "count": 3,
+  "weights": [
+   400,
+   700,
+   800
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/swrs%2Fcmrdd/repository/files/outline%2FCMRDD-Regular.ttf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/swrs%2Fcmrdd/repository/files/outline%2FCMRDD-Bold.ttf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/swrs%2Fcmrdd/repository/files/outline%2FCMRDD-ExtraBold.ttf/raw?ref=HEAD",
+    "weight": 800,
+    "italic": false,
+    "label": "ExtraBold"
+   }
+  ]
+ },
+ "https://github.com/mother-type/CoasterSans": null,
+ "https://github.com/sebsan/Cotham": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/sebsan/Cotham/HEAD/CothamSans.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/no-feature/dauphine": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/no-feature/dauphine/HEAD/Dauphine%20Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/Marcogouv/Diamond-Grotesk-Typeface": {
+  "count": 1,
+  "weights": [],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/Marcogouv/Diamond-Grotesk-Typeface/HEAD/DiamondGrotesk-VF.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/playbeing/dinish": {
+  "count": 21,
+  "weights": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   900
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 125,
+    "default": 100
+   },
+   {
+    "tag": "slnt",
+    "min": -12,
+    "max": 0,
+    "default": 0
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/playbeing/dinish/HEAD/fonts/ttf/variable/DINish%5Bslnt%2Cwdth%2Cwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/paulbernhard/dof": {
+  "count": 15,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-1/dof-1-extended.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "extended"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-1/dof-1-regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-2/dof-2-extended.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "extended"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-2/dof-2-regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-3/dof-3-extended.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "extended"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-3/dof-3-regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/_old/outline/DOF-Afield/DOF-Afield-Regular_180322-01.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "01"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/DOF-Afield-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-1-ext.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "ext"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-1-reg.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "reg"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-2-ext.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "ext"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-2-reg.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "reg"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-3-ext.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "ext"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-3-reg.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "reg"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/paulbernhard/dof/HEAD/fonts/dof-afield-reg.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "reg"
+   }
+  ]
+ },
+ "https://github.com/belluzj/fantasque-sans": null,
+ "https://github.com/froyotam/ferrite-core": {
+  "count": 5,
+  "weights": [
+   300,
+   400,
+   500,
+   900
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/froyotam/ferrite-core/HEAD/fonts/otf/FerriteCoreDX-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/froyotam/ferrite-core/HEAD/fonts/otf/FerriteCoreDX-Display.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Display"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/froyotam/ferrite-core/HEAD/fonts/otf/FerriteCoreDX-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/froyotam/ferrite-core/HEAD/fonts/otf/FerriteCoreDX-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/froyotam/ferrite-core/HEAD/fonts/otf/FerriteCoreDX-Black.otf",
+    "weight": 900,
+    "italic": false,
+    "label": "Black"
+   }
+  ]
+ },
+ "https://github.com/antonmoglia/Garcia": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/antonmoglia/Garcia/HEAD/fonts/GARCIA-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/chrissimpkins/Hack": {
+  "count": 4,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/chrissimpkins/Hack/HEAD/build/ttf/Hack-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/chrissimpkins/Hack/HEAD/build/web/fonts/hack-regular-subset.woff",
+    "weight": 400,
+    "italic": false,
+    "label": "subset"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/chrissimpkins/Hack/HEAD/build/ttf/Hack-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/chrissimpkins/Hack/HEAD/build/web/fonts/hack-bold-subset.woff",
+    "weight": 700,
+    "italic": false,
+    "label": "subset"
+   }
+  ]
+ },
+ "https://gitlab.com/raphaelbastide/herbiflora": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/raphaelbastide%2Fherbiflora/repository/files/Herbiflora.ttf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/clauseggers/Inknut-Antiqua": {
+  "count": 7,
+  "weights": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-Medium.otf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-SemiBold.otf",
+    "weight": 600,
+    "italic": false,
+    "label": "SemiBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-ExtraBold.otf",
+    "weight": 800,
+    "italic": false,
+    "label": "ExtraBold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/clauseggers/Inknut-Antiqua/HEAD/CFF-OTF/InknutAntiqua-Black.otf",
+    "weight": 900,
+    "italic": false,
+    "label": "Black"
+   }
+  ]
+ },
+ "https://github.com/BlackFoundryCom/InriaFonts": {
+  "count": 6,
+  "weights": [
+   300,
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSans/OTF/InriaSans-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSerif/OTF/InriaSerif-Light.otf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSans/OTF/InriaSans-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSerif/OTF/InriaSerif-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSans/OTF/InriaSans-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/BlackFoundryCom/InriaFonts/HEAD/fonts/InriaSerif/OTF/InriaSerif-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   }
+  ]
+ },
+ "https://github.com/be5invis/Iosevka": null,
+ "https://github.com/Fromager/junicode": {
+  "count": 8,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/Junicode-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/Junicode-RegularCondensed.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "RegularCondensed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/webfonts/junicode-regular-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/webfonts/junicode-regularcondensed-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/Junicode-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/Junicode-BoldCondensed.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "BoldCondensed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/webfonts/junicode-bold-webfont.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/Fromager/junicode/HEAD/fonts/webfonts/junicode-boldcondensed-webfont.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "webfont"
+   }
+  ]
+ },
+ "https://github.com/ms-studio/karmilla": {
+  "count": 4,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/ms-studio/karmilla/HEAD/fonts/ttf/Karmilla-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/ms-studio/karmilla/HEAD/fonts/webfontkit/karmilla-016/karmilla-regular-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/ms-studio/karmilla/HEAD/fonts/ttf/Karmilla-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/ms-studio/karmilla/HEAD/fonts/webfontkit/karmilla-016/karmilla-bold-webfont.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "webfont"
+   }
+  ]
+ },
+ "https://gitlab.com/phantomfoundry/karrik_fonts": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/phantomfoundry%2Fkarrik_fonts/repository/files/fonts%2FDesktop%2FOTF%2FKarrik-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/bsozoo/LilGrotesk": {
+  "count": 8,
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   700,
+   900
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/bsozoo/LilGrotesk/HEAD/fonts/variable/LilGrotesk%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/fontalternative/lunchtype": {
+  "count": 18,
+  "weights": [
+   300,
+   400,
+   500
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype22-Light.ttf",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype24-Light-Expanded.ttf",
+    "weight": 300,
+    "italic": false,
+    "label": "Expanded"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype25-Light_Condensed.ttf",
+    "weight": 300,
+    "italic": false,
+    "label": "Condensed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype22-light-webfont.woff2",
+    "weight": 300,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype24-light-expanded-webfont.woff2",
+    "weight": 300,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype25-light_condensed-webfont.woff2",
+    "weight": 300,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype22-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype24-Regular-Expanded.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Expanded"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype25-Regular_Condensed.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Condensed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype22-regular-webfont.woff2",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype24-regular-expanded-webfont.woff2",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype25-regular_condensed-webfont.woff2",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype22-Medium.ttf",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype24-Medium-Expanded.ttf",
+    "weight": 500,
+    "italic": false,
+    "label": "Expanded"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/ttf/Lunchtype25-Medium-Condensed.ttf",
+    "weight": 500,
+    "italic": false,
+    "label": "Condensed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype22-medium-webfont.woff2",
+    "weight": 500,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype24-medium-expanded-webfont.woff2",
+    "weight": 500,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/fontalternative/lunchtype/HEAD/woff2/lunchtype25-medium-condensed-webfont.woff2",
+    "weight": 500,
+    "italic": false,
+    "label": "webfont"
+   }
+  ]
+ },
+ "https://gitlab.com/quentinjuhel/manusquared": {
+  "count": 2,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/quentinjuhel%2Fmanusquared/repository/files/OTF%2FManusquared-Regular.otf/raw?ref=HEAD",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://gitlab.com/api/v4/projects/quentinjuhel%2Fmanusquared/repository/files/OTF%2FManusquared-Bold.otf/raw?ref=HEAD",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   }
+  ]
+ },
+ "https://github.com/subframe7536/maple-font": {
+  "count": 4,
+  "weights": [],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/subframe7536/maple-font/HEAD/IsabelleSymbols%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/subframe7536/maple-font/HEAD/woff2/var/MapleMono-Italic%5Bwght%5D-VF.woff2",
+    "italic": true,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/subframe7536/maple-font/HEAD/woff2/var/MapleMono%5Bwght%5D-VF.woff2",
+    "italic": false,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/subframe7536/maple-font/HEAD/woff2/variable/MapleMonoNR-Italic%5Bwght%5D-VF.woff2",
+    "italic": true,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/optional-is/Meyrin": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/optional-is/Meyrin/HEAD/formats/Meyrin.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/larsenwork/monoid": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/larsenwork/monoid/HEAD/Monoisome/Monoisome-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/larsenwork/monomusic": {
+  "count": 2,
+  "weights": [
+   400,
+   900
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/larsenwork/monomusic/HEAD/MonoMusic-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/larsenwork/monomusic/HEAD/mplus-1c-heavy.ttf",
+    "weight": 900,
+    "italic": false,
+    "label": "heavy"
+   }
+  ]
+ },
+ "https://github.com/LucasLeBihan/Nanook": {
+  "count": 2,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/LucasLeBihan/Nanook/HEAD/fonts/nanook.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/LucasLeBihan/Nanook/HEAD/fonts/nanook_BOLD.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "BOLD"
+   }
+  ]
+ },
+ "https://github.com/JAMO-TYPEFACE/Orbit": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/JAMO-TYPEFACE/Orbit/HEAD/Fonts/ttf/Orbit-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/nervousattack/Orchard": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/nervousattack/Orchard/HEAD/Orchard-Linear.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Linear"
+   }
+  ]
+ },
+ "https://github.com/RedHatBrand/overpass": {
+  "count": 14,
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/RedHatBrand/overpass/HEAD/fonts/variable/Overpass-Italic%5Bwght%5D.ttf",
+    "italic": true,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RedHatBrand/overpass/HEAD/fonts/variable/Overpass%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RedHatBrand/overpass/HEAD/fonts/variable_mono/OverpassMono%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/uplaod/Panamera": {
+  "count": 6,
+  "weights": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900,
+    "default": 100
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/uplaod/Panamera/HEAD/fonts/variable/Panamera%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/roadiz/roadiz": {
+  "count": 7,
+  "weights": [
+   300,
+   400,
+   500
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/roadiz-sans/RoadizSans-Light.woff",
+    "weight": 300,
+    "italic": false,
+    "label": "Light"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/FontAwesome.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/fontawesome-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/roadiz-sans/RoadizSans-Mono.woff",
+    "weight": 400,
+    "italic": false,
+    "label": "Mono"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/roadiz-sans/RoadizSans-Regular.woff",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/Install/static/fonts/rz-icons.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "icons"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/roadiz/roadiz/HEAD/themes/DefaultTheme/static/fonts/roadiz-sans/RoadizSans-Medium.woff",
+    "weight": 500,
+    "italic": false,
+    "label": "Medium"
+   }
+  ]
+ },
+ "https://github.com/googlefonts/rubik": {
+  "count": 1,
+  "weights": [],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 900,
+    "default": 300
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/googlefonts/rubik/HEAD/fonts/variable/Rubik-Italic%5Bwght%5D.ttf",
+    "italic": true,
+    "label": "Variable"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/googlefonts/rubik/HEAD/fonts/variable/Rubik%5Bwght%5D.ttf",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/groupeccc/Rumeur": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/groupeccc/Rumeur/HEAD/font/rumeur.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/CollectifWech/Savate": {
+  "count": 4,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/CollectifWech/Savate/HEAD/otf/savate-italique.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "italique"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/CollectifWech/Savate/HEAD/otf/savate-regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/CollectifWech/Savate/HEAD/web/savate-italique-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/CollectifWech/Savate/HEAD/web/savate-regular-webfont.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "webfont"
+   }
+  ]
+ },
+ "https://github.com/atelierBek/selectric": {
+  "count": 2,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/atelierBek/selectric/HEAD/OTF/SelectricMono.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/atelierBek/selectric/HEAD/OTF/SelectricRoman.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/internet-development/www-server-mono": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/internet-development/www-server-mono/HEAD/public/fonts/ServerMono-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Space+Mono?selection.family=Space+Mono": {
+  "count": 2,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "700"
+   }
+  ]
+ },
+ "https://github.com/raphaelbastide/steps-mono": {
+  "count": 2,
+  "weights": [
+   100,
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/raphaelbastide/steps-mono/HEAD/fonts/Steps-Mono-Thin.otf",
+    "weight": 100,
+    "italic": false,
+    "label": "Thin"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/raphaelbastide/steps-mono/HEAD/fonts/Steps-Mono.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Mono"
+   }
+  ]
+ },
+ "https://gitlab.com/bonjour-monde/syne-typeface": {
+  "count": 7,
+  "weights": [
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 800,
+    "default": 400
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://gitlab.com/api/v4/projects/bonjour-monde%2Fsyne-typeface/repository/files/fonts%2Fvariable%2FSyne%5Bwght%5D.ttf/raw?ref=HEAD",
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/carlenlund/techna-sans": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/carlenlund/techna-sans/HEAD/TechnaSans-Regular.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://github.com/xavierKlein/versionFont": {
+  "count": 34,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_100_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_10_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_20_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_40_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_50_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_77_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.1/Version_0.1_80_skeletor.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "skeletor"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_100_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_10_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_20_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_40_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_50_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_77_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.2/Version_0.2_80_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_100_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_10_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_20_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_40_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_50_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_77_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.3/Version_0.3_80_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.4/Version_0.4_100_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.4/Version_0.4_10_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xavierKlein/versionFont/HEAD/0.4/Version_0.4_20_skeletor_avec.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "avec"
+   }
+  ]
+ },
+ "https://github.com/bsozoo/YoungSerif": null,
+ "https://fonts.google.com/specimen/Neuton?preview.script=Latn": {
+  "count": 5,
+  "weights": [
+   200,
+   300,
+   400,
+   700,
+   800
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/neuton/Neuton-ExtraLight.ttf",
+    "weight": 200,
+    "italic": false,
+    "label": "200"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/neuton/Neuton-Light.ttf",
+    "weight": 300,
+    "italic": false,
+    "label": "300"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/neuton/Neuton-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/neuton/Neuton-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "700"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/neuton/Neuton-ExtraBold.ttf",
+    "weight": 800,
+    "italic": false,
+    "label": "800"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Lora": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 700
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Cinzel": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/velvetyne/BluuNext": {
+  "count": 3,
+  "weights": [
+   400,
+   700
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/HEAD/Fonts/BluuNext-Titling.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Titling"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/HEAD/Fonts/BluuNext-Bold.otf",
+    "weight": 700,
+    "italic": false,
+    "label": "Bold"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/HEAD/Fonts/webfonts/bluunext-bold-webfont.woff",
+    "weight": 700,
+    "italic": false,
+    "label": "webfont"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Space+Grotesk?preview.script=Latn": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 700
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://github.com/matthewlarn/hyperlegible-sans": null,
+ "https://fonts.google.com/specimen/Work+Sans": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/WorkSans%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Open+Sans": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 800
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 300
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 400
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 600,
+    "max": 600
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 700,
+    "max": 700
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 800,
+    "max": 800
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 0,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 300
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 1,
+    "max": 1
+   },
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 400
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 1,
+    "max": 1
+   },
+   {
+    "tag": "wght",
+    "min": 600,
+    "max": 600
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 1,
+    "max": 1
+   },
+   {
+    "tag": "wght",
+    "min": 700,
+    "max": 700
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 1,
+    "max": 1
+   },
+   {
+    "tag": "wght",
+    "min": 800,
+    "max": 800
+   },
+   {
+    "tag": "wdth",
+    "min": 100,
+    "max": 100
+   },
+   {
+    "tag": "ital",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/opensans/OpenSans%5Bwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Manrope": null,
+ "https://github.com/cooperhewitt/cooperhewitt-typeface": null,
+ "https://github.com/sebsan/bagnard": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/sebsan/bagnard/HEAD/Bagnard.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Regular"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/PT+Mono": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptmono/PTM55FT.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Fira+Mono": {
+  "count": 3,
+  "weights": [
+   400,
+   500,
+   700
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/firamono/FiraMono-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/firamono/FiraMono-Medium.ttf",
+    "weight": 500,
+    "italic": false,
+    "label": "500"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/firamono/FiraMono-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "700"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Oi": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/oi/Oi-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Barriecito?preview.script=Latn": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barriecito/Barriecito-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Rakkas": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/rakkas/Rakkas-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Kaushan+Script": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kaushanscript/KaushanScript-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Radio+Canada": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 700
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/radiocanada/RadioCanada%5Bwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Encode+Sans": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 125
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/encodesans/EncodeSans%5Bwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Livvic": {
+  "count": 8,
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   900
+  ],
+  "italic": true,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Thin.ttf",
+    "weight": 100,
+    "italic": false,
+    "label": "100"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-ExtraLight.ttf",
+    "weight": 200,
+    "italic": false,
+    "label": "200"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Light.ttf",
+    "weight": 300,
+    "italic": false,
+    "label": "300"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Medium.ttf",
+    "weight": 500,
+    "italic": false,
+    "label": "500"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-SemiBold.ttf",
+    "weight": 600,
+    "italic": false,
+    "label": "600"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Bold.ttf",
+    "weight": 700,
+    "italic": false,
+    "label": "700"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/livvic/Livvic-Black.ttf",
+    "weight": 900,
+    "italic": false,
+    "label": "900"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/VT323": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/VT323-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Grenze+Gotisch": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/grenzegotisch/GrenzeGotisch%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Truculenta": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 12,
+    "max": 72
+   },
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 125
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/truculenta/Truculenta%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Texturina": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 12,
+    "max": 72
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/texturina/Texturina%5Bopsz%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Ballet": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 16,
+    "max": 72
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ballet/Ballet%5Bopsz%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Saira+Stencil": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 50,
+    "max": 125
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sairastencil/SairaStencil%5Bwdth%2Cwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Chivo+Mono": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": true,
+  "variable": true,
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/chivomono/ChivoMono%5Bwght%5D.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "Variable"
+   }
+  ]
+ },
+ "https://fonts.google.com/specimen/Blaka": {
+  "count": 1,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/blaka/Blaka-Regular.ttf",
+    "weight": 400,
+    "italic": false,
+    "label": "400"
+   }
+  ]
+ },
+ "https://github.com/raphaelbastide/Terminal-Grotesque": null,
+ "https://github.com/eliheuer/tenpo": {
+  "count": 3,
+  "weights": [
+   400
+  ],
+  "italic": false,
+  "variable": false,
+  "axes": [],
+  "cuts": [
+   {
+    "url": "https://raw.githubusercontent.com/eliheuer/tenpo/HEAD/Toren-Mono.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Mono"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/eliheuer/tenpo/HEAD/Toren-Proportional.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Proportional"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/eliheuer/tenpo/HEAD/Toren-Rotalic.otf",
+    "weight": 400,
+    "italic": false,
+    "label": "Rotalic"
+   }
+  ]
  }
 }

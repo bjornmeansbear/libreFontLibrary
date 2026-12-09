@@ -1,0 +1,13 @@
+{
+ "name": "Grenze Gotisch",
+ "upstream": "https://fonts.google.com/specimen/Grenze+Gotisch",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-08",
+ "files": [
+  "GrenzeGotisch[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

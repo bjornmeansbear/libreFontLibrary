@@ -2216,42 +2216,42 @@
   },
   {
    "slug": "15802777",
-   "name": "Manufactura Independente",
+   "name": "PropCourier Sans",
    "designer": "",
    "category": "",
    "page": "https://www.are.na/block/15802777",
    "upstream": "https://manufacturaindependente.org/propcourier-sans/",
-   "license": "",
-   "specimen": "",
+   "license": "OFL-1.1",
+   "specimen": "https://manufacturaindependente.org/media/fonts/PropCourierSans-Regular.otf",
    "wordmark": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIxNTgwMjc3Ny9vcmlnaW5hbF85YTMzNTM0MTNjMzhiMzM1MDE5NjlmZGRlOTEzYjNiZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
    "summary": "Manufactura Independente, Libre Graphics & Design Research Studio",
-   "lead": true
+   "lead": false
   },
   {
    "slug": "15802778",
-   "name": "Manufactura Independente",
+   "name": "Le Jerk",
    "designer": "",
    "category": "",
    "page": "https://www.are.na/block/15802778",
    "upstream": "https://manufacturaindependente.org/le-jerk/",
-   "license": "",
-   "specimen": "",
+   "license": "OFL-1.1",
+   "specimen": "https://gitlab.com/api/v4/projects/manufacturaind%2Fle-jerk/repository/files/fonts%2FLeJerk-Regular.ttf/raw?ref=HEAD",
    "wordmark": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIxNTgwMjc3OC9vcmlnaW5hbF9mZGEzYzg2OGNmYzMzMGMyZjczYjBiMTZkMjEzNTgzYy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
    "summary": "Manufactura Independente, Libre Graphics & Design Research Studio",
-   "lead": true
+   "lead": false
   },
   {
    "slug": "15802779",
-   "name": "Manufactura Independente",
+   "name": "Serrería",
    "designer": "",
    "category": "",
    "page": "https://www.are.na/block/15802779",
    "upstream": "https://manufacturaindependente.org/serreria/",
-   "license": "",
-   "specimen": "",
+   "license": "OFL-1.1",
+   "specimen": "https://manufacturaindependente.org/media/fonts/MFI-Serreria-Sobria.otf",
    "wordmark": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIxNTgwMjc3OS9vcmlnaW5hbF9mODkyZGI3M2NkYmJkMThhZTYzMjRjNzAzZDc0OTEwMy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
    "summary": "Manufactura Independente, Libre Graphics & Design Research Studio",
-   "lead": true
+   "lead": false
   },
   {
    "slug": "15856592",

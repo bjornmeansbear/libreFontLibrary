@@ -53,6 +53,20 @@ sources   = ["libreFontList", "libretype", "Families"]
 match     = ["cormorant", "cormorantgaramond"]
 
 [[family]]
+name      = "Decovar"
+upstream  = "https://github.com/googlefonts/decovar"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["vfonts"]
+match     = ["decovar"]
+
+[[family]]
 name      = "Fira"
 upstream  = "https://github.com/mozilla/Fira"
 type      = "github"
@@ -1117,6 +1131,20 @@ sources   = ["libretype", "Families"]
 match     = ["grenze"]
 
 [[family]]
+name      = "Grenze Gotisch"
+upstream  = "https://fonts.google.com/specimen/Grenze+Gotisch"
+type      = "google"
+foundry   = "Omnibus-Type"
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["omnibus"]
+match     = ["grenzegotisch"]
+
+[[family]]
 name      = "Grobe Deutschmeister"
 upstream  = "https://fontlibrary.org/en/font/grobe-deutschmeister"
 type      = "web"
@@ -1143,6 +1171,20 @@ note      = ""
 fetched   = true
 sources   = ["velvetyne", "Families"]
 match     = ["grotesk"]
+
+[[family]]
+name      = "GTL001"
+upstream  = "https://github.com/eliheuer/GTL001"
+type      = "github"
+foundry   = "GTL"
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut", "freefaces"]
+match     = ["gtl001"]
 
 [[family]]
 name      = "Gulax"
@@ -1597,7 +1639,7 @@ name      = "Mackinac 1895"
 upstream  = "https://www.miacinelli.com/Mackinac-1895"
 type      = "web"
 foundry   = ""
-license   = "unverified"
+license   = "unclear"
 updated   = ""
 favourite = false
 in_repo   = 0
@@ -1971,6 +2013,20 @@ sources   = ["Families"]
 match     = ["pinyonscript"]
 
 [[family]]
+name      = "PropCourier Sans"
+upstream  = "https://manufacturaindependente.org/propcourier-sans/"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["arena"]
+match     = ["propcouriersans"]
+
+[[family]]
 name      = "Player Sans Mono"
 upstream  = "https://github.com/justinpenner/player-sans-mono"
 type      = "github"
@@ -2053,6 +2109,20 @@ note      = ""
 fetched   = true
 sources   = ["libretype", "Families"]
 match     = ["redhat", "redhatdisplay", "redhatmono", "redhattext"]
+
+[[family]]
+name      = "Relief SingleLine"
+upstream  = "https://github.com/isdat-type/Relief-SingleLine"
+type      = "github"
+foundry   = "isdaT type"
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = "Single-line (open path) font for plotters and engraving."
+fetched   = false
+sources   = ["singleline"]
+match     = ["reliefsingleline"]
 
 [[family]]
 name      = "Renner"
@@ -2361,6 +2431,20 @@ note      = ""
 fetched   = true
 sources   = ["velvetyne", "Families"]
 match     = ["tiny"]
+
+[[family]]
+name      = "Tribalium Neue"
+upstream  = "https://fonderie.download/tribaliumneue.html"
+type      = "web"
+foundry   = "Fonderie.download"
+license   = "WTFPL"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["tribaliumneue"]
 
 [[family]]
 name      = "Trickster"

@@ -1,0 +1,52 @@
+{
+ "about": {
+  "name": "Fonthausen",
+  "url": "https://github.com/Fonthausen"
+ },
+ "fonts": [
+  {
+   "slug": "radiocanada",
+   "name": "Radio Canada",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/Fonthausen",
+   "upstream": "https://fonts.google.com/specimen/Radio+Canada",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "encodesans",
+   "name": "Encode Sans",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/Fonthausen",
+   "upstream": "https://fonts.google.com/specimen/Encode+Sans",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "livvic",
+   "name": "Livvic",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/Fonthausen",
+   "upstream": "https://fonts.google.com/specimen/Livvic",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "vt323",
+   "name": "VT323",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/Fonthausen",
+   "upstream": "https://fonts.google.com/specimen/VT323",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  }
+ ]
+}

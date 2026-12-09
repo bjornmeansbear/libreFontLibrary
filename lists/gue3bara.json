@@ -1,0 +1,19 @@
+{
+ "about": {
+  "name": "Mohamed Gaber (Gue3bara)",
+  "url": "https://github.com/Gue3bara"
+ },
+ "fonts": [
+  {
+   "slug": "blaka",
+   "name": "Blaka",
+   "designer": "",
+   "category": "",
+   "page": "https://github.com/Gue3bara",
+   "upstream": "https://fonts.google.com/specimen/Blaka",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  }
+ ]
+}

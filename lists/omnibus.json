@@ -1,0 +1,74 @@
+{
+ "about": {
+  "name": "Omnibus-Type",
+  "url": "https://www.omnibus-type.com/fonts/"
+ },
+ "fonts": [
+  {
+   "slug": "grenzegotisch",
+   "name": "Grenze Gotisch",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Grenze+Gotisch",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "truculenta",
+   "name": "Truculenta",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Truculenta",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "texturina",
+   "name": "Texturina",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Texturina",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "ballet",
+   "name": "Ballet",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Ballet",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "sairastencil",
+   "name": "Saira Stencil",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Saira+Stencil",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  },
+  {
+   "slug": "chivomono",
+   "name": "Chivo Mono",
+   "designer": "",
+   "category": "",
+   "page": "https://www.omnibus-type.com/fonts/",
+   "upstream": "https://fonts.google.com/specimen/Chivo+Mono",
+   "license": "OFL-1.1",
+   "specimen": "",
+   "wordmark": ""
+  }
+ ]
+}

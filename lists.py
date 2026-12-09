@@ -158,6 +158,12 @@ def beautifulwebtype():
     print(f"beautifulwebtype: {len(fonts)} faces")
 
 
+# are.na titles these by the studio's name, which merged three faces into one card
+ONE_FACE = {"https://manufacturaindependente.org/propcourier-sans/": "PropCourier Sans",
+            "https://manufacturaindependente.org/le-jerk/": "Le Jerk",
+            "https://manufacturaindependente.org/serreria/": "Serrería"}
+
+
 def arena():
     about = {"name": "libretype on are.na", "url": "https://www.are.na/kristian-bjornard/libretype"}
     blocks, page = [], 1
@@ -182,7 +188,9 @@ def arena():
         upstream = repo_url(url)
         google = re.search(r"fonts\.google\.com/specimen/([^/?#\s]+)", url)
         repo = re.match(r"https://git(?:hub|lab)\.com/.+/([^/]+)$", upstream)
-        if google:
+        if one := ONE_FACE.get(url):
+            name = one
+        elif google:
             name = urllib.parse.unquote_plus(google.group(1))
         elif repo:
             name = re.sub(r"(?<=[A-Za-z0-9])[-_]?(fonts?|typeface)$", "", repo.group(1), flags=re.I)
@@ -197,7 +205,7 @@ def arena():
                       "wordmark": (image.get("medium") or {}).get("src") or image.get("src") or "",
                       "summary": text(b.get("description"))[:280],
                       # a page that may hold one face, many, or none
-                      "lead": not (google or repo)})
+                      "lead": not (one or google or repo)})
     save("arena", about, fonts)
     print(f"arena: {len(fonts)} links")
 
@@ -397,7 +405,69 @@ def league():
     print(f"league: {len(fonts)} faces")
 
 
-SOURCES = {"league": league, "etcetera": etcetera, "collletttivo": collletttivo, "fontshare": fontshare, "fontain": fontain, "levien": levien, "bbb": bbb, "womxn": womxn, "arena": arena, "uncut": uncut, "beautifulwebtype": beautifulwebtype}
+def freefaces():
+    """Simon Foster's gallery. "Free" there covers several licenses, not all open."""
+    about = {"name": "Free Faces", "url": "https://www.freefaces.gallery/"}
+    slugs = {}
+    for cat in ("slab", "serif", "sans-serif", "monospace", "display", "cursive"):
+        url = about["url"] + cat
+        while url:
+            time.sleep(3)
+            src = get(url)
+            for s in re.findall(r'href="/typefaces/([^"]+)"', src):
+                slugs.setdefault(s, cat.replace("-serif", ""))
+            more = re.search(r'href="(\?\w+_page=\d+)"[^>]*class="[^"]*w-pagination-next', src)
+            url = about["url"] + cat + more.group(1) if more else ""
+    old, fonts = previous("freefaces"), []
+    for slug, cat in slugs.items():
+        if slug in old:
+            fonts.append(old[slug])
+            continue
+        page = about["url"] + "typefaces/" + slug
+        time.sleep(3)
+        src = get(page)
+        body = re.sub(r"(?s)<(script|style).*?</\1>", "", src)
+        lines = [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", "\n", body)).split("\n") if l.strip()]
+        link = next((u for u, label in re.findall(r'(?s)<a\b[^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', src)
+                     if "Get this typeface" in label), "")
+        after = lambda label: lines[lines.index(label) + 1] if label in lines[:-1] else ""
+        upstream = repo_url(html.unescape(link)) if link else page
+        fonts.append({"slug": slug, "name": lines[0], "designer": "", "category": cat, "page": page,
+                      "upstream": upstream, "license": after("License"), "specimen": font_in_repo(upstream),
+                      "wordmark": ""})
+    save("freefaces", about, fonts)
+    print(f"freefaces: {len(fonts)} faces")
+
+
+def usemodify():
+    """Raphaël Bastide's Use & Modify."""
+    about = {"name": "Use & Modify", "url": "https://usemodify.com/"}
+    index = get(about["url"])
+    old, fonts = previous("usemodify"), []
+    entries = dict.fromkeys(re.findall(r"<a href='/fonts/([^'/]+)/'>(.*?)</a>", index))
+    for slug, name in entries:
+        if slug in old:
+            fonts.append(old[slug])
+            continue
+        page = f"{about['url']}fonts/{slug}/"
+        time.sleep(3)
+        try:
+            src = get(page)
+        except OSError as e:
+            print(f"  {slug}: {e}")
+            continue
+        part = lambda cls: (re.search(rf"<ul class='{cls}'>(.*?)</ul>", src, re.S) or [None, ""])[1]
+        words = lambda s: ", ".join(html.unescape(w).strip() for w in re.findall(r">([^<>]+)<", s) if w.strip())
+        link = re.search(r"href='([^']+)'", part("download_url"))
+        upstream = repo_url(html.unescape(link.group(1))) if link else page
+        fonts.append({"slug": slug, "name": html.unescape(name), "designer": words(part("authors")),
+                      "category": "", "page": page, "upstream": upstream, "license": words(part("license")),
+                      "specimen": font_in_repo(upstream), "wordmark": ""})
+    save("usemodify", about, fonts)
+    print(f"usemodify: {len(fonts)} faces")
+
+
+SOURCES = {"league": league, "etcetera": etcetera, "collletttivo": collletttivo, "fontshare": fontshare, "fontain": fontain, "levien": levien, "bbb": bbb, "womxn": womxn, "arena": arena, "uncut": uncut, "beautifulwebtype": beautifulwebtype, "freefaces": freefaces, "usemodify": usemodify}
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["fontlibrary"]:
