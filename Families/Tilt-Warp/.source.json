@@ -1,0 +1,13 @@
+{
+ "name": "Tilt Warp",
+ "upstream": "https://fonts.google.com/specimen/Tilt+Warp",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "TiltWarp[XROT,YROT].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

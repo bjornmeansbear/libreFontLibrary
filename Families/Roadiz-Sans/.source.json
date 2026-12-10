@@ -1,0 +1,14 @@
+{
+ "name": "Roadiz Sans",
+ "upstream": "https://github.com/roadiz/roadiz",
+ "license": "MIT",
+ "license_file_reads_as": "MIT",
+ "fetched": "2026-12-09",
+ "files": [
+  "FontAwesome.otf",
+  "rz-icons.ttf"
+ ],
+ "license_files": [
+  "LICENSE.md"
+ ]
+}

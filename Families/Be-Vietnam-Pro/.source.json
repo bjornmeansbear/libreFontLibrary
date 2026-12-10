@@ -1,0 +1,30 @@
+{
+ "name": "Be Vietnam Pro",
+ "upstream": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "BeVietnamPro-Black.ttf",
+  "BeVietnamPro-BlackItalic.ttf",
+  "BeVietnamPro-Bold.ttf",
+  "BeVietnamPro-BoldItalic.ttf",
+  "BeVietnamPro-ExtraBold.ttf",
+  "BeVietnamPro-ExtraBoldItalic.ttf",
+  "BeVietnamPro-ExtraLight.ttf",
+  "BeVietnamPro-ExtraLightItalic.ttf",
+  "BeVietnamPro-Italic.ttf",
+  "BeVietnamPro-Light.ttf",
+  "BeVietnamPro-LightItalic.ttf",
+  "BeVietnamPro-Medium.ttf",
+  "BeVietnamPro-MediumItalic.ttf",
+  "BeVietnamPro-Regular.ttf",
+  "BeVietnamPro-SemiBold.ttf",
+  "BeVietnamPro-SemiBoldItalic.ttf",
+  "BeVietnamPro-Thin.ttf",
+  "BeVietnamPro-ThinItalic.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

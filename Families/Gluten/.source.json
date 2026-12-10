@@ -1,0 +1,13 @@
+{
+ "name": "Gluten",
+ "upstream": "https://fonts.google.com/specimen/Gluten",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Gluten[slnt,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -14,13 +14,15 @@ What goes into Local/<Name>/, which git ignores:
   the Fontshare faces I said yes to that aren't OFL. The ITF Free Font License
   lets me use them, not pass them on.
 
+  the ESA le75 typothèque faces I said yes to that carry no license file.
+
 Neither is an open-source license, so none of this goes in the public repo. Run
 it on each computer.
 """
 import json, re, time, urllib.error, urllib.parse
 from pathlib import Path
 
-from fetch import download, open_archive, pick_fonts
+from fetch import BROWSER, download, open_archive, pick_fonts
 
 ROOT = Path(__file__).resolve().parent
 LOCAL = ROOT / "Local"
@@ -51,6 +53,18 @@ def fontshare_yes():
             if f["upstream"] in yes and f["license"].startswith("ITF")]
 
 
+def le75_yes():
+    """Faces from the ESA le75 typothèque I said yes to. The school calls them free and
+    asks for credit, but most zips carry no license, so they stay on this machine."""
+    listed, said = ROOT / "lists/le75.json", ROOT / "lists/decisions.json"
+    if not (listed.exists() and said.exists()):
+        return []
+    yes = {re.sub(r"[^a-z0-9]", "", d["name"].lower()) for d in json.loads(said.read_text()).values()
+           if d["choice"] == "yes"}
+    return [f for f in json.loads(listed.read_text())["fonts"]
+            if re.sub(r"[^a-z0-9]", "", f["name"].lower()) in yes and f["license"].startswith("Free")]
+
+
 def unpack(folder, names, read):
     top = names[0].split("/")[0] + "/" if len({n.split("/")[0] for n in names}) == 1 else ""
     kept = []
@@ -67,9 +81,10 @@ def unpack(folder, names, read):
 def main():
     faces = json.loads((ROOT / "lists/bbb.json").read_text())["fonts"]
     done, by_hand, repos = 0, [], set()
-    for f in faces + fontshare_yes():
+    for f in faces + fontshare_yes() + le75_yes():
         share = f["upstream"].startswith("https://www.fontshare.com/")
-        if not share and "gitlab.com" not in f["upstream"]:
+        zipped = f["upstream"].endswith(".zip")
+        if not share and not zipped and "gitlab.com" not in f["upstream"]:
             by_hand.append(f)
             continue
         if f["upstream"] in repos:      # two faces, one repository
@@ -81,7 +96,9 @@ def main():
             continue
         time.sleep(3)
         try:
-            if share:
+            if zipped:
+                names, read = open_archive(download(f["upstream"], 400, BROWSER))
+            elif share:
                 url = f"https://api.fontshare.com/v2/fonts/download/{f['slug']}"
                 names, read = open_archive(download(url, 400))
             else:

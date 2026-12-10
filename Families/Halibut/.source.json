@@ -1,0 +1,19 @@
+{
+ "name": "Halibut",
+ "upstream": "https://github.com/collletttivo/halibut",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Halibut-CondensedRegular.otf",
+  "Halibut-CondensedThin.otf",
+  "Halibut-ExpandedRegular.otf",
+  "Halibut-ExpandedThin.otf",
+  "Halibut-Regular.otf",
+  "Halibut-Thin.otf",
+  "HalibutVF.ttf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

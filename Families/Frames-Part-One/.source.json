@@ -1,0 +1,18 @@
+{
+ "name": "Frames Part One",
+ "upstream": "https://nathanlaurent.github.io/frames.html",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "FramesPartOne-Bold.otf",
+  "FramesPartOne-Light.otf",
+  "FramesPartOne-Medium.otf",
+  "FramesPartOne-Regular.otf",
+  "FramesPartOne-Thin.otf"
+ ],
+ "license_files": [
+  "OFL.txt",
+  "OFL-FAQ.txt"
+ ]
+}

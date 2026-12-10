@@ -1,0 +1,16 @@
+{
+ "name": "Sorts Mill Goudy",
+ "upstream": "https://github.com/theleagueof/sorts-mill-goudy",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "OFLGoudyStM-Italic.otf",
+  "OFLGoudyStM.otf",
+  "OFLGoudyStMTT-Italic.ttf",
+  "OFLGoudyStMTT.ttf"
+ ],
+ "license_files": [
+  "Open Font License.markdown"
+ ]
+}

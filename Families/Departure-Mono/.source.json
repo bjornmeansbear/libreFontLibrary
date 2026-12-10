@@ -1,0 +1,15 @@
+{
+ "name": "Departure Mono",
+ "upstream": "https://github.com/rektdeckard/departure-mono",
+ "license": "MIT",
+ "license_file_reads_as": "MIT",
+ "fetched": "2026-12-09",
+ "files": [
+  "DepartureMono-1.500.otf",
+  "DepartureMono-Regular.otf",
+  "dm.otf"
+ ],
+ "license_files": [
+  "LICENSE"
+ ]
+}

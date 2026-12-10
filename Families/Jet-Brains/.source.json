@@ -1,0 +1,20 @@
+{
+ "name": "Jet Brains",
+ "upstream": "https://www.jetbrains.com/lp/mono",
+ "license": "Apache-2.0",
+ "license_file_reads_as": "Apache-2.0",
+ "fetched": "2026-12-09",
+ "files": [
+  "JetBrainsMono-Bold-Italic.ttf",
+  "JetBrainsMono-Bold.ttf",
+  "JetBrainsMono-ExtraBold-Italic.ttf",
+  "JetBrainsMono-ExtraBold.ttf",
+  "JetBrainsMono-Italic.ttf",
+  "JetBrainsMono-Medium-Italic.ttf",
+  "JetBrainsMono-Medium.ttf",
+  "JetBrainsMono-Regular.ttf"
+ ],
+ "license_files": [
+  "LICENSE"
+ ]
+}

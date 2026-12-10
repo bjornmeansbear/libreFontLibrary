@@ -1,0 +1,14 @@
+{
+ "name": "APL386",
+ "upstream": "https://github.com/abrudz/APL386",
+ "license": "Unlicense",
+ "license_file_reads_as": "Unlicense",
+ "fetched": "2026-12-09",
+ "files": [
+  "APL385.ttf",
+  "APL386.otf"
+ ],
+ "license_files": [
+  "LICENSE"
+ ]
+}

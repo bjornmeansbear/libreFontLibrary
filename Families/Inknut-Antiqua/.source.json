@@ -1,0 +1,19 @@
+{
+ "name": "Inknut Antiqua",
+ "upstream": "https://github.com/clauseggers/Inknut-Antiqua",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "InknutAntiqua-Black.otf",
+  "InknutAntiqua-Bold.otf",
+  "InknutAntiqua-ExtraBold.otf",
+  "InknutAntiqua-Light.otf",
+  "InknutAntiqua-Medium.otf",
+  "InknutAntiqua-Regular.otf",
+  "InknutAntiqua-SemiBold.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

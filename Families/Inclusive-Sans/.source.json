@@ -1,0 +1,24 @@
+{
+ "name": "Inclusive Sans",
+ "upstream": "https://github.com/LivKing/Inclusive-Sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "InclusiveSans-Bold.otf",
+  "InclusiveSans-BoldItalic.otf",
+  "InclusiveSans-Italic.otf",
+  "InclusiveSans-Light.otf",
+  "InclusiveSans-LightItalic.otf",
+  "InclusiveSans-Medium.otf",
+  "InclusiveSans-MediumItalic.otf",
+  "InclusiveSans-Regular.otf",
+  "InclusiveSans-SemiBold.otf",
+  "InclusiveSans-SemiBoldItalic.otf",
+  "InclusiveSans-Italic[wght].ttf",
+  "InclusiveSans[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

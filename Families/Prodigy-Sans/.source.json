@@ -1,0 +1,30 @@
+{
+ "name": "Prodigy Sans",
+ "upstream": "https://github.com/weiweihuanghuang/Prodigy-Sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "ProdigySans-Black.otf",
+  "ProdigySans-BlackItalic.otf",
+  "ProdigySans-Bold.otf",
+  "ProdigySans-BoldItalic.otf",
+  "ProdigySans-ExtraBold.otf",
+  "ProdigySans-ExtraBoldItalic.otf",
+  "ProdigySans-ExtraLight.otf",
+  "ProdigySans-ExtraLightItalic.otf",
+  "ProdigySans-Italic.otf",
+  "ProdigySans-Light.otf",
+  "ProdigySans-LightItalic.otf",
+  "ProdigySans-Medium.otf",
+  "ProdigySans-MediumItalic.otf",
+  "ProdigySans-Regular.otf",
+  "ProdigySans-SemiBold.otf",
+  "ProdigySans-SemiBoldItalic.otf",
+  "ProdigySans-Thin.otf",
+  "ProdigySans-ThinItalic.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

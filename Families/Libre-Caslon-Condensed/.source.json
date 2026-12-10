@@ -1,0 +1,22 @@
+{
+ "name": "Libre Caslon Condensed",
+ "upstream": "https://github.com/ertekinno/libre-caslon-condensed",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "LibreCaslonCondensed-Bold.otf",
+  "LibreCaslonCondensed-BoldItalic.otf",
+  "LibreCaslonCondensed-Italic.otf",
+  "LibreCaslonCondensed-Medium.otf",
+  "LibreCaslonCondensed-MediumItalic.otf",
+  "LibreCaslonCondensed-Regular.otf",
+  "LibreCaslonCondensed-SemiBold.otf",
+  "LibreCaslonCondensed-SemiBoldItalic.otf",
+  "LibreCaslonCondensed-Italic[wght].ttf",
+  "LibreCaslonCondensed[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

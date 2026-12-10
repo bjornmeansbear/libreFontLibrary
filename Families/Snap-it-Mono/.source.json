@@ -1,0 +1,13 @@
+{
+ "name": "Snap-it Mono",
+ "upstream": "https://gitlab.com/Alune/snap-it-mono-font",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Snap-itmono-1.6-Regular.otf"
+ ],
+ "license_files": [
+  "license.md"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Mazius Display",
+ "upstream": "https://github.com/collletttivo/mazius-display",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "MaziusDisplay-Bold.otf",
+  "MaziusDisplay-ExtraItalicBold.otf",
+  "MaziusDisplay-Extraitalic.otf",
+  "MaziusDisplay-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

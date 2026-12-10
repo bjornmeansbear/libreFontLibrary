@@ -1,0 +1,16 @@
+{
+ "name": "Ortica",
+ "upstream": "https://github.com/collletttivo/ortica",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "OrticaAngular-Bold.otf",
+  "OrticaLinear-Bold.otf",
+  "OrticaLinear-Light.otf",
+  "OrticaLinear-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

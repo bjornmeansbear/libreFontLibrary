@@ -1,0 +1,24 @@
+{
+ "name": "GNU freefont",
+ "upstream": "https://github.com/nicoverbruggen/gnu-freefont",
+ "license": "GPL-3.0",
+ "license_file_reads_as": "GPL-3.0",
+ "fetched": "2026-12-09",
+ "files": [
+  "FreeMono.otf",
+  "FreeMonoBold.otf",
+  "FreeMonoBoldOblique.otf",
+  "FreeMonoOblique.otf",
+  "FreeSans.otf",
+  "FreeSansBold.otf",
+  "FreeSansBoldOblique.otf",
+  "FreeSansOblique.otf",
+  "FreeSerif.otf",
+  "FreeSerifBold.otf",
+  "FreeSerifBoldItalic.otf",
+  "FreeSerifItalic.otf"
+ ],
+ "license_files": [
+  "COPYING"
+ ]
+}

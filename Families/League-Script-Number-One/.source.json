@@ -1,0 +1,13 @@
+{
+ "name": "League Script Number One",
+ "upstream": "https://github.com/theleagueof/league-script-number-one",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "LeagueScriptNumberOne.otf"
+ ],
+ "license_files": [
+  "Open Font License.markdown"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "xxQueen",
+ "upstream": "https://studiomuchogusto.ch/typefoundry",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "xxAmour-fort.ttf",
+  "xxDopamine-Mono.ttf",
+  "xxQueen-basic.ttf",
+  "xxQueen-juicy.ttf",
+  "xxStardust-super.ttf",
+  "xxTreasure-radical.ttf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

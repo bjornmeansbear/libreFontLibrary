@@ -1,0 +1,15 @@
+{
+ "name": "Mattone",
+ "upstream": "https://github.com/collletttivo/mattone",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Mattone-Black.otf",
+  "Mattone-Bold.otf",
+  "Mattone-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

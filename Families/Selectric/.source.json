@@ -1,0 +1,14 @@
+{
+ "name": "Selectric",
+ "upstream": "https://github.com/atelierBek/selectric",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "SelectricMono.otf",
+  "SelectricRoman.otf"
+ ],
+ "license_files": [
+  "OFL-license.txt"
+ ]
+}

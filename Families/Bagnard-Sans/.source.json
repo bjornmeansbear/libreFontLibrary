@@ -1,0 +1,13 @@
+{
+ "name": "Bagnard Sans",
+ "upstream": "https://github.com/sebsan/bagnard",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Bagnard.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "Anarchist Mustache",
+ "upstream": "https://fontlibrary.org/font/anarchist-mustache",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Anarchist Mustache.ttf"
+ ],
+ "license_files": [
+  "License.txt"
+ ]
+}

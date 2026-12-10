@@ -1,0 +1,34 @@
+{
+ "name": "Strichpunkt Sans",
+ "upstream": "https://github.com/strichpunkt-design/Strichpunkt_Sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "StrichpunktSans-Black.otf",
+  "StrichpunktSans-Bold.otf",
+  "StrichpunktSans-ExpBlack.otf",
+  "StrichpunktSans-ExpBold.otf",
+  "StrichpunktSans-ExpExtraBold.otf",
+  "StrichpunktSans-ExpMedium.otf",
+  "StrichpunktSans-ExpRegular.otf",
+  "StrichpunktSans-ExpSemiBold.otf",
+  "StrichpunktSans-ExtraBold.otf",
+  "StrichpunktSans-Medium.otf",
+  "StrichpunktSans-Regular.otf",
+  "StrichpunktSans-SemiBold.otf",
+  "StrichpunktSans-WideBlack.otf",
+  "StrichpunktSans-WideBold.otf",
+  "StrichpunktSans-WideExtraBold.otf",
+  "StrichpunktSans-WideMedium.otf",
+  "StrichpunktSans-WideRegular.otf",
+  "StrichpunktSans-WideSemiBold.otf",
+  "StrichpunktSansExp[wght].ttf",
+  "StrichpunktSansWide[wght].ttf",
+  "StrichpunktSans[wdth,wght].ttf",
+  "StrichpunktSans[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

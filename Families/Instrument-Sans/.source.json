@@ -1,0 +1,38 @@
+{
+ "name": "Instrument Sans",
+ "upstream": "https://github.com/Instrument/instrument-sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "InstrumentSans-Bold.otf",
+  "InstrumentSans-BoldItalic.otf",
+  "InstrumentSans-Italic.otf",
+  "InstrumentSans-Medium.otf",
+  "InstrumentSans-MediumItalic.otf",
+  "InstrumentSans-Regular.otf",
+  "InstrumentSans-SemiBold.otf",
+  "InstrumentSans-SemiBoldItalic.otf",
+  "InstrumentSansCondensed-Bold.otf",
+  "InstrumentSansCondensed-BoldItalic.otf",
+  "InstrumentSansCondensed-Italic.otf",
+  "InstrumentSansCondensed-Medium.otf",
+  "InstrumentSansCondensed-MediumItalic.otf",
+  "InstrumentSansCondensed-Regular.otf",
+  "InstrumentSansCondensed-SemiBold.otf",
+  "InstrumentSansCondensed-SemiBoldItalic.otf",
+  "InstrumentSansSemiCondensed-Bold.otf",
+  "InstrumentSansSemiCondensed-BoldItalic.otf",
+  "InstrumentSansSemiCondensed-Italic.otf",
+  "InstrumentSansSemiCondensed-Medium.otf",
+  "InstrumentSansSemiCondensed-MediumItalic.otf",
+  "InstrumentSansSemiCondensed-Regular.otf",
+  "InstrumentSansSemiCondensed-SemiBold.otf",
+  "InstrumentSansSemiCondensed-SemiBoldItalic.otf",
+  "InstrumentSans-Italic[wdth,wght].ttf",
+  "InstrumentSans[wdth,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

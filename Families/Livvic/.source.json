@@ -1,0 +1,28 @@
+{
+ "name": "Livvic",
+ "upstream": "https://fonts.google.com/specimen/Livvic",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Livvic-Black.ttf",
+  "Livvic-BlackItalic.ttf",
+  "Livvic-Bold.ttf",
+  "Livvic-BoldItalic.ttf",
+  "Livvic-ExtraLight.ttf",
+  "Livvic-ExtraLightItalic.ttf",
+  "Livvic-Italic.ttf",
+  "Livvic-Light.ttf",
+  "Livvic-LightItalic.ttf",
+  "Livvic-Medium.ttf",
+  "Livvic-MediumItalic.ttf",
+  "Livvic-Regular.ttf",
+  "Livvic-SemiBold.ttf",
+  "Livvic-SemiBoldItalic.ttf",
+  "Livvic-Thin.ttf",
+  "Livvic-ThinItalic.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Alegreya Sans",
+ "upstream": "https://github.com/huertatipografica/Alegreya-Sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "AlegreyaSans-Black.otf",
+  "AlegreyaSans-BlackItalic.otf",
+  "AlegreyaSans-Bold.otf",
+  "AlegreyaSans-BoldItalic.otf",
+  "AlegreyaSans-ExtraBold.otf",
+  "AlegreyaSans-ExtraBoldItalic.otf",
+  "AlegreyaSans-Italic.otf",
+  "AlegreyaSans-Light.otf",
+  "AlegreyaSans-LightItalic.otf",
+  "AlegreyaSans-Medium.otf",
+  "AlegreyaSans-MediumItalic.otf",
+  "AlegreyaSans-Regular.otf",
+  "AlegreyaSans-Thin.otf",
+  "AlegreyaSans-ThinItalic.otf",
+  "AlegreyaSansSC-Black.otf",
+  "AlegreyaSansSC-BlackItalic.otf",
+  "AlegreyaSansSC-Bold.otf",
+  "AlegreyaSansSC-BoldItalic.otf",
+  "AlegreyaSansSC-ExtraBold.otf",
+  "AlegreyaSansSC-ExtraBoldItalic.otf",
+  "AlegreyaSansSC-Italic.otf",
+  "AlegreyaSansSC-Light.otf",
+  "AlegreyaSansSC-LightItalic.otf",
+  "AlegreyaSansSC-Medium.otf",
+  "AlegreyaSansSC-MediumItalic.otf",
+  "AlegreyaSansSC-Regular.otf",
+  "AlegreyaSansSC-Thin.otf",
+  "AlegreyaSansSC-ThinItalic.otf"
+ ],
+ "license_files": [
+  "LICENSE.md",
+  "OFL.txt"
+ ]
+}

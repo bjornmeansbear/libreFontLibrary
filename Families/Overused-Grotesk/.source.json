@@ -1,0 +1,22 @@
+{
+ "name": "Overused Grotesk",
+ "upstream": "https://github.com/RandomMaerks/Overused-Grotesk",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "OverusedGrotesk-Black.otf",
+  "OverusedGrotesk-Bold.otf",
+  "OverusedGrotesk-Book.otf",
+  "OverusedGrotesk-ExtraBold.otf",
+  "OverusedGrotesk-ExtraLight.otf",
+  "OverusedGrotesk-Light.otf",
+  "OverusedGrotesk-Medium.otf",
+  "OverusedGrotesk-Regular.otf",
+  "OverusedGrotesk-SemiBold.otf",
+  "OverusedGrotesk-VF.ttf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

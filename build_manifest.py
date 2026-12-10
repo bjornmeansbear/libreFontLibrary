@@ -54,7 +54,7 @@ VELVETYNE_GH_ALIAS = {"BluuNext": "Bluu Next", "resistance-generale": "Résistan
 RENAME = {"plex": "IBM Plex", "cormorantgaramond": "Cormorant", "dejavu": "DejaVu",
           "gnugrotesk": "GNU Grotesk", "redhat": "Red Hat"}
 
-DROPPED = {"Garamond No. 8", "Urw Garamond"}   # removed 2026-11-24
+DROPPED = {"Garamond No. 8", "Urw Garamond", "Inter font family", "Liberation", "League Mono Variable"}   # the last two: same fonts as "Inter" and "Liberation Fonts"   # removed 2026-11-24
 
 # One list entry that is really several upstreams.
 SPLIT = {
@@ -99,6 +99,14 @@ CHANNEL_WEB = {
 # Upstreams known with confidence, by display name. A repo URL here upgrades a
 # web page; verify.py reports upstream-404 if one of these is wrong.
 UPSTREAM = {
+    "League Mono": "https://github.com/theleagueof/league-mono",   # the League's own repo; its release has the variable font
+    # pages that held no download; mapped to the source that does (2026-12-09)
+    "Departure Mono": "https://github.com/rektdeckard/departure-mono",
+    "Dosis VF": "https://fonts.google.com/specimen/Dosis",
+    "GNU freefont": "https://github.com/nicoverbruggen/gnu-freefont",
+    "Major Mono": "https://fonts.google.com/specimen/Major+Mono+Display",
+    "Sinkin Sans": "https://github.com/bludrop/SinkinSans",
+    "Snap-it Mono": "https://gitlab.com/Alune/snap-it-mono-font",
     "Barlow": "https://github.com/jpt/barlow",
     "Overpass": "https://github.com/RedHatOfficial/Overpass",
     "League Gothic": "https://github.com/theleagueof/league-gothic",
@@ -136,6 +144,8 @@ UPSTREAM = {
 # Licenses read by hand off a foundry page, for upstreams verify.py can't check.
 # Only used while the manifest still says "unverified".
 HAND_LICENSE = {
+    "iA Writer": "OFL-1.1",           # iA: all of its fonts are under the OFL 1.1 (Bjorn, 2026-12-09)
+    "iA Writer Quattro": "OFL-1.1",
     "Mackinac 1895": "unclear",       # Mia Cinelli: free to use, no redistribution; kept in Local/
     "HK Grotesk": "OFL-1.1",          # hanken.co
     "Sinkin Sans": "Apache-2.0",      # k-type.com

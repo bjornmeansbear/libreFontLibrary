@@ -1,0 +1,34 @@
+{
+ "name": "Borel",
+ "upstream": "https://github.com/RosaWagner/Borel",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Borel-Regular.otf",
+  "BorelDisplay-Regular.otf",
+  "BorelDisplayRnd-Regular.otf",
+  "BorelFRTrad-Regular.otf",
+  "BorelOrn-Regular.otf",
+  "BorelOrnRnd-Regular.otf",
+  "BorelGuides-Bold.ttf",
+  "BorelGuides-Light.ttf",
+  "BorelGuides-Regular.ttf",
+  "BorelGuidesBlue-Bold.ttf",
+  "BorelGuidesBlue-Light.ttf",
+  "BorelGuidesBlue-Regular.ttf",
+  "BorelGuidesGray-Bold.ttf",
+  "BorelGuidesGray-Light.ttf",
+  "BorelGuidesGray-Regular.ttf",
+  "BorelGuidesGreen-Bold.ttf",
+  "BorelGuidesGreen-Light.ttf",
+  "BorelGuidesGreen-Regular.ttf",
+  "BorelGuidesPink-Bold.ttf",
+  "BorelGuidesPink-Light.ttf",
+  "BorelGuidesPink-Regular.ttf",
+  "BorelGuides[wdth,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

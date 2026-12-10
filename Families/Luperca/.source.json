@@ -1,0 +1,19 @@
+{
+ "name": "Luperca",
+ "upstream": "https://www.tunera.xyz/fonts/luperca",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Luperca-12-24Caption.otf",
+  "Luperca-24-36Subtitle.otf",
+  "Luperca-36-48Title.otf",
+  "Luperca-48-72Header.otf",
+  "Luperca-72-96Banner.otf",
+  "LupercaVF.ttf"
+ ],
+ "license_files": [
+  "COPYRIGHT.md",
+  "LICENSE.txt"
+ ]
+}

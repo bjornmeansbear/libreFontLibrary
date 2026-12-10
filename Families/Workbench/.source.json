@@ -1,0 +1,13 @@
+{
+ "name": "Workbench",
+ "upstream": "https://fonts.google.com/specimen/Workbench",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Workbench[BLED,SCAN].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

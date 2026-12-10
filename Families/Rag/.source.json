@@ -1,0 +1,24 @@
+{
+ "name": "Rag",
+ "upstream": "https://github.com/dennisgrauel/Rag",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Rag0.54-Black.otf",
+  "Rag0.54-Bold.otf",
+  "Rag0.54-BoldItalic.otf",
+  "Rag0.54-Italic.otf",
+  "Rag0.54-Regular.otf",
+  "Rag-Black.otf",
+  "Rag-Bold.otf",
+  "Rag-BoldItalic.otf",
+  "Rag-Italic.otf",
+  "Rag-NarrowBlack.otf",
+  "Rag-NarrowRegular.otf",
+  "Rag-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Panamera",
+ "upstream": "https://github.com/noirblancrouge/Panamera",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Panamera-Black.otf",
+  "Panamera-Bold.otf",
+  "Panamera-Light.otf",
+  "Panamera-Medium.otf",
+  "Panamera-Regular.otf",
+  "Panamera-Thin.otf",
+  "Panamera[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

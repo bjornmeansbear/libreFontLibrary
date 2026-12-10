@@ -1,0 +1,16 @@
+{
+ "name": "Harmattan",
+ "upstream": "https://fonts.google.com/specimen/Harmattan",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Harmattan-Bold.ttf",
+  "Harmattan-Medium.ttf",
+  "Harmattan-Regular.ttf",
+  "Harmattan-SemiBold.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

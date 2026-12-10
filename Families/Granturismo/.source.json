@@ -1,0 +1,20 @@
+{
+ "name": "Granturismo",
+ "upstream": "https://nathanlaurent.github.io/granturismo.html",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Granturismo-BoldCondensed.otf",
+  "Granturismo-BoldCondensedItalic.otf",
+  "Granturismo-Condensed.otf",
+  "Granturismo-CondensedItalic.otf",
+  "Granturismo-Extended.otf",
+  "Granturismo-SemiBoldCondensed.otf",
+  "Granturismo-SemiBoldCondensedItalic.otf"
+ ],
+ "license_files": [
+  "OFL.txt",
+  "OFL-FAQ.txt"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Sprat",
+ "upstream": "https://github.com/EthanNakache/Sprat-type",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Sprat-CondensedBlack.otf",
+  "Sprat-CondensedBold.otf",
+  "Sprat-CondensedLight.otf",
+  "Sprat-CondensedMedium.otf",
+  "Sprat-CondensedThin.otf",
+  "Sprat-CondesedRegular.otf",
+  "Sprat-ExtendedBlack.otf",
+  "Sprat-ExtendedBold.otf",
+  "Sprat-ExtendedLight.otf",
+  "Sprat-ExtendedMedium.otf",
+  "Sprat-ExtendedThin.otf",
+  "Sprat-Extendedregular.otf",
+  "Sprat-Regular.otf",
+  "Sprat-RegularBlack.otf",
+  "Sprat-RegularBold.otf",
+  "Sprat-RegularMedium.otf",
+  "Sprat-RegularThin.otf",
+  "Sprat-Regularlight.otf",
+  "Sprat_Variable.ttf"
+ ],
+ "license_files": [
+  "Licence_OFL.txt"
+ ]
+}

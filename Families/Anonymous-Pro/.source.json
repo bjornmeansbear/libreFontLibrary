@@ -1,0 +1,16 @@
+{
+ "name": "Anonymous Pro",
+ "upstream": "https://fonts.google.com/specimen/Anonymous+Pro",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "AnonymousPro-Bold.ttf",
+  "AnonymousPro-BoldItalic.ttf",
+  "AnonymousPro-Italic.ttf",
+  "AnonymousPro-Regular.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

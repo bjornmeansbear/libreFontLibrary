@@ -1,0 +1,24 @@
+{
+ "name": "TASA Orbiter",
+ "upstream": "https://github.com/localremotetw/TASA-Typeface-Collection",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "TASAExplorer-Bold.ttf",
+  "TASAExplorer-ExtraBold.ttf",
+  "TASAExplorer-Medium.ttf",
+  "TASAExplorer-Regular.ttf",
+  "TASAExplorer-SemiBold.ttf",
+  "TASAExplorer[wght].ttf",
+  "TASAOrbiter-Bold.ttf",
+  "TASAOrbiter-ExtraBold.ttf",
+  "TASAOrbiter-Medium.ttf",
+  "TASAOrbiter-Regular.ttf",
+  "TASAOrbiter-SemiBold.ttf",
+  "TASAOrbiter[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

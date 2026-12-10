@@ -1,9 +1,9 @@
 {
  "name": "League Mono",
- "upstream": "https://github.com/sursly/leaguemono",
+ "upstream": "https://github.com/theleagueof/league-mono",
  "license": "OFL-1.1",
  "license_file_reads_as": "OFL-1.1",
- "fetched": "2026-09-11",
+ "fetched": "2026-12-09",
  "files": [
   "LeagueMono-Bold.otf",
   "LeagueMono-Condensed.otf",

@@ -1,0 +1,14 @@
+{
+ "name": "Red Hat Display",
+ "upstream": "https://fonts.google.com/specimen/Red+Hat+Display",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "RedHatDisplay-Italic[wght].ttf",
+  "RedHatDisplay[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

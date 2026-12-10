@@ -1,0 +1,22 @@
+{
+ "name": "Lora",
+ "upstream": "https://github.com/cyrealtype/Lora-Cyrillic",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Lora-Bold.otf",
+  "Lora-BoldItalic.otf",
+  "Lora-Italic.otf",
+  "Lora-Medium.otf",
+  "Lora-MediumItalic.otf",
+  "Lora-Regular.otf",
+  "Lora-SemiBold.otf",
+  "Lora-SemiBoldItalic.otf",
+  "Lora-Italic[wght].ttf",
+  "Lora[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

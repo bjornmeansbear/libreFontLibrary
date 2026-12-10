@@ -1,0 +1,15 @@
+{
+ "name": "Kalam",
+ "upstream": "https://fonts.google.com/specimen/Kalam",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Kalam-Bold.ttf",
+  "Kalam-Light.ttf",
+  "Kalam-Regular.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

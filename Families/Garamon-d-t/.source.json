@@ -1,0 +1,14 @@
+{
+ "name": "Garamon(d/t)",
+ "upstream": "https://fonderie.download/garamondt.html",
+ "license": "WTFPL",
+ "license_file_reads_as": "WTFPL",
+ "fetched": "2026-12-09",
+ "files": [
+  "Garamondt-Italic.otf",
+  "Garamondt-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Google Sans Flex",
+ "upstream": "https://github.com/googlefonts/googlesans-flex",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]-144B3.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]-144B6.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B2.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B4.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B5.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B6.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]144B7.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B10.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B12.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B2.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B3.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B4.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B5.ttf",
+  "GoogleSansFlex[GRAD,ROND,opsz,slnt,wdth,wght]18B6.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

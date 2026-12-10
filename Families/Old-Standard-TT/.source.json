@@ -1,0 +1,15 @@
+{
+ "name": "Old Standard TT",
+ "upstream": "https://fonts.google.com/specimen/Old+Standard+TT",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "OldStandard-Bold.ttf",
+  "OldStandard-Italic.ttf",
+  "OldStandard-Regular.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

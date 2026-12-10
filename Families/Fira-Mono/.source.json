@@ -1,0 +1,15 @@
+{
+ "name": "Fira Mono",
+ "upstream": "https://fonts.google.com/specimen/Fira+Mono",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "FiraMono-Bold.ttf",
+  "FiraMono-Medium.ttf",
+  "FiraMono-Regular.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

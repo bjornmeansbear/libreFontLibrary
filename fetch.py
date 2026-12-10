@@ -193,11 +193,23 @@ def from_files(url, page, limit_mb):
     return [n for n in data if n != "LICENSE.txt"], ["LICENSE.txt"] if text else [], data.__getitem__
 
 
+def with_embedded(fonts, lic, read):
+    """A zip with no license file may still carry the license inside its fonts (name ID 13)."""
+    if lic or not fonts:
+        return fonts, lic, read
+    text = next((s for n in fonts if (s := embedded_license(read(n)))), "")
+    if not text:
+        return fonts, lic, read
+    return fonts, ["LICENSE.txt"], lambda n: text.encode() if n == "LICENSE.txt" else read(n)
+
+
 def from_web(url, limit_mb):
     if share := re.match(r"https://www\.fontshare\.com/fonts/([\w-]+)", url):   # no zip link in the page
         return from_archive(f"https://api.fontshare.com/v2/fonts/download/{share.group(1)}", limit_mb, BROWSER)
     if lib := re.match(r"https://fontlibrary\.org/(?:en/)?font/([\w-]+)", url):      # page is script-built
         return from_archive(f"https://fontlibrary.org/api/catalogue/{lib.group(1)}/download", limit_mb, BROWSER)
+    if re.search(r"\.zip(?:\?.*)?$", url, re.I):       # the link is the download itself
+        return with_embedded(*from_archive(url, limit_mb, BROWSER))
     page = urllib.request.urlopen(urllib.request.Request(url, headers=BROWSER), timeout=60).read().decode("utf-8", "replace")
     zips = list(dict.fromkeys(urllib.parse.urljoin(url, html.unescape(m))
                               for m in re.findall(r"""href=['"]([^'"]+?\.zip(?:\?[^'"]*)?)['"]""", page, re.I)))

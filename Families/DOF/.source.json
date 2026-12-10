@@ -1,0 +1,25 @@
+{
+ "name": "DOF",
+ "upstream": "https://github.com/paulbernhard/dof",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "DOF-Afield-Italic.ttf",
+  "DOF-Afield-Regular.ttf",
+  "dof-1-ext.ttf",
+  "dof-1-it.ttf",
+  "dof-1-reg.ttf",
+  "dof-2-ext.ttf",
+  "dof-2-it.ttf",
+  "dof-2-reg.ttf",
+  "dof-3-ext.ttf",
+  "dof-3-it.ttf",
+  "dof-3-reg.ttf",
+  "dof-afield-it.ttf",
+  "dof-afield-reg.ttf"
+ ],
+ "license_files": [
+  "LICENSE.md"
+ ]
+}

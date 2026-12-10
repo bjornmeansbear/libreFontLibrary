@@ -1,0 +1,13 @@
+{
+ "name": "Montagu Slab",
+ "upstream": "https://fonts.google.com/specimen/Montagu+Slab",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "MontaguSlab[opsz,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

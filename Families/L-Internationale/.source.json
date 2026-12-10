@@ -1,0 +1,13 @@
+{
+ "name": "L'Internationale",
+ "upstream": "https://fontlibrary.org/font/l-internationale",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "LInternationale.ttf"
+ ],
+ "license_files": [
+  "License.txt"
+ ]
+}

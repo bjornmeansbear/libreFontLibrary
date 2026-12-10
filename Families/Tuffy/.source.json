@@ -1,0 +1,16 @@
+{
+ "name": "Tuffy",
+ "upstream": "https://fonts.google.com/specimen/Tuffy",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Tuffy-Bold.ttf",
+  "Tuffy-BoldItalic.ttf",
+  "Tuffy-Italic.ttf",
+  "Tuffy-Regular.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

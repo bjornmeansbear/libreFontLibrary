@@ -1,0 +1,22 @@
+{
+ "name": "Familjen Grotesk",
+ "upstream": "https://github.com/Familjen-Sthlm/Familjen-Grotesk",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "FamiljenGrotesk-Italic[wght].ttf",
+  "FamiljenGrotesk[wght].ttf",
+  "FamiljenGrotesk-Bold.otf",
+  "FamiljenGrotesk-BoldItalic.otf",
+  "FamiljenGrotesk-Italic.otf",
+  "FamiljenGrotesk-Medium.otf",
+  "FamiljenGrotesk-MediumItalic.otf",
+  "FamiljenGrotesk-Regular.otf",
+  "FamiljenGrotesk-SemiBold.otf",
+  "FamiljenGrotesk-SemiBoldItalic.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Messapia",
+ "upstream": "https://github.com/collletttivo/messapia",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Messapia-Bold.otf",
+  "Messapia-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Hauora Sans",
+ "upstream": "https://github.com/WCYS-Co/Hauora-Sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Hauora-Bold.otf",
+  "Hauora-ExtraBold.otf",
+  "Hauora-ExtraLight.otf",
+  "Hauora-Light.otf",
+  "Hauora-Medium.otf",
+  "Hauora-Regular.otf",
+  "Hauora-SemiBold.otf",
+  "Hauora[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

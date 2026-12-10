@@ -1,0 +1,16 @@
+{
+ "name": "Sinistre",
+ "upstream": "https://github.com/collletttivo/sinistre",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Sinistre-Bold.otf",
+  "Sinistre-Dark.otf",
+  "Sinistre-Regular.otf",
+  "SinistreVF.ttf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

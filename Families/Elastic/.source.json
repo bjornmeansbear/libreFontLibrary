@@ -1,0 +1,13 @@
+{
+ "name": "Elastic",
+ "upstream": "https://typotheque.le75.be/site/assets/files/1044/elastic.zip",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "barlow-elasticc.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

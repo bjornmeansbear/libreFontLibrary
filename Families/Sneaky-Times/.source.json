@@ -1,0 +1,13 @@
+{
+ "name": "Sneaky Times",
+ "upstream": "https://github.com/collletttivo/sneaky-times",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Sneaky-Times.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

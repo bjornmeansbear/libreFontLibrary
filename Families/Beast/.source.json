@@ -1,0 +1,13 @@
+{
+ "name": "Beast",
+ "upstream": "https://typotheque.genderfluid.space/fr/fontes/beast",
+ "license": "WTFPL",
+ "license_file_reads_as": "WTFPL",
+ "fetched": "2026-12-09",
+ "files": [
+  "Beast-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

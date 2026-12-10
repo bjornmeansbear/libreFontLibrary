@@ -49,22 +49,8 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "Families"]
 match     = ["cormorant", "cormorantgaramond"]
-
-[[family]]
-name      = "Decovar"
-upstream  = "https://github.com/googlefonts/decovar"
-type      = "github"
-foundry   = ""
-license   = "OFL-1.1"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["vfonts"]
-match     = ["decovar"]
 
 [[family]]
 name      = "Fira"
@@ -91,7 +77,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "arena", "Families"]
 match     = ["gentium"]
 
 [[family]]
@@ -105,7 +91,7 @@ favourite = true
 in_repo   = 1
 note      = ""
 fetched   = false
-sources   = ["libreFontList", "libreFontLibrary"]
+sources   = ["libreFontList", "uncut", "libreFontLibrary"]
 match     = ["gnugrotesk"]
 
 [[family]]
@@ -119,7 +105,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["ibmplex", "plex"]
 
 [[family]]
@@ -133,7 +119,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["inria"]
 
 [[family]]
@@ -147,12 +133,12 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "womxn", "Families"]
 match     = ["leaguegothic"]
 
 [[family]]
 name      = "League Mono"
-upstream  = "https://github.com/sursly/leaguemono"
+upstream  = "https://github.com/theleagueof/league-mono"
 type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
@@ -161,7 +147,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "Families"]
 match     = ["leaguemono"]
 
 [[family]]
@@ -175,7 +161,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libreFontList", "libretype"]
+sources   = ["libreFontList", "libretype", "arena"]
 match     = ["liberationfonts"]
 
 [[family]]
@@ -217,7 +203,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["librecaslondisplay"]
 
 [[family]]
@@ -231,7 +217,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["librecaslontext"]
 
 [[family]]
@@ -259,36 +245,8 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["librefranklin"]
-
-[[family]]
-name      = "Not Courier Sans"
-upstream  = "http://ospublish.constantvzw.org/foundry/notcouriersans"
-type      = "web"
-foundry   = ""
-license   = "unverified"
-updated   = ""
-favourite = true
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["libreFontList"]
-match     = ["notcouriersans"]
-
-[[family]]
-name      = "Noto"
-upstream  = "https://fonts.google.com/noto"
-type      = "google"
-foundry   = ""
-license   = "unverified"
-updated   = ""
-favourite = true
-in_repo   = 7
-note      = ""
-fetched   = false
-sources   = ["libreFontList", "libreFontLibrary"]
-match     = ["noto"]
 
 [[family]]
 name      = "Open Sans"
@@ -329,7 +287,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["poppins"]
 
 [[family]]
@@ -343,7 +301,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["sourcecode", "sourcecodepro"]
 
 [[family]]
@@ -357,7 +315,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["sourcesans"]
 
 [[family]]
@@ -371,7 +329,7 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "Families"]
+sources   = ["libreFontList", "beautifulwebtype", "Families"]
 match     = ["sourceserif"]
 
 [[family]]
@@ -385,22 +343,8 @@ favourite = true
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libreFontList", "libretype", "Families"]
+sources   = ["libreFontList", "libretype", "arena", "Families"]
 match     = ["spectral"]
-
-[[family]]
-name      = "0xA000"
-upstream  = "http://pippin.gimp.org/0xA000"
-type      = "web"
-foundry   = ""
-license   = "unverified"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["libretype"]
-match     = ["0xa000"]
 
 [[family]]
 name      = "3270"
@@ -413,36 +357,260 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["3270"]
 
 [[family]]
-name      = "Alfphabet"
-upstream  = "https://osp.kitchen/foundry/alfphabet"
+name      = "A MONO"
+upstream  = "https://klotter.supply/a-mono"
 type      = "web"
 foundry   = ""
 license   = "OFL-1.1"
 updated   = ""
 favourite = false
-in_repo   = 3
+in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["libreFontLibrary"]
-match     = ["alfphabet"]
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["amono"]
 
 [[family]]
-name      = "Amdal"
-upstream  = "https://gitlab.com/velvetyne/amdal"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Aboensis"
+upstream  = "http://ftp.jaist.ac.jp/pub/CTAN/fonts/aboensis"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["aboensis"]
+
+[[family]]
+name      = "Aboreto"
+upstream  = "https://github.com/domija/Aboreto"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2022-01-12"
+updated   = "2026-07-04"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["amdal"]
+sources   = ["libretype", "arena", "Families"]
+match     = ["aboreto"]
+
+[[family]]
+name      = "Absans"
+upstream  = "https://github.com/collletttivo/absans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-04-01"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["absans"]
+
+[[family]]
+name      = "Acte"
+upstream  = "https://typotheque.le75.be/site/assets/files/1028/acte.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["acte"]
+
+[[family]]
+name      = "ADAXI"
+upstream  = "https://github.com/lascuolaopensource/bca-font-Adaxi"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-01-06"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["adaxi"]
+
+[[family]]
+name      = "Adelphe"
+upstream  = "https://gitlab.com/bye-bye-binary/adelphe"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["adelphe"]
+
+[[family]]
+name      = "Adelphe Trouble"
+upstream  = "https://gitlab.com/bye-bye-binary/adelphe"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["adelphetrouble"]
+
+[[family]]
+name      = "Agnes"
+upstream  = "https://payhip.com/b/6Ma1"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["agnes"]
+
+[[family]]
+name      = "Aktura"
+upstream  = "https://www.fontshare.com/fonts/aktura"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["aktura"]
+
+[[family]]
+name      = "Alegreya"
+upstream  = "https://github.com/huertatipografica/Alegreya"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-06-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["alegreya"]
+
+[[family]]
+name      = "Alegreya Sans"
+upstream  = "https://github.com/huertatipografica/Alegreya-Sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-06-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["alegreyasans"]
+
+[[family]]
+name      = "Almendra Display"
+upstream  = "https://fonts.google.com/specimen/Almendra+Display"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["womxn", "Families"]
+match     = ["almendradisplay"]
+
+[[family]]
+name      = "Alpino"
+upstream  = "https://www.fontshare.com/fonts/alpino"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["alpino"]
+
+[[family]]
+name      = "Amiamie"
+upstream  = "https://gitlab.com/Mirat-Masson1/Amiamie-Typeface"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb", "uncut"]
+match     = ["amiamie"]
+
+[[family]]
+name      = "Anarchist Mustache"
+upstream  = "https://fontlibrary.org/font/anarchist-mustache"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontlibrary", "Families"]
+match     = ["anarchistmustache"]
+
+[[family]]
+name      = "Ancial"
+upstream  = "https://daytonamess.itch.io/ancial"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["ancial"]
+
+[[family]]
+name      = "Anonymous Pro"
+upstream  = "https://fonts.google.com/specimen/Anonymous+Pro"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-08"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "usemodify", "Families"]
+match     = ["anonymouspro"]
 
 [[family]]
 name      = "Anthony"
@@ -459,6 +627,118 @@ sources   = ["velvetyne", "Families"]
 match     = ["anthony"]
 
 [[family]]
+name      = "Anybody"
+upstream  = "https://fonts.google.com/specimen/Anybody"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["etcetera", "Families"]
+match     = ["anybody"]
+
+[[family]]
+name      = "Apfel Grotezk"
+upstream  = "https://github.com/collletttivo/apfel-grotezk"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-08-07"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["apfelgrotezk"]
+
+[[family]]
+name      = "APL333"
+upstream  = "https://aplwiki.com/wiki/Fonts"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["apl333"]
+
+[[family]]
+name      = "APL386"
+upstream  = "https://github.com/abrudz/APL386"
+type      = "github"
+foundry   = ""
+license   = "Unlicense"
+updated   = "2025-03-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["apl386"]
+
+[[family]]
+name      = "Aquis"
+upstream  = "https://erwanleretif.xyz/typotheque"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["aquis"]
+
+[[family]]
+name      = "Ark-es Typeface"
+upstream  = "https://fontesk.com/ark-es-typeface"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["arkestypeface"]
+
+[[family]]
+name      = "Array"
+upstream  = "https://www.fontshare.com/fonts/array"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["array"]
+
+[[family]]
+name      = "Astloch"
+upstream  = "https://fonts.google.com/specimen/Astloch"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["astloch"]
+
+[[family]]
 name      = "Atkinson Hyperlegible"
 upstream  = "https://github.com/googlefonts/atkinson-hyperlegible"
 type      = "github"
@@ -469,8 +749,78 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["atkinsonhyperlegible"]
+
+[[family]]
+name      = "Aujournuit"
+upstream  = "https://github.com/collletttivo/aujournuit"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["aujournuit"]
+
+[[family]]
+name      = "AUTHENTIC Sans"
+upstream  = "https://authentic.website/sans"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["authenticsans"]
+
+[[family]]
+name      = "Author"
+upstream  = "https://www.fontshare.com/fonts/author"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["author"]
+
+[[family]]
+name      = "Autobahn"
+upstream  = "https://fontain.org/autobahn"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontain"]
+match     = ["autobahn"]
+
+[[family]]
+name      = "Autopia"
+upstream  = "https://gitlab.com/Luuse/foundry/Autopia"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["autopia"]
 
 [[family]]
 name      = "Avara"
@@ -487,8 +837,106 @@ sources   = ["velvetyne", "libreFontLibrary"]
 match     = ["avara"]
 
 [[family]]
-name      = "Avería"
-upstream  = "http://iotic.com/averia"
+name      = "B.S."
+upstream  = "https://gitlab.com/bye-bye-binary/bs"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bs"]
+
+[[family]]
+name      = "Bagnard"
+upstream  = "https://github.com/sebsan/Bagnard"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-08"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["bagnard"]
+
+[[family]]
+name      = "Bagnard Sans"
+upstream  = "https://github.com/sebsan/bagnard"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-08"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["bagnardsans"]
+
+[[family]]
+name      = "Ballet"
+upstream  = "https://fonts.google.com/specimen/Ballet"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["omnibus", "Families"]
+match     = ["ballet"]
+
+[[family]]
+name      = "Banana"
+upstream  = "https://gitlab.com/bye-bye-binary/banana"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["banana"]
+
+[[family]]
+name      = "Banquise"
+upstream  = "https://gitlab.com/bonjour-monde/fonderie/banquise-typeface"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["banquise"]
+
+[[family]]
+name      = "Barlow-TypoDesBois"
+upstream  = "https://typotheque.le75.be/site/assets/files/1048/barlow-typodesbois.zip"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["le75", "Families"]
+match     = ["barlowtypodesbois"]
+
+[[family]]
+name      = "Barlow: A grotesk font superfamily by Jeremy Tribby"
+upstream  = "https://tribby.com/fonts/barlow"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -497,22 +945,36 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["avera"]
+sources   = ["arena"]
+match     = ["barlowagroteskfontsuperfamilybyjeremytribby"]
 
 [[family]]
-name      = "BackOut"
-upstream  = "https://gitlab.com/velvetyne/backout"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2022-10-04"
+name      = "Barlowfold"
+upstream  = "https://typotheque.le75.be/site/assets/files/1053/barlowfold.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["backout"]
+fetched   = false
+sources   = ["le75"]
+match     = ["barlowfold"]
+
+[[family]]
+name      = "Basically A Mono"
+upstream  = "https://experi.mentallydesigned.com/type/bam"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["basicallyamono"]
 
 [[family]]
 name      = "Basteleur"
@@ -525,26 +987,194 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["basteleur"]
 
 [[family]]
-name      = "Belgika"
-upstream  = "https://github.com/osp/osp.foundry.belgica-belgika"
-type      = "github"
+name      = "BBB Baskervvol"
+upstream  = "https://gitlab.com/bye-bye-binary/baskervvol"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbbaskervvol"]
+
+[[family]]
+name      = "BBB DM Sans"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-dm-sans"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbdmsans"]
+
+[[family]]
+name      = "BBB Herthey Futural"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-herthey-futural"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbhertheyfutural"]
+
+[[family]]
+name      = "BBB JURAge"
+upstream  = "https://gitlab.com/bye-bye-binary/jurage"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbjurage"]
+
+[[family]]
+name      = "BBB Karrik"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-karrik"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbkarrik"]
+
+[[family]]
+name      = "BBB Manifont Grotesk"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-manifont-grotesk"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbmanifontgrotesk"]
+
+[[family]]
+name      = "BBB Open Sans"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-open-sans"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbopensans"]
+
+[[family]]
+name      = "BBB Palissandre"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-palissandre"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbpalissandre"]
+
+[[family]]
+name      = "BBB Poppins TN"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-poppins-tn"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbpoppinstn"]
+
+[[family]]
+name      = "BBB ReadMe"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-readme"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbreadme"]
+
+[[family]]
+name      = "BBB Sprat"
+upstream  = "https://gitlab.com/bye-bye-binary/bbb-sprat"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["bbbsprat"]
+
+[[family]]
+name      = "Be Vietnam Pro"
+upstream  = "https://fonts.google.com/specimen/Be+Vietnam+Pro"
+type      = "google"
 foundry   = ""
 license   = "OFL-1.1"
+updated   = "2025-09-08"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["bevietnampro"]
+
+[[family]]
+name      = "Beast"
+upstream  = "https://typotheque.genderfluid.space/fr/fontes/beast"
+type      = "web"
+foundry   = ""
+license   = "CUTE"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
-match     = ["belgika"]
+sources   = ["bbb", "Families"]
+match     = ["beast"]
 
 [[family]]
-name      = "Betatron"
-upstream  = "https://cotypefoundry.com/our-fonts/betatron"
+name      = "Berlin Grotesk"
+upstream  = "https://uncut.wtf/sans-serif/berlin-grotesk"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -553,8 +1183,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["betatron"]
+sources   = ["uncut"]
+match     = ["berlingrotesk"]
+
+[[family]]
+name      = "Bespoke Sans"
+upstream  = "https://www.fontshare.com/fonts/bespoke-sans"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["bespokesans"]
+
+[[family]]
+name      = "Bespoke Serif"
+upstream  = "https://www.fontshare.com/fonts/bespoke-serif"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["bespokeserif"]
+
+[[family]]
+name      = "Bespoke Slab"
+upstream  = "https://www.fontshare.com/fonts/bespoke-slab"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["bespokeslab"]
+
+[[family]]
+name      = "Bespoke Stencil"
+upstream  = "https://www.fontshare.com/fonts/bespoke-stencil"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["bespokestencil"]
 
 [[family]]
 name      = "BianZhiDai"
@@ -571,18 +1257,18 @@ sources   = ["velvetyne", "Families"]
 match     = ["bianzhidai"]
 
 [[family]]
-name      = "BilboINC"
-upstream  = "https://github.com/velvetyne/BilboINC"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "NOASSERTION"
-updated   = "2018-04-09"
+name      = "Bilzig"
+upstream  = "https://typotheque.genderfluid.space/fr/fontes/bilzig"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["velvetyne"]
-match     = ["bilboinc"]
+sources   = ["bbb"]
+match     = ["bilzig"]
 
 [[family]]
 name      = "BioRhyme"
@@ -599,6 +1285,34 @@ sources   = ["Families"]
 match     = ["biorhyme"]
 
 [[family]]
+name      = "Blaka"
+upstream  = "https://fonts.google.com/specimen/Blaka"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["gue3bara", "Families"]
+match     = ["blaka"]
+
+[[family]]
+name      = "Bluu"
+upstream  = "http://velvetyne.fr"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["bluu"]
+
+[[family]]
 name      = "Bluu Next"
 upstream  = "https://github.com/velvetyne/BluuNext"
 type      = "github"
@@ -613,18 +1327,74 @@ sources   = ["velvetyne", "libreFontLibrary"]
 match     = ["bluunext"]
 
 [[family]]
-name      = "Boeticher"
-upstream  = "https://github.com/velvetyne/Boeticher"
+name      = "Borel"
+upstream  = "https://github.com/RosaWagner/Borel"
 type      = "github"
-foundry   = "Velvetyne"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2017-08-19"
+updated   = "2026-10-22"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["boeticher"]
+sources   = ["usemodify", "Families"]
+match     = ["borel"]
+
+[[family]]
+name      = "Borges"
+upstream  = "https://github.com/collletttivo/borges"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["borges"]
+
+[[family]]
+name      = "Boris"
+upstream  = "https://www.behance.net/gallery/129274943/Boris-Free-Playful-Display-Font"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["boris"]
+
+[[family]]
+name      = "Bouclé·es"
+upstream  = "https://gitlab.com/bye-bye-binary/boucle-es"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["boucles"]
+
+[[family]]
+name      = "Boxing"
+upstream  = "https://www.fontshare.com/fonts/boxing"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["boxing"]
 
 [[family]]
 name      = "Brazil"
@@ -641,46 +1411,144 @@ sources   = ["libretype"]
 match     = ["brazil"]
 
 [[family]]
-name      = "BuffaloGals"
-upstream  = "https://github.com/TrueTyper/BuffaloGals"
+name      = "Breite"
+upstream  = "https://github.com/metapolator/Breite"
 type      = "github"
 foundry   = ""
-license   = "NOASSERTION"
-updated   = "2017-04-19"
+license   = "none-found"
+updated   = "2015-02-09"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["buffalogals"]
+sources   = ["usemodify"]
+match     = ["breite"]
 
 [[family]]
-name      = "Cantarell"
-upstream  = "https://fonts.google.com/specimen/Cantarell"
-type      = "google"
+name      = "Bricolage Grotesque"
+upstream  = "https://github.com/ateliertriay/bricolage"
+type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
+updated   = "2023-10-09"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["bricolagegrotesque"]
+
+[[family]]
+name      = "Britney"
+upstream  = "https://www.fontshare.com/fonts/britney"
+type      = "web"
+foundry   = ""
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["Families"]
-match     = ["cantarell"]
+fetched   = false
+sources   = ["fontshare"]
+match     = ["britney"]
 
 [[family]]
-name      = "Cantique"
-upstream  = "https://gitlab.com/velvetyne/cantique"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Briz"
+upstream  = "https://typotheque.le75.be/site/assets/files/1056/briz.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["briz"]
+
+[[family]]
+name      = "Cabinet Grotesk"
+upstream  = "https://www.fontshare.com/fonts/cabinet-grotesk"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["cabinetgrotesk"]
+
+[[family]]
+name      = "Cambrian"
+upstream  = "https://uncut.wtf/display/cambrian"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["cambrian"]
+
+[[family]]
+name      = "Canola"
+upstream  = "https://github.com/metapolator/canola"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2020-03-10"
+updated   = "2018-02-27"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["cantique"]
+sources   = ["usemodify", "Families"]
+match     = ["canola"]
+
+[[family]]
+name      = "CATV 6X12 9"
+upstream  = "https://fontlibrary.org/en/font/catv-6x12-9"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["catv6x129"]
+
+[[family]]
+name      = "Century Catalogue"
+upstream  = "https://levien.com/type/myfonts/ofl.html"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["levien"]
+match     = ["centurycatalogue"]
+
+[[family]]
+name      = "Chaloupée"
+upstream  = "https://gitlab.com/annalebec/chaloupee"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["chaloupe"]
 
 [[family]]
 name      = "Charis SIL"
@@ -697,6 +1565,62 @@ sources   = ["Families"]
 match     = ["charissil"]
 
 [[family]]
+name      = "Chivo"
+upstream  = "https://fonts.google.com/specimen/Chivo"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["chivo"]
+
+[[family]]
+name      = "Chivo Mono"
+upstream  = "https://fonts.google.com/specimen/Chivo+Mono"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["omnibus", "Families"]
+match     = ["chivomono"]
+
+[[family]]
+name      = "Chubbo"
+upstream  = "https://www.fontshare.com/fonts/chubbo"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["chubbo"]
+
+[[family]]
+name      = "Cinzel"
+upstream  = "https://fonts.google.com/specimen/Cinzel"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["cinzel"]
+
+[[family]]
 name      = "CirrusCumulus"
 upstream  = "https://gitlab.com/Clarasambot/cirruscumulus"
 type      = "gitlab"
@@ -707,8 +1631,92 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["cirruscumulus"]
+
+[[family]]
+name      = "Clash Display"
+upstream  = "https://www.fontshare.com/fonts/clash-display"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["clashdisplay"]
+
+[[family]]
+name      = "Clash Grotesk"
+upstream  = "https://www.fontshare.com/fonts/clash-grotesk"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["clashgrotesk"]
+
+[[family]]
+name      = "Cling"
+upstream  = "https://typotheque.le75.be/site/assets/files/1064/cling.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["cling"]
+
+[[family]]
+name      = "CMRDD"
+upstream  = "https://gitlab.com/swrs/cmrdd"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["cmrdd"]
+
+[[family]]
+name      = "Coaster Sans"
+upstream  = "https://github.com/mother-type/CoasterSans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-04-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["coastersans"]
+
+[[family]]
+name      = "Coconat"
+upstream  = "https://github.com/collletttivo/coconat"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-09-21"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["coconat"]
 
 [[family]]
 name      = "Combat"
@@ -725,18 +1733,18 @@ sources   = ["velvetyne", "Families"]
 match     = ["combat"]
 
 [[family]]
-name      = "Commune Nuit Debout"
-upstream  = "https://github.com/velvetyne/Commune-Nuit-Debout"
+name      = "Commissioner"
+upstream  = "https://github.com/kosbarts/Commissioner"
 type      = "github"
-foundry   = "Velvetyne"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2018-05-21"
+updated   = "2026-11-03"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["communenuitdebout"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["commissioner"]
 
 [[family]]
 name      = "Compagnon"
@@ -749,7 +1757,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["compagnon"]
 
 [[family]]
@@ -763,36 +1771,36 @@ favourite = false
 in_repo   = 14
 note      = ""
 fetched   = false
-sources   = ["libreFontLibrary"]
+sources   = ["beautifulwebtype", "libreFontLibrary"]
 match     = ["cooperhewitt"]
 
 [[family]]
-name      = "Counter"
-upstream  = "https://github.com/brycewilner/Counter"
+name      = "Cotham Sans"
+upstream  = "https://github.com/sebsan/Cotham"
 type      = "github"
 foundry   = ""
-license   = "none-found"
-updated   = "2017-03-31"
-favourite = false
-in_repo   = 0
-note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
-fetched   = false
-sources   = ["libretype"]
-match     = ["counter"]
-
-[[family]]
-name      = "Courrrier"
-upstream  = "https://github.com/velvetyne/courrrier"
-type      = "github"
-foundry   = "Velvetyne"
 license   = "OFL-1.1"
-updated   = "2017-10-10"
+updated   = "2026-03-08"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["courrrier"]
+sources   = ["usemodify", "Families"]
+match     = ["cothamsans"]
+
+[[family]]
+name      = "Coxinel·le"
+upstream  = "https://gitlab.com/bye-bye-binary/coxinel-le"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["coxinelle"]
 
 [[family]]
 name      = "Crimson Pro"
@@ -805,22 +1813,50 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["crimsonpro"]
 
 [[family]]
-name      = "Daubenton"
-upstream  = "https://github.com/velvetyne/Daubenton"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2017-08-18"
+name      = "Crosterian"
+upstream  = "https://fontlibrary.org/font/crosterian"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
-note      = "Retired from Velvetyne's catalogue; still available."
+note      = ""
+fetched   = false
+sources   = ["fontlibrary"]
+match     = ["crosterian"]
+
+[[family]]
+name      = "Crozet·te"
+upstream  = "https://gitlab.com/bye-bye-binary/crozet-te"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["crozette"]
+
+[[family]]
+name      = "Decovar"
+upstream  = "https://github.com/googlefonts/decovar"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["daubenton"]
+sources   = ["vfonts", "Families"]
+match     = ["decovar"]
 
 [[family]]
 name      = "Degheest"
@@ -837,32 +1873,214 @@ sources   = ["velvetyne", "Families"]
 match     = ["degheest"]
 
 [[family]]
-name      = "DejaVu"
-upstream  = "https://github.com/dejavu-fonts/dejavu-fonts"
+name      = "Departure Mono"
+upstream  = "https://github.com/rektdeckard/departure-mono"
 type      = "github"
 foundry   = ""
-license   = "Bitstream-Vera"
-updated   = "2024-05-15"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["libretype"]
-match     = ["dejavu"]
-
-[[family]]
-name      = "Dosis"
-upstream  = "https://github.com/impallari/Dosis"
-type      = "github"
-foundry   = ""
-license   = "OFL-1.1"
-updated   = "2023-06-14"
+license   = "MIT"
+updated   = "2026-09-13"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["dosis"]
+sources   = ["freefaces", "Families"]
+match     = ["departuremono"]
+
+[[family]]
+name      = "Der75"
+upstream  = "https://typotheque.le75.be/site/assets/files/1066/der75.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["der75"]
+
+[[family]]
+name      = "Destra"
+upstream  = "http://fonderiz.fr/destra"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["destra"]
+
+[[family]]
+name      = "DiamondGrotesk"
+upstream  = "https://github.com/Marcogouv/Diamond-Grotesk-Typeface"
+type      = "github"
+foundry   = ""
+license   = "CC0-1.0"
+updated   = "2021-06-21"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["diamondgrotesk"]
+
+[[family]]
+name      = "DINdong"
+upstream  = "https://gitlab.com/bye-bye-binary/dindong"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb", "uncut"]
+match     = ["dindong"]
+
+[[family]]
+name      = "DINish"
+upstream  = "https://github.com/playbeing/dinish"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-11-03"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["dinish"]
+
+[[family]]
+name      = "DM Serif Display"
+upstream  = "https://github.com/googlefonts/dm-fonts"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-07-03 archived"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["dmserifdisplay"]
+
+[[family]]
+name      = "DOF"
+upstream  = "https://github.com/paulbernhard/dof"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2020-09-25"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["dof"]
+
+[[family]]
+name      = "Dosis VF"
+upstream  = "https://fonts.google.com/specimen/Dosis"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["arena", "Families"]
+match     = ["dosisvf"]
+
+[[family]]
+name      = "Ductus"
+upstream  = "https://gitlab.com/ameliedumont/fonts"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["ductus"]
+
+[[family]]
+name      = "EB Garamond"
+upstream  = "https://fonts.google.com/specimen/EB+Garamond"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = "Added 2026-11-24 for the bjorn-design roster. Georg Duffner, Octavio Pardo. OFL confirmed from google/fonts ofl/ebgaramond (OFL.txt, METADATA.pb)."
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["ebgaramond"]
+
+[[family]]
+name      = "Elastic"
+upstream  = "https://typotheque.le75.be/site/assets/files/1044/elastic.zip"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["le75", "Families"]
+match     = ["elastic"]
+
+[[family]]
+name      = "Elemental"
+upstream  = "https://typotheque.le75.be/site/assets/files/1072/elemental.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["elemental"]
+
+[[family]]
+name      = "Ellipse"
+upstream  = "https://typotheque.le75.be/site/assets/files/1074/ellipse.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["ellipse"]
+
+[[family]]
+name      = "Elvenes"
+upstream  = "https://fonderiz.fr/elvenes"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["elvenes"]
 
 [[family]]
 name      = "Emotionaltype"
@@ -875,8 +2093,50 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["emotionaltype"]
+
+[[family]]
+name      = "Enby Gertrude"
+upstream  = "https://gitlab.com/bye-bye-binary/enby-gertrude"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["enbygertrude"]
+
+[[family]]
+name      = "EnclavAcadam"
+upstream  = "https://gitlab.com/bye-bye-binary/enclavacadam"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["enclavacadam"]
+
+[[family]]
+name      = "Encode Sans"
+upstream  = "https://fonts.google.com/specimen/Encode+Sans"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fonthausen", "Families"]
+match     = ["encodesans"]
 
 [[family]]
 name      = "Epilogue"
@@ -889,78 +2149,162 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["epilogue"]
 
 [[family]]
-name      = "Euripedes"
-upstream  = "https://github.com/ny3t0/euripedes-"
-type      = "github"
-foundry   = ""
-license   = "upstream-404"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = "The channel link is truncated; the repo needs finding."
-fetched   = false
-sources   = ["libretype"]
-match     = ["euripedes"]
-
-[[family]]
-name      = "Evening"
-upstream  = "https://github.com/brycewilner/Evening"
-type      = "github"
-foundry   = ""
-license   = "none-found"
-updated   = "2017-07-31"
-favourite = false
-in_repo   = 0
-note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
-fetched   = false
-sources   = ["libretype"]
-match     = ["evening"]
-
-[[family]]
-name      = "Façade"
-upstream  = "https://gitlab.com/velvetyne/Facade-font"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2023-06-30"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["faade", "facade"]
-
-[[family]]
-name      = "Fengardo Neue"
-upstream  = "https://fontlibrary.org/en/font/fengardo-neue"
+name      = "Erode"
+upstream  = "https://www.fontshare.com/fonts/erode"
 type      = "web"
 foundry   = ""
-license   = "OFL-1.1"
+license   = "unverified"
 updated   = ""
 favourite = false
-in_repo   = 2
+in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libreFontLibrary"]
-match     = ["fengardo", "fengardoneue"]
+sources   = ["fontshare"]
+match     = ["erode"]
 
 [[family]]
-name      = "Feroniapi"
-upstream  = "https://gitlab.com/velvetyne/feroniapi"
+name      = "Escabeau"
+upstream  = "https://gitlab.com/maxlilllo/escabeau"
 type      = "gitlab"
-foundry   = "Velvetyne"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["escabeau"]
+
+[[family]]
+name      = "Escapist Diaries"
+upstream  = "https://www.suvatypefoundry.ee/escapistdiaries"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["escapistdiaries"]
+
+[[family]]
+name      = "ETC - Etcetera Type Company"
+upstream  = "https://etceteratype.co"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["arena"]
+match     = ["etcetceteratypecompany"]
+
+[[family]]
+name      = "Euskalibur"
+upstream  = "https://gitlab.com/bye-bye-binary/euskalibur"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["euskalibur"]
+
+[[family]]
+name      = "Familjen Grotesk"
+upstream  = "https://github.com/Familjen-Sthlm/Familjen-Grotesk"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2025-11-14"
+updated   = "2023-06-17"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["feroniapi"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["familjengrotesk"]
+
+[[family]]
+name      = "Fantasque Sans"
+upstream  = "https://github.com/belluzj/fantasque-sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-15"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["fantasquesans"]
+
+[[family]]
+name      = "Ferrite core"
+upstream  = "https://github.com/froyotam/ferrite-core"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2020-07-19"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["ferritecore"]
+
+[[family]]
+name      = "FifteenTwenty"
+upstream  = "https://scruss.com/blog/2016/04/23/fifteentwenty-commodore-1520-plotter-font"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["fifteentwenty"]
+
+[[family]]
+name      = "Finesse"
+upstream  = "https://republi.sh/#finesse"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["finesse"]
+
+[[family]]
+name      = "Fira Mono"
+upstream  = "https://fonts.google.com/specimen/Fira+Mono"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["firamono"]
 
 [[family]]
 name      = "Fira Sans"
@@ -973,7 +2317,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["firasans"]
 
 [[family]]
@@ -987,7 +2331,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["firacode"]
 
 [[family]]
@@ -1001,22 +2345,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["firago"]
 
 [[family]]
-name      = "Flor de ruina"
-upstream  = "https://gitlab.com/velvetyne/flor-des-ruina"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2026-01-09"
+name      = "Fivo Sans"
+upstream  = "https://www.behance.net/gallery/53653425/Fivo-Sans-Free-Font-Family"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["florderuina", "flordesruina"]
+fetched   = false
+sources   = ["beautifulwebtype"]
+match     = ["fivosans"]
+
+[[family]]
+name      = "Fivo Sans Modern"
+upstream  = "https://www.behance.net/gallery/54442585/FIvo-Sans-Modern-Typeface"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["beautifulwebtype"]
+match     = ["fivosansmodern"]
+
+[[family]]
+name      = "fixelPont"
+upstream  = "https://gitlab.com/bye-bye-binary/fixelpont"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["fixelpont"]
+
+[[family]]
+name      = "Flexi IBM VGA"
+upstream  = "https://int10h.org/blog/2020/12/more-font-updates-oldschool-pack-flexi-vga/#flexi-ibm-vga-v2-0"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["flexiibmvga"]
 
 [[family]]
 name      = "Fontlab"
@@ -1029,22 +2415,50 @@ favourite = false
 in_repo   = 0
 note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena"]
 match     = ["fontlab"]
 
 [[family]]
-name      = "Format 1452"
-upstream  = "https://gitlab.com/velvetyne/format-1452"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Fourmi"
+upstream  = "https://typotheque.le75.be/site/assets/files/1076/fourmi.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["fourmi"]
+
+[[family]]
+name      = "Frames Part One"
+upstream  = "https://nathanlaurent.github.io/frames.html"
+type      = "web"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2019-07-19"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["format1452"]
+sources   = ["usemodify", "Families"]
+match     = ["framespartone"]
+
+[[family]]
+name      = "Fraunces"
+upstream  = "https://github.com/undercasetype/Fraunces"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-02-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "uncut", "Families"]
+match     = ["fraunces"]
 
 [[family]]
 name      = "Fruktur"
@@ -1061,18 +2475,144 @@ sources   = ["Families"]
 match     = ["fruktur"]
 
 [[family]]
-name      = "Fungal"
-upstream  = "https://gitlab.com/velvetyne/fungal"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "Bitstream-Vera"
-updated   = "2023-12-15"
+name      = "FUNGIS"
+upstream  = "https://www.behance.net/gallery/119722547/FUNGIS-Free-Typeface"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["fungis"]
+
+[[family]]
+name      = "Galgo Condensed"
+upstream  = "https://www.giuliaboggio.xyz/fonts/galgo-condensed"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["galgocondensed"]
+
+[[family]]
+name      = "Gambarino"
+upstream  = "https://www.fontshare.com/fonts/gambarino"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["gambarino"]
+
+[[family]]
+name      = "Gambetta"
+upstream  = "https://www.fontshare.com/fonts/gambetta"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["gambetta"]
+
+[[family]]
+name      = "Gap Sans"
+upstream  = "https://github.com/Interstices-/GapSans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2016-06-03"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["fungal"]
+sources   = ["uncut", "Families"]
+match     = ["gapsans"]
+
+[[family]]
+name      = "Garabosse"
+upstream  = "https://gitlab.com/bye-bye-binary/garabosse"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["garabosse"]
+
+[[family]]
+name      = "Garamon(d/t)"
+upstream  = "https://fonderie.download/garamondt.html"
+type      = "web"
+foundry   = ""
+license   = "WTFPL"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["garamondt"]
+
+[[family]]
+name      = "Garcia"
+upstream  = "https://github.com/antonmoglia/Garcia"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2020-05-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["garcia"]
+
+[[family]]
+name      = "Geist Sans"
+upstream  = "https://github.com/vercel/geist-font"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-11-06"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["geistsans"]
+
+[[family]]
+name      = "General Sans"
+upstream  = "https://www.fontshare.com/fonts/general-sans"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["generalsans"]
 
 [[family]]
 name      = "Geneve 1564"
@@ -1085,26 +2625,26 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["geneve1564"]
 
 [[family]]
-name      = "Gidole"
-upstream  = "https://github.com/larsenwork/Gidole"
+name      = "Geom"
+upstream  = "https://github.com/D0MIN0KID/GEOM"
 type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2022-01-01"
+updated   = "2022-11-28"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["gidole"]
+sources   = ["uncut", "Families"]
+match     = ["geom"]
 
 [[family]]
-name      = "Go"
-upstream  = "https://go.dev/blog/go-fonts"
+name      = "Getai Grotesk"
+upstream  = "https://deathoftypography.com/getai-grotesk-display"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -1113,8 +2653,134 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["go"]
+sources   = ["freefaces"]
+match     = ["getaigrotesk"]
+
+[[family]]
+name      = "Getai Grotesk Display"
+upstream  = "https://deathoftypography.com/getai-grotesk-display"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["getaigroteskdisplay"]
+
+[[family]]
+name      = "Glacier"
+upstream  = "https://juhel-quentin.fr/CrypType"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["glacier"]
+
+[[family]]
+name      = "Gluten"
+upstream  = "https://fonts.google.com/specimen/Gluten"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["etcetera", "freefaces", "Families"]
+match     = ["gluten"]
+
+[[family]]
+name      = "Gnomon"
+upstream  = "https://github.com/indestructible-type/Gnomon"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2018-02-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["vfonts"]
+match     = ["gnomon"]
+
+[[family]]
+name      = "GNU freefont"
+upstream  = "https://github.com/nicoverbruggen/gnu-freefont"
+type      = "github"
+foundry   = ""
+license   = "GPL-3.0"
+updated   = "2025-02-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["gnufreefont"]
+
+[[family]]
+name      = "Google Sans Flex"
+upstream  = "https://github.com/googlefonts/googlesans-flex"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-12-09"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["googlesansflex"]
+
+[[family]]
+name      = "Goozee"
+upstream  = "https://typotheque.le75.be/site/assets/files/1083/goozee.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["goozee"]
+
+[[family]]
+name      = "Grandstander"
+upstream  = "https://fonts.google.com/specimen/Grandstander"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["etcetera", "freefaces", "Families"]
+match     = ["grandstander"]
+
+[[family]]
+name      = "Granturismo"
+upstream  = "https://nathanlaurent.github.io/granturismo.html"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["granturismo"]
 
 [[family]]
 name      = "Grenze"
@@ -1127,21 +2793,21 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["grenze"]
 
 [[family]]
 name      = "Grenze Gotisch"
 upstream  = "https://fonts.google.com/specimen/Grenze+Gotisch"
 type      = "google"
-foundry   = "Omnibus-Type"
+foundry   = ""
 license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["omnibus"]
+fetched   = true
+sources   = ["omnibus", "Families"]
 match     = ["grenzegotisch"]
 
 [[family]]
@@ -1159,46 +2825,32 @@ sources   = ["Families"]
 match     = ["grobedeutschmeister"]
 
 [[family]]
-name      = "Grotesk"
-upstream  = "https://gitlab.com/velvetyne/grotesk"
+name      = "Grândola"
+upstream  = "https://gitlab.com/i.am.farf/grandola"
 type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2023-01-13"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["grotesk"]
-
-[[family]]
-name      = "GTL001"
-upstream  = "https://github.com/eliheuer/GTL001"
-type      = "github"
-foundry   = "GTL"
-license   = "OFL-1.1"
+foundry   = ""
+license   = "CUTE"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["uncut", "freefaces"]
-match     = ["gtl001"]
+sources   = ["bbb"]
+match     = ["grndola"]
 
 [[family]]
-name      = "Gulax"
-upstream  = "https://gitlab.com/velvetyne/Gulax"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "GTL001"
+upstream  = "https://github.com/eliheuer/GTL001"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2021-03-29"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["gulax"]
+sources   = ["freefaces", "uncut", "Families"]
+match     = ["gtl001"]
 
 [[family]]
 name      = "Hack"
@@ -1211,22 +2863,36 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["hack"]
 
 [[family]]
-name      = "Half"
-upstream  = "https://github.com/brycewilner/Half"
+name      = "Halibut"
+upstream  = "https://github.com/collletttivo/halibut"
 type      = "github"
 foundry   = ""
-license   = "none-found"
-updated   = "2016-08-25"
+license   = "OFL-1.1"
+updated   = "2026-11-03"
 favourite = false
 in_repo   = 0
-note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
-fetched   = false
-sources   = ["libretype"]
-match     = ["half"]
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["halibut"]
+
+[[family]]
+name      = "Handjet"
+upstream  = "https://github.com/rosettatype/handjet"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-12-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["handjet"]
 
 [[family]]
 name      = "Hangul"
@@ -1253,22 +2919,92 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["happytimesattheikob"]
 
 [[family]]
-name      = "Hasubi Mono"
-upstream  = "https://github.com/eliheuer/hasubi-mono"
-type      = "github"
+name      = "Harmattan"
+upstream  = "https://fonts.google.com/specimen/Harmattan"
+type      = "google"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2023-02-13"
+updated   = "2025-09-16"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["hasubimono"]
+sources   = ["womxn", "Families"]
+match     = ["harmattan"]
+
+[[family]]
+name      = "Haslea"
+upstream  = "https://typotheque.le75.be/site/assets/files/1087/haslea.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["haslea"]
+
+[[family]]
+name      = "Hauora Sans"
+upstream  = "https://github.com/WCYS-Co/Hauora-Sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2022-12-09"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["hauorasans"]
+
+[[family]]
+name      = "Heal the Web"
+upstream  = "https://healtheweb.site"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["healtheweb"]
+
+[[family]]
+name      = "Hedvig Letters Sans"
+upstream  = "https://github.com/KanonFoundry/HedvigLetters"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-08-24"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["hedvigletterssans"]
+
+[[family]]
+name      = "Hedvig Letters Serif"
+upstream  = "https://github.com/KanonFoundry/HedvigLetters"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-08-24"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["hedviglettersserif"]
 
 [[family]]
 name      = "Helvetia Verbundene"
@@ -1285,6 +3021,20 @@ sources   = ["libreFontLibrary"]
 match     = ["helvetiaverbundene"]
 
 [[family]]
+name      = "Heming"
+upstream  = "https://uncut.wtf/monospace/heming"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["heming"]
+
+[[family]]
 name      = "Hepta Slab"
 upstream  = "https://github.com/mjlagattuta/Hepta-Slab"
 type      = "github"
@@ -1295,8 +3045,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["heptaslab"]
+
+[[family]]
+name      = "Herbiflora"
+upstream  = "https://gitlab.com/raphaelbastide/herbiflora"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["herbiflora"]
 
 [[family]]
 name      = "Hershey Noailles"
@@ -1309,22 +3073,78 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena"]
 match     = ["hersheynoailles"]
 
 [[family]]
-name      = "HK Grotesk"
-upstream  = "https://hanken.co/products/hk-grotesk"
+name      = "Hibana"
+upstream  = "https://pygmalion.xyz/typefaces/hibana"
 type      = "web"
 foundry   = ""
-license   = "OFL-1.1"
+license   = "unverified"
 updated   = ""
 favourite = false
-in_repo   = 22
-note      = "Hanken Grotesk on Google Fonts is its OFL successor."
+in_repo   = 0
+note      = ""
 fetched   = false
-sources   = ["libreFontLibrary"]
-match     = ["hkgrotesk"]
+sources   = ["usemodify"]
+match     = ["hibana"]
+
+[[family]]
+name      = "HIKARU MONO"
+upstream  = "https://github.com/AntoineVRM/VRM-HIKARU"
+type      = "github"
+foundry   = ""
+license   = "none-found"
+updated   = "2023-12-18"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["hikarumono"]
+
+[[family]]
+name      = "Homoneta"
+upstream  = "https://gitlab.com/bye-bye-binary/homoneta"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["homoneta"]
+
+[[family]]
+name      = "Honey"
+upstream  = "https://www.onlyanother.co/honey"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["honey"]
+
+[[family]]
+name      = "Hubot Sans"
+upstream  = "https://github.com/github/hubot-sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-10-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["hubotsans"]
 
 [[family]]
 name      = "Hyper Scrypt"
@@ -1341,22 +3161,92 @@ sources   = ["velvetyne", "Families"]
 match     = ["hyperscrypt"]
 
 [[family]]
-name      = "imago-mundi-mei"
-upstream  = "https://gitlab.com/velvetyne/imago-mundi-mei"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Hyperlegible Sans"
+upstream  = "https://github.com/matthewlarn/hyperlegible-sans"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2020-03-06"
+updated   = "2026-02-24"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["imagomundimei"]
+sources   = ["freefaces", "Families"]
+match     = ["hyperlegiblesans"]
 
 [[family]]
-name      = "Infini"
-upstream  = "https://www.cnap.fr/infini"
+name      = "iA Writer"
+upstream  = "https://github.com/iaolo/iA-Fonts"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-10-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["iawriter"]
+
+[[family]]
+name      = "iA Writer Quattro"
+upstream  = "https://github.com/iaolo/iA-Fonts"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-10-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["iawriterquattro"]
+
+[[family]]
+name      = "Imbue"
+upstream  = "https://fonts.google.com/specimen/Imbue"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["etcetera", "Families"]
+match     = ["imbue"]
+
+[[family]]
+name      = "Inclusive Sans"
+upstream  = "https://github.com/LivKing/Inclusive-Sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-02-21"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["inclusivesans"]
+
+[[family]]
+name      = "Inconsolata"
+upstream  = "https://fonts.google.com/specimen/Inconsolata"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontain", "levien", "Families"]
+match     = ["inconsolata"]
+
+[[family]]
+name      = "Infini typeface by Sandrine Nugue | CNAP"
+upstream  = "https://www.cnap.fr/sites/infini/en"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -1365,8 +3255,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["infini"]
+sources   = ["arena"]
+match     = ["infinitypefacebysandrinenuguecnap"]
+
+[[family]]
+name      = "Inknut Antiqua"
+upstream  = "https://github.com/clauseggers/Inknut-Antiqua"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-01-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["inknutantiqua"]
+
+[[family]]
+name      = "Insolent·e"
+upstream  = "https://gitlab.com/bye-bye-binary/insolente"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["insolente"]
+
+[[family]]
+name      = "Instrument Sans"
+upstream  = "https://github.com/Instrument/instrument-sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2023-06-14"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "uncut", "Families"]
+match     = ["instrumentsans"]
+
+[[family]]
+name      = "Instrument Serif"
+upstream  = "https://github.com/Instrument/instrument-serif"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2023-04-26"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "uncut", "Families"]
+match     = ["instrumentserif"]
 
 [[family]]
 name      = "Intel One Mono"
@@ -1379,7 +3325,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["intelonemono"]
 
 [[family]]
@@ -1393,22 +3339,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["inter"]
 
 [[family]]
-name      = "Interlope"
-upstream  = "https://gitlab.com/velvetyne/interlope"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Iosevka"
+upstream  = "https://github.com/be5invis/Iosevka"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2025-10-01"
+updated   = "2026-12-09"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["iosevka"]
+
+[[family]]
+name      = "Isobare"
+upstream  = "https://www.clemencefontaine.fr/page/isobar.html"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["isobare"]
+
+[[family]]
+name      = "Jet Brains"
+upstream  = "https://www.jetbrains.com/lp/mono"
+type      = "web"
+foundry   = ""
+license   = "Apache-2.0"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["interlope"]
+sources   = ["freefaces", "Families"]
+match     = ["jetbrains"]
+
+[[family]]
+name      = "JetBrains Mono"
+upstream  = "https://fonts.google.com/specimen/JetBrains+Mono"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["jetbrainsmono"]
 
 [[family]]
 name      = "Jgs font"
@@ -1425,32 +3413,32 @@ sources   = ["velvetyne", "Families"]
 match     = ["jgs", "jgsfont"]
 
 [[family]]
-name      = "Jost"
-upstream  = "https://github.com/indestructible-type/Jost"
-type      = "github"
+name      = "Josafronde"
+upstream  = "https://gitlab.com/bye-bye-binary/josafronde"
+type      = "gitlab"
 foundry   = ""
-license   = "OFL-1.1"
-updated   = "2023-03-12"
+license   = "CUTE"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["jost"]
+fetched   = false
+sources   = ["bbb"]
+match     = ["josafronde"]
 
 [[family]]
-name      = "Kaeru Kaeru"
-upstream  = "https://gitlab.com/velvetyne/kaerukaeru"
-type      = "gitlab"
-foundry   = "Velvetyne"
+name      = "Kalam"
+upstream  = "https://fonts.google.com/specimen/Kalam"
+type      = "google"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2019-07-17"
+updated   = "2025-09-11"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["kaerukaeru"]
+sources   = ["fontshare", "Families"]
+match     = ["kalam"]
 
 [[family]]
 name      = "Karrik"
@@ -1463,7 +3451,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["karrik"]
 
 [[family]]
@@ -1481,18 +3469,102 @@ sources   = ["Families"]
 match     = ["kavoon"]
 
 [[family]]
-name      = "Krayewski Open"
-upstream  = "https://github.com/laictype/Krayewski_Open"
-type      = "github"
+name      = "Kihim"
+upstream  = "https://www.fontshare.com/fonts/kihim"
+type      = "web"
 foundry   = ""
-license   = "upstream-404"
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
-note      = "The upstream repo is gone (404)."
+note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["krayewskiopen"]
+sources   = ["fontshare"]
+match     = ["kihim"]
+
+[[family]]
+name      = "Kola"
+upstream  = "https://www.fontshare.com/fonts/kola"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["kola"]
+
+[[family]]
+name      = "Konstant Grotesk Neue"
+upstream  = "https://www.behance.net/gallery/79470103/Konstant-Grotesk-Neue-Free-Font"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["konstantgroteskneue"]
+
+[[family]]
+name      = "Kryptique"
+upstream  = "https://gitlab.com/Santonor/kryptique"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["kryptique"]
+
+[[family]]
+name      = "L'Internationale"
+upstream  = "https://fontlibrary.org/font/l-internationale"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontlibrary", "Families"]
+match     = ["linternationale"]
+
+[[family]]
+name      = "La collective"
+upstream  = "https://typotheque.le75.be/site/assets/files/1092/lacollective.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["lacollective"]
+
+[[family]]
+name      = "Labeur"
+upstream  = "https://typotheque.le75.be/site/assets/files/1169/labeur.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["labeur"]
 
 [[family]]
 name      = "Lack"
@@ -1509,6 +3581,34 @@ sources   = ["velvetyne"]
 match     = ["lack"]
 
 [[family]]
+name      = "LC Mogi"
+upstream  = "https://lokalcontainer.com/Typeface"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["lcmogi"]
+
+[[family]]
+name      = "LCT Mogi"
+upstream  = "https://lokalcontainer.com/LCT-Mogi-Test-Area"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["lctmogi"]
+
+[[family]]
 name      = "Le Murmure"
 upstream  = "https://gitlab.com/velvetyne/murmure"
 type      = "gitlab"
@@ -1519,8 +3619,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "beautifulwebtype", "uncut", "Families"]
 match     = ["lemurmure", "murmure"]
+
+[[family]]
+name      = "League Script Number One"
+upstream  = "https://github.com/theleagueof/league-script-number-one"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-02-19"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["league", "Families"]
+match     = ["leaguescriptnumberone"]
 
 [[family]]
 name      = "League Spartan"
@@ -1533,25 +3647,53 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "womxn", "Families"]
 match     = ["leaguespartan"]
 
 [[family]]
-name      = "Letters"
-upstream  = "https://gitlab.com/velvetyne/letters"
+name      = "Let Her Go"
+upstream  = "https://gitlab.com/bye-bye-binary/let-her-go"
 type      = "gitlab"
-foundry   = "Velvetyne"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["lethergo"]
+
+[[family]]
+name      = "Libre Caslon Condensed"
+upstream  = "https://github.com/ertekinno/libre-caslon-condensed"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2025-05-21"
+updated   = "2026-08-10"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["letters"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["librecasloncondensed"]
 
 [[family]]
-name      = "Lincoln MITRE"
+name      = "Liga Sans"
+upstream  = "https://github.com/NathanLaurent/Liga-Sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2022-04-07"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["ligasans"]
+
+[[family]]
+name      = "Lincoln/MITRE | LIBRARYSTACK∎"
 upstream  = "https://www.librarystack.org/lincolnmitre"
 type      = "web"
 foundry   = ""
@@ -1561,36 +3703,50 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["lincolnmitre"]
+sources   = ["arena"]
+match     = ["lincolnmitrelibrarystack"]
 
 [[family]]
-name      = "Lineal"
-upstream  = "https://gitlab.com/velvetyne/lineal"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2023-12-15"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["lineal"]
-
-[[family]]
-name      = "Linux Libertine"
-upstream  = "http://libertine-fonts.org"
+name      = "Linea"
+upstream  = "https://typotheque.le75.be/site/assets/files/1101/linea.zip"
 type      = "web"
 foundry   = ""
 license   = "unverified"
 updated   = ""
 favourite = false
-in_repo   = 23
+in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype", "libreFontLibrary"]
-match     = ["linbiolinum", "linlibertine", "linuxlibertine"]
+sources   = ["le75"]
+match     = ["linea"]
+
+[[family]]
+name      = "Linefont"
+upstream  = "https://fonts.google.com/specimen/Linefont"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["linefont"]
+
+[[family]]
+name      = "Literata"
+upstream  = "https://github.com/googlefonts/literata"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2023-05-19 archived"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["literata"]
 
 [[family]]
 name      = "Lithops"
@@ -1607,22 +3763,36 @@ sources   = ["velvetyne", "Families"]
 match     = ["lithops"]
 
 [[family]]
-name      = "Lment"
-upstream  = "https://github.com/velvetyne/Lment_"
-type      = "github"
-foundry   = "Velvetyne"
+name      = "Livvic"
+upstream  = "https://fonts.google.com/specimen/Livvic"
+type      = "google"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2017-10-10"
+updated   = "2025-09-16"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["lment"]
+sources   = ["fonthausen", "Families"]
+match     = ["livvic"]
 
 [[family]]
-name      = "Lunchtype"
-upstream  = "http://lunchtype.com"
+name      = "Lora"
+upstream  = "https://github.com/cyrealtype/Lora-Cyrillic"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-15"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["lora"]
+
+[[family]]
+name      = "Louise"
+upstream  = "https://velvetyne.fr/fonts/degheest"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -1631,8 +3801,50 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["lunchtype"]
+sources   = ["uncut"]
+match     = ["louise"]
+
+[[family]]
+name      = "LS-VG5000"
+upstream  = "https://gitlab.com/bye-bye-binary/ls-vg5000"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["lsvg5000"]
+
+[[family]]
+name      = "Lucette"
+upstream  = "https://linguinouyann.com/LUCETTE-1"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["lucette"]
+
+[[family]]
+name      = "Luperca"
+upstream  = "https://www.tunera.xyz/fonts/luperca"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["luperca"]
 
 [[family]]
 name      = "Mackinac 1895"
@@ -1649,6 +3861,20 @@ sources   = ["libretype"]
 match     = ["mackinac1895"]
 
 [[family]]
+name      = "Major Mono"
+upstream  = "https://fonts.google.com/specimen/Major+Mono+Display"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["majormono"]
+
+[[family]]
 name      = "Manifont Grotesk"
 upstream  = "https://github.com/Interstices-/Manifont-Grotesk"
 type      = "github"
@@ -1659,8 +3885,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["uncut", "Families"]
 match     = ["manifont", "manifontgrotesk"]
+
+[[family]]
+name      = "Manosque"
+upstream  = "https://www.tunera.xyz/fonts/manosque"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["manosque"]
 
 [[family]]
 name      = "Manrope"
@@ -1677,74 +3917,158 @@ sources   = ["libretype", "Families"]
 match     = ["manrope"]
 
 [[family]]
-name      = "Marcel"
-upstream  = "https://github.com/velvetyne/marcel"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "none-found"
-updated   = "2012-06-18"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["velvetyne"]
-match     = ["marcel"]
-
-[[family]]
-name      = "Markazitext"
-upstream  = "https://github.com/BornaIz/markazitext"
-type      = "github"
-foundry   = ""
-license   = "OFL-1.1"
-updated   = "2024-10-27"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["markazitext"]
-
-[[family]]
-name      = "Mess"
-upstream  = "https://gitlab.com/velvetyne/Mess"
+name      = "Manusquared"
+upstream  = "https://gitlab.com/quentinjuhel/manusquared"
 type      = "gitlab"
-foundry   = "Velvetyne"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["manusquared"]
+
+[[family]]
+name      = "MapleMono"
+upstream  = "https://github.com/subframe7536/maple-font"
+type      = "github"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2020-09-29"
+updated   = "2026-12-06"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["mess"]
+sources   = ["usemodify", "Families"]
+match     = ["maplemono"]
 
 [[family]]
-name      = "Metropolis"
-upstream  = "https://github.com/chrismsimpson/Metropolis"
-type      = "github"
+name      = "Marion"
+upstream  = "https://typotheque.le75.be/site/assets/files/1104/marion.zip"
+type      = "web"
 foundry   = ""
-license   = "upstream-404"
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
-note      = "The upstream repo is gone (404)."
+note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["metropolis"]
+sources   = ["le75"]
+match     = ["marion"]
 
 [[family]]
-name      = "Minipax"
-upstream  = "https://github.com/ronotypo/Minipax"
+name      = "Mattone"
+upstream  = "https://github.com/collletttivo/mattone"
 type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
+updated   = "2026-03-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["mattone"]
+
+[[family]]
+name      = "Mazius Display"
+upstream  = "https://github.com/collletttivo/mazius-display"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-02-22"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["maziusdisplay"]
+
+[[family]]
+name      = "Memoir"
+upstream  = "https://danielgremme.com/type"
+type      = "web"
+foundry   = ""
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
-note      = "Retired from Velvetyne's catalogue; still available."
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["memoir"]
+
+[[family]]
+name      = "Merriweather"
+upstream  = "https://github.com/SorkinType/Merriweather"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-04-03"
+favourite = false
+in_repo   = 0
+note      = ""
 fetched   = true
-sources   = ["Families"]
-match     = ["minipax"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["merriweather"]
+
+[[family]]
+name      = "Merriweather Sans"
+upstream  = "https://fonts.google.com/specimen/Merriweather+Sans"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["merriweathersans"]
+
+[[family]]
+name      = "Messapia"
+upstream  = "https://github.com/collletttivo/messapia"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-04-01"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["messapia"]
+
+[[family]]
+name      = "MetaAccanthis"
+upstream  = "https://gitlab.com/ameliedumont/fonts"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["metaaccanthis"]
+
+[[family]]
+name      = "Metro Zine"
+upstream  = "https://typotheque.le75.be/site/assets/files/1106/metro-zine.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["metrozine"]
 
 [[family]]
 name      = "Mixo"
@@ -1761,6 +4085,34 @@ sources   = ["libreFontLibrary"]
 match     = ["mixo", "vtfmixo"]
 
 [[family]]
+name      = "Moche"
+upstream  = "https://www.pepite-collectif.com/portfolio/moche"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["moche"]
+
+[[family]]
+name      = "Monor"
+upstream  = "https://fonderiz.fr/monor"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["monor"]
+
+[[family]]
 name      = "Montaga"
 upstream  = "https://fonts.google.com/specimen/Montaga"
 type      = "google"
@@ -1771,36 +4123,50 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["womxn", "Families"]
 match     = ["montaga"]
 
 [[family]]
-name      = "Monti Sans"
-upstream  = "https://www.librarystack.org/monti-sans"
-type      = "web"
+name      = "Montagu Slab"
+upstream  = "https://fonts.google.com/specimen/Montagu+Slab"
+type      = "google"
 foundry   = ""
-license   = "unverified"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["libretype"]
-match     = ["montisans"]
-
-[[family]]
-name      = "Mourier"
-upstream  = "https://gitlab.com/velvetyne/mourier"
-type      = "gitlab"
-foundry   = "Velvetyne"
 license   = "OFL-1.1"
-updated   = "2020-11-05"
+updated   = "2025-09-04"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["mourier"]
+sources   = ["usemodify", "Families"]
+match     = ["montaguslab"]
+
+[[family]]
+name      = "Montserrat"
+upstream  = "https://fonts.google.com/specimen/Montserrat"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["womxn", "Families"]
+match     = ["montserrat"]
+
+[[family]]
+name      = "mutatorSans"
+upstream  = "https://github.com/LettError/mutatorSans"
+type      = "github"
+foundry   = ""
+license   = "MIT"
+updated   = "2026-02-01"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["arena", "Families"]
+match     = ["mutatorsans"]
 
 [[family]]
 name      = "National Park"
@@ -1817,6 +4183,62 @@ sources   = ["libretype", "Families"]
 match     = ["nationalpark"]
 
 [[family]]
+name      = "National Park Typeface"
+upstream  = "https://nationalparktypeface.com"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["arena"]
+match     = ["nationalparktypeface"]
+
+[[family]]
+name      = "Neco"
+upstream  = "https://www.fontshare.com/fonts/neco"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["neco"]
+
+[[family]]
+name      = "Neuton"
+upstream  = "https://fonts.google.com/specimen/Neuton?preview.script=Latn"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["neuton"]
+
+[[family]]
+name      = "New Title"
+upstream  = "https://www.fontshare.com/fonts/new-title"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["newtitle"]
+
+[[family]]
 name      = "Newsreader"
 upstream  = "https://github.com/productiontype/Newsreader"
 type      = "github"
@@ -1827,8 +4249,134 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["newsreader"]
+
+[[family]]
+name      = "Nimbus Sans L"
+upstream  = "https://fontain.org/nimbus-sans-l"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontain"]
+match     = ["nimbussansl"]
+
+[[family]]
+name      = "Noloice"
+upstream  = "https://typotheque.le75.be/site/assets/files/1108/noloice.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["noloice"]
+
+[[family]]
+name      = "Nudles"
+upstream  = "https://gitlab.com/bye-bye-binary/nudles"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["nudles"]
+
+[[family]]
+name      = "NulTien"
+upstream  = "https://uncut.wtf/display/nultien"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["nultien"]
+
+[[family]]
+name      = "Nunito"
+upstream  = "https://fonts.google.com/specimen/Nunito"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["nunito"]
+
+[[family]]
+name      = "OCRA"
+upstream  = "https://fontain.org/ocr-a"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontain"]
+match     = ["ocra"]
+
+[[family]]
+name      = "Oi"
+upstream  = "https://fonts.google.com/specimen/Oi"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["freefaces", "Families"]
+match     = ["oi"]
+
+[[family]]
+name      = "Old Standard TT"
+upstream  = "https://fonts.google.com/specimen/Old+Standard+TT"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["oldstandardtt"]
+
+[[family]]
+name      = "OnlyTrue"
+upstream  = "https://typotheque.le75.be/site/assets/files/1038/onlytrue.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["onlytrue"]
 
 [[family]]
 name      = "Open Baskerville"
@@ -1845,78 +4393,64 @@ sources   = ["libreFontLibrary"]
 match     = ["openbaskerville"]
 
 [[family]]
-name      = "OpenDyslexic"
-upstream  = "https://github.com/antijingoist/opendyslexic"
+name      = "Orbit"
+upstream  = "https://github.com/JAMO-TYPEFACE/Orbit"
 type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2025-08-11 archived"
+updated   = "2023-05-24"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["opendyslexic"]
+sources   = ["usemodify", "Families"]
+match     = ["orbit"]
 
 [[family]]
-name      = "OSP-DIN"
-upstream  = "https://fontlibrary.org/en/font/osp-din"
-type      = "web"
+name      = "Orchard Linear"
+upstream  = "https://github.com/nervousattack/Orchard"
+type      = "github"
+foundry   = ""
+license   = "none-found"
+updated   = "2018-04-07"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["orchardlinear"]
+
+[[family]]
+name      = "Ortica"
+upstream  = "https://github.com/collletttivo/ortica"
+type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = ""
+updated   = "2024-03-13"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
-match     = ["ospdin"]
+sources   = ["uncut", "Families"]
+match     = ["ortica"]
 
 [[family]]
-name      = "Ouroboros"
-upstream  = "https://gitlab.com/velvetyne/ouroboros"
+name      = "OUEST"
+upstream  = "https://gitlab.com/bye-bye-binary/ouest"
 type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2021-02-22"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["ouroboros"]
-
-[[family]]
-name      = "Outward"
-upstream  = "https://github.com/raoulaudouin/Outward"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
+foundry   = ""
+license   = "CUTE"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["outward"]
+fetched   = false
+sources   = ["bbb"]
+match     = ["ouest"]
 
 [[family]]
-name      = "Ouvrières"
-upstream  = "https://github.com/laureazz/Ouvrieres"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["ouvrieres", "ouvrires"]
-
-[[family]]
-name      = "Pecita"
-upstream  = "http://pecita.eu/police-en.php"
+name      = "OUTATA"
+upstream  = "https://typotheque.le75.be/site/assets/files/1112/outata.zip"
 type      = "web"
 foundry   = ""
 license   = "unverified"
@@ -1925,22 +4459,204 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["pecita"]
+sources   = ["le75"]
+match     = ["outata"]
 
 [[family]]
-name      = "Petrona"
-upstream  = "https://github.com/RingoSeeber/Petrona"
-type      = "github"
+name      = "Outfit"
+upstream  = "https://fonts.google.com/specimen/Outfit"
+type      = "google"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2020-10-19"
+updated   = "2025-09-04"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["petrona"]
+sources   = ["fontshare", "Families"]
+match     = ["outfit"]
+
+[[family]]
+name      = "Ouvrières"
+upstream  = "https://github.com/laureazz/Ouvrieres"
+type      = "github"
+foundry   = "Velvetyne"
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["velvetyne", "bbb", "Families"]
+match     = ["ouvrieres", "ouvrires"]
+
+[[family]]
+name      = "Overpass Font"
+upstream  = "http://overpassfont.org"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["arena"]
+match     = ["overpassfont"]
+
+[[family]]
+name      = "Overused Grotesk"
+upstream  = "https://github.com/RandomMaerks/Overused-Grotesk"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-10-26"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["overusedgrotesk"]
+
+[[family]]
+name      = "Pally"
+upstream  = "https://www.fontshare.com/fonts/pally"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["pally"]
+
+[[family]]
+name      = "Panamera"
+upstream  = "https://github.com/noirblancrouge/Panamera"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-02-14"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["panamera"]
+
+[[family]]
+name      = "Panchang"
+upstream  = "https://www.fontshare.com/fonts/panchang"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["panchang"]
+
+[[family]]
+name      = "Panton"
+upstream  = "https://typotheque.le75.be/site/assets/files/1117/panton.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["panton"]
+
+[[family]]
+name      = "PAPERWORK"
+upstream  = "https://fontain.org/paperwork"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontain"]
+match     = ["paperwork"]
+
+[[family]]
+name      = "Paradox"
+upstream  = "https://typotheque.le75.be/site/assets/files/1120/paradox.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["paradox"]
+
+[[family]]
+name      = "Parasitype"
+upstream  = "https://typotheque.le75.be/site/assets/files/1126/parasitype.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["parasitype"]
+
+[[family]]
+name      = "Pecita"
+upstream  = "http://pecita.eu/police-en.php"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["libretype", "arena", "Families"]
+match     = ["pecita"]
+
+[[family]]
+name      = "Pencerio"
+upstream  = "https://www.fontshare.com/fonts/pencerio"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["pencerio"]
+
+[[family]]
+name      = "Phosphène"
+upstream  = "https://uncut.wtf/display/phosphene"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["phosphne"]
 
 [[family]]
 name      = "Piazzolla"
@@ -1953,7 +4669,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["piazzolla"]
 
 [[family]]
@@ -1961,28 +4677,14 @@ name      = "PicNic"
 upstream  = "https://gitlab.com/mariellenils/PicNic"
 type      = "gitlab"
 foundry   = "Velvetyne"
-license   = "OTHER"
+license   = "CUTE"
 updated   = "2024-10-14"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["velvetyne"]
+sources   = ["velvetyne", "uncut"]
 match     = ["picnic"]
-
-[[family]]
-name      = "Pictoporn"
-upstream  = "https://github.com/velvetyne/Pictoporn"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "none-found"
-updated   = "2023-09-01"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["velvetyne"]
-match     = ["pictoporn"]
 
 [[family]]
 name      = "Pilowlava"
@@ -1995,36 +4697,8 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "freefaces", "Families"]
 match     = ["pilowlava"]
-
-[[family]]
-name      = "Pinyon Script"
-upstream  = "https://fonts.google.com/specimen/Pinyon+Script"
-type      = "google"
-foundry   = ""
-license   = "OFL-1.1"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["Families"]
-match     = ["pinyonscript"]
-
-[[family]]
-name      = "PropCourier Sans"
-upstream  = "https://manufacturaindependente.org/propcourier-sans/"
-type      = "web"
-foundry   = ""
-license   = "unverified"
-updated   = ""
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = false
-sources   = ["arena"]
-match     = ["propcouriersans"]
 
 [[family]]
 name      = "Player Sans Mono"
@@ -2037,7 +4711,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["playersansmono"]
 
 [[family]]
@@ -2051,8 +4725,120 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["beautifulwebtype", "Families"]
 match     = ["playfair", "playfairdisplay"]
+
+[[family]]
+name      = "Plein"
+upstream  = "https://www.fontshare.com/fonts/plein"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["plein"]
+
+[[family]]
+name      = "Plus Jakarta Sans"
+upstream  = "https://fonts.google.com/specimen/Plus+Jakarta+Sans"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["plusjakartasans"]
+
+[[family]]
+name      = "Pramukh Rounded"
+upstream  = "https://www.fontshare.com/fonts/pramukh-rounded"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["pramukhrounded"]
+
+[[family]]
+name      = "Pretendard"
+upstream  = "https://github.com/orioncactus/pretendard"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-07-23"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["pretendard"]
+
+[[family]]
+name      = "Prodigy Sans"
+upstream  = "https://github.com/weiweihuanghuang/Prodigy-Sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2020-10-09"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["prodigysans"]
+
+[[family]]
+name      = "Profont"
+upstream  = "https://tobiasjung.name/profont"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["profont"]
+
+[[family]]
+name      = "PropCourier Sans"
+upstream  = "https://manufacturaindependente.org/propcourier-sans"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["arena", "Families"]
+match     = ["propcouriersans"]
+
+[[family]]
+name      = "Ptah"
+upstream  = "https://fontlibrary.org/assets/downloads/ptah/271b964e09c6b36aba9fbedd1b103aad/ptah.zip"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["ptah"]
 
 [[family]]
 name      = "Public Sans"
@@ -2065,22 +4851,148 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["publicsans"]
 
 [[family]]
-name      = "Quattrocento"
-upstream  = "https://fonts.google.com/specimen/Quattrocento"
-type      = "google"
+name      = "PubliFluor"
+upstream  = "https://typotheque.genderfluid.space/fr/fontes/publifluor"
+type      = "web"
 foundry   = ""
-license   = "OFL-1.1"
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["publifluor"]
+
+[[family]]
+name      = "Punctata"
+upstream  = "https://typotheque.le75.be/site/assets/files/1131/punctata.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["punctata"]
+
+[[family]]
+name      = "Questa"
+upstream  = "https://www.fontspring.com/fonts/the-questa-project/questa/questa-regular"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["questa"]
+
+[[family]]
+name      = "Quicksand"
+upstream  = "https://fonts.google.com/specimen/Quicksand"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-02"
+favourite = false
+in_repo   = 0
+note      = ""
 fetched   = true
-sources   = ["Families"]
-match     = ["quattrocento"]
+sources   = ["fontshare", "Families"]
+match     = ["quicksand"]
+
+[[family]]
+name      = "Radio Canada"
+upstream  = "https://fonts.google.com/specimen/Radio+Canada"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fonthausen", "Families"]
+match     = ["radiocanada"]
+
+[[family]]
+name      = "Rag"
+upstream  = "https://github.com/dennisgrauel/Rag"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2022-10-27"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["rag"]
+
+[[family]]
+name      = "Railway Sans"
+upstream  = "http://www.fontspace.com/greg-fleming/railway"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["railwaysans"]
+
+[[family]]
+name      = "Rami"
+upstream  = "https://typotheque.le75.be/site/assets/files/1133/rami.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["rami"]
+
+[[family]]
+name      = "Ranade"
+upstream  = "https://www.fontshare.com/fonts/ranade"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["ranade"]
+
+[[family]]
+name      = "Recia"
+upstream  = "https://www.fontshare.com/fonts/recia"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["recia"]
 
 [[family]]
 name      = "Recursive"
@@ -2093,35 +5005,63 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "beautifulwebtype", "Families"]
 match     = ["recursive"]
 
 [[family]]
-name      = "Red Hat"
-upstream  = "https://github.com/RedHatOfficial/RedHatFont"
-type      = "github"
+name      = "Red Hat Display"
+upstream  = "https://fonts.google.com/specimen/Red+Hat+Display"
+type      = "google"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2026-04-28"
+updated   = "2025-09-10"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["redhat", "redhatdisplay", "redhatmono", "redhattext"]
+sources   = ["fontshare", "Families"]
+match     = ["redhatdisplay"]
+
+[[family]]
+name      = "Redaction"
+upstream  = "https://www.redaction.us"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["redaction"]
+
+[[family]]
+name      = "Redaction Inclusive"
+upstream  = "https://gitlab.com/bye-bye-binary/redaction-inclusive"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["redactioninclusive"]
 
 [[family]]
 name      = "Relief SingleLine"
 upstream  = "https://github.com/isdat-type/Relief-SingleLine"
 type      = "github"
-foundry   = "isdaT type"
+foundry   = ""
 license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
-note      = "Single-line (open path) font for plotters and engraving."
-fetched   = false
-sources   = ["singleline"]
+note      = ""
+fetched   = true
+sources   = ["singleline", "Families"]
 match     = ["reliefsingleline"]
 
 [[family]]
@@ -2135,22 +5075,204 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena"]
 match     = ["renner"]
 
 [[family]]
-name      = "Runic"
-upstream  = "https://github.com/velvetyne/runic"
+name      = "Revival"
+upstream  = "https://typotheque.le75.be/site/assets/files/1134/revival.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["revival"]
+
+[[family]]
+name      = "Ribes"
+upstream  = "https://github.com/collletttivo/ribes"
 type      = "github"
-foundry   = "Velvetyne"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = "2017-10-10"
+updated   = "2024-03-10"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["runic"]
+sources   = ["collletttivo", "uncut", "Families"]
+match     = ["ribes"]
+
+[[family]]
+name      = "Roadiz Sans"
+upstream  = "https://github.com/roadiz/roadiz"
+type      = "github"
+foundry   = ""
+license   = "MIT"
+updated   = "2026-08-26"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["roadizsans"]
+
+[[family]]
+name      = "Roberte"
+upstream  = "https://typotheque.genderfluid.space/roberte.html"
+type      = "web"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["roberte"]
+
+[[family]]
+name      = "Roboto Flex"
+upstream  = "https://github.com/googlefonts/roboto-flex"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-11-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["robotoflex"]
+
+[[family]]
+name      = "Roboto Mono"
+upstream  = "https://fonts.google.com/specimen/Roboto+Mono"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-05-05"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontain", "Families"]
+match     = ["robotomono"]
+
+[[family]]
+name      = "Roboto Serif"
+upstream  = "https://github.com/googlefonts/roboto-serif"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-11-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["robotoserif"]
+
+[[family]]
+name      = "Ronzino"
+upstream  = "https://github.com/collletttivo/ronzino"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-12-03"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["ronzino"]
+
+[[family]]
+name      = "Rosaline"
+upstream  = "https://www.fontshare.com/fonts/rosaline"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["rosaline"]
+
+[[family]]
+name      = "Roundo"
+upstream  = "https://www.fontshare.com/fonts/roundo"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["roundo"]
+
+[[family]]
+name      = "Routed Gothic Font"
+upstream  = "https://webonastick.com/fonts/routed-gothic"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["routedgothicfont"]
+
+[[family]]
+name      = "Rowan"
+upstream  = "https://www.fontshare.com/fonts/rowan"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["rowan"]
+
+[[family]]
+name      = "Rubik"
+upstream  = "https://github.com/googlefonts/rubik"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2023-06-22 archived"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["rubik"]
+
+[[family]]
+name      = "RX100"
+upstream  = "https://www.fontshare.com/fonts/rx-100"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["rx100"]
 
 [[family]]
 name      = "Résistance"
@@ -2167,6 +5289,20 @@ sources   = ["velvetyne", "Families"]
 match     = ["resistance", "resistancegenerale", "rsistance"]
 
 [[family]]
+name      = "Saint"
+upstream  = "https://uncut.wtf/display/saint"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["saint"]
+
+[[family]]
 name      = "Saintjean"
 upstream  = "https://github.com/velvetyne/saintjean"
 type      = "github"
@@ -2179,6 +5315,34 @@ note      = ""
 fetched   = true
 sources   = ["velvetyne", "Families"]
 match     = ["saintjean"]
+
+[[family]]
+name      = "Saira Stencil"
+upstream  = "https://fonts.google.com/specimen/Saira+Stencil"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-04-02"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["omnibus", "Families"]
+match     = ["sairastencil"]
+
+[[family]]
+name      = "Satoshi"
+upstream  = "https://www.fontshare.com/fonts/satoshi"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["satoshi"]
 
 [[family]]
 name      = "Savate"
@@ -2195,18 +5359,158 @@ sources   = ["Families"]
 match     = ["savate"]
 
 [[family]]
-name      = "Section"
-upstream  = "https://github.com/brycewilner/Section"
+name      = "Schibsted Grotesk"
+upstream  = "https://github.com/schibsted/schibsted-grotesk"
 type      = "github"
 foundry   = ""
-license   = "none-found"
-updated   = "2017-07-31"
+license   = "OFL-1.1"
+updated   = "2023-12-15"
 favourite = false
 in_repo   = 0
-note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "Families"]
+match     = ["schibstedgrotesk"]
+
+[[family]]
+name      = "Scorpius"
+upstream  = "https://typotheque.le75.be/site/assets/files/1136/scorpius.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
 fetched   = false
-sources   = ["libretype"]
-match     = ["section"]
+sources   = ["le75"]
+match     = ["scorpius"]
+
+[[family]]
+name      = "Sean"
+upstream  = "https://fontain.org/sean"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontain"]
+match     = ["sean"]
+
+[[family]]
+name      = "Segment"
+upstream  = "https://www.fontshare.com/fonts/segment"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["segment"]
+
+[[family]]
+name      = "Selectric"
+upstream  = "https://github.com/atelierBek/selectric"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2017-03-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["selectric"]
+
+[[family]]
+name      = "Sentient"
+upstream  = "https://www.fontshare.com/fonts/sentient"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["sentient"]
+
+[[family]]
+name      = "Serrería"
+upstream  = "https://manufacturaindependente.org/serreria"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["arena", "Families"]
+match     = ["serrera"]
+
+[[family]]
+name      = "Server Mono"
+upstream  = "https://github.com/internet-development/www-server-mono"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-11-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["servermono"]
+
+[[family]]
+name      = "Sharpie"
+upstream  = "https://www.fontshare.com/fonts/sharpie"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["sharpie"]
+
+[[family]]
+name      = "Simple"
+upstream  = "https://typotheque.le75.be/site/assets/files/1139/simple.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["simple"]
+
+[[family]]
+name      = "Sinistre"
+upstream  = "https://github.com/collletttivo/sinistre"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["sinistre"]
 
 [[family]]
 name      = "Sinkin Sans"
@@ -2223,6 +5527,48 @@ sources   = ["libreFontLibrary"]
 match     = ["sinkinsans"]
 
 [[family]]
+name      = "Sixtyfour"
+upstream  = "https://fonts.google.com/specimen/Sixtyfour"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["sixtyfour"]
+
+[[family]]
+name      = "Skyscapers"
+upstream  = "http://2ttf.com/6IF8GLA3aiM"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["skyscapers"]
+
+[[family]]
+name      = "Slibinas"
+upstream  = "https://www.behance.net/gallery/139952349/Slibinas-%28free-typeface%29"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["slibinas"]
+
+[[family]]
 name      = "Sligoil"
 upstream  = "https://gitlab.com/velvetyne/sligoil"
 type      = "gitlab"
@@ -2233,22 +5579,36 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["sligoil"]
 
 [[family]]
 name      = "Snap-it Mono"
-upstream  = "https://usemodify.com/fonts/snap-it"
-type      = "web"
+upstream  = "https://gitlab.com/Alune/snap-it-mono-font"
+type      = "gitlab"
 foundry   = ""
-license   = "unverified"
-updated   = ""
+license   = "OFL-1.1"
+updated   = "2019-10-19"
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["libretype"]
+fetched   = true
+sources   = ["libretype", "uncut", "Families"]
 match     = ["snapitmono"]
+
+[[family]]
+name      = "Sneaky Times"
+upstream  = "https://github.com/collletttivo/sneaky-times"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-10-14"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["collletttivo", "Families"]
+match     = ["sneakytimes"]
 
 [[family]]
 name      = "Solide Mirage"
@@ -2261,22 +5621,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["uncut", "Families"]
 match     = ["solidemirage"]
 
 [[family]]
-name      = "Sono"
-upstream  = "https://github.com/sursly/sono"
-type      = "github"
+name      = "Sometype Mono"
+upstream  = "https://fonts.google.com/specimen/Sometype+Mono"
+type      = "google"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2022-08-08"
+updated   = "2025-09-16"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["sono"]
+sources   = ["usemodify", "Families"]
+match     = ["sometypemono"]
+
+[[family]]
+name      = "Sora"
+upstream  = "https://fonts.google.com/specimen/Sora"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-08"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["sora"]
+
+[[family]]
+name      = "Sorts Mill Goudy"
+upstream  = "https://github.com/theleagueof/sorts-mill-goudy"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2024-02-19"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["league", "Families"]
+match     = ["sortsmillgoudy"]
+
+[[family]]
+name      = "Source Serif Pro"
+upstream  = "http://adobe.github.io/source-serif-pro"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["sourceserifpro"]
 
 [[family]]
 name      = "Space Grotesk"
@@ -2289,7 +5691,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "beautifulwebtype", "Families"]
 match     = ["spacegrotesk"]
 
 [[family]]
@@ -2303,8 +5705,36 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["beautifulwebtype", "Families"]
 match     = ["spacemono"]
+
+[[family]]
+name      = "Space Notorious"
+upstream  = "http://typotheque.le75.be"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["spacenotorious"]
+
+[[family]]
+name      = "SpaceNotoriousRounded"
+upstream  = "https://typotheque.le75.be/site/assets/files/1146/spacenotoriousrounded.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["spacenotoriousrounded"]
 
 [[family]]
 name      = "Spleen"
@@ -2317,8 +5747,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["spleen"]
+
+[[family]]
+name      = "Spline Sans"
+upstream  = "https://fonts.google.com/specimen/Spline+Sans"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontshare", "Families"]
+match     = ["splinesans"]
 
 [[family]]
 name      = "Sporting-Grotesque"
@@ -2335,6 +5779,34 @@ sources   = ["velvetyne", "Families"]
 match     = ["sportinggrotesque"]
 
 [[family]]
+name      = "Sprat"
+upstream  = "https://github.com/EthanNakache/Sprat-type"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2020-12-27"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["uncut", "Families"]
+match     = ["sprat"]
+
+[[family]]
+name      = "Stairs"
+upstream  = "https://typotheque.le75.be/site/assets/files/1141/stairs.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["stairs"]
+
+[[family]]
 name      = "Standard"
 upstream  = "https://github.com/brycewilner/Standard"
 type      = "github"
@@ -2345,7 +5817,7 @@ favourite = false
 in_repo   = 0
 note      = "Bryce Wilner's repo carries no license, so it can't be redistributed until it does."
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena", "uncut"]
 match     = ["standard"]
 
 [[family]]
@@ -2363,6 +5835,20 @@ sources   = ["libretype"]
 match     = ["steinbeck"]
 
 [[family]]
+name      = "stella·e"
+upstream  = "https://gitlab.com/bye-bye-binary/stella-e"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["stellae"]
+
+[[family]]
 name      = "Steps Mono"
 upstream  = "https://gitlab.com/raphaelbastide/steps-mono"
 type      = "gitlab"
@@ -2373,22 +5859,176 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["stepsmono"]
 
 [[family]]
-name      = "Sudo"
-upstream  = "https://github.com/jenskutilek/sudo-font"
+name      = "Strichpunkt Sans"
+upstream  = "https://github.com/strichpunkt-design/Strichpunkt_Sans"
 type      = "github"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2026-09-04"
+updated   = "2026-10-26"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["sudo"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["strichpunktsans"]
+
+[[family]]
+name      = "Struggle"
+upstream  = "https://klotter.supply/struggle"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces", "usemodify"]
+match     = ["struggle"]
+
+[[family]]
+name      = "Super Clip"
+upstream  = "https://typotheque.le75.be/site/assets/files/1143/super-clip.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["superclip"]
+
+[[family]]
+name      = "SupernotoriousDot"
+upstream  = "https://typotheque.le75.be/site/assets/files/1144/supernotoriousdot.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["supernotoriousdot"]
+
+[[family]]
+name      = "SuperNotoriousTordue"
+upstream  = "https://typotheque.le75.be/site/assets/files/1149/supernotorioustordue.zip"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["supernotorioustordue"]
+
+[[family]]
+name      = "Supreme"
+upstream  = "https://www.fontshare.com/fonts/supreme"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["supreme"]
+
+[[family]]
+name      = "Switzer"
+upstream  = "https://www.fontshare.com/fonts/switzer"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["switzer"]
+
+[[family]]
+name      = "Syne"
+upstream  = "https://gitlab.com/bonjour-monde/syne-typeface"
+type      = "gitlab"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-04-30"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["syne"]
+
+[[family]]
+name      = "Synonym"
+upstream  = "https://www.fontshare.com/fonts/synonym"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["synonym"]
+
+[[family]]
+name      = "Tabular"
+upstream  = "https://www.fontshare.com/fonts/tabular"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["tabular"]
+
+[[family]]
+name      = "TASA Orbiter"
+upstream  = "https://github.com/localremotetw/TASA-Typeface-Collection"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-10-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["beautifulwebtype", "uncut", "Families"]
+match     = ["tasaorbiter"]
+
+[[family]]
+name      = "Techna Sans"
+upstream  = "https://github.com/carlenlund/techna-sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2019-08-19"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["technasans"]
 
 [[family]]
 name      = "Terminal Grotesque"
@@ -2405,6 +6045,34 @@ sources   = ["velvetyne", "Families"]
 match     = ["terminalgrotesque"]
 
 [[family]]
+name      = "Texturina"
+upstream  = "https://fonts.google.com/specimen/Texturina"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["omnibus", "Families"]
+match     = ["texturina"]
+
+[[family]]
+name      = "The Strike Nest"
+upstream  = "https://fontlibrary.org/font/the-strike-nest"
+type      = "web"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fontlibrary", "Families"]
+match     = ["thestrikenest"]
+
+[[family]]
 name      = "Tillana"
 upstream  = "https://fonts.google.com/specimen/Tillana"
 type      = "google"
@@ -2419,74 +6087,186 @@ sources   = ["Families"]
 match     = ["tillana"]
 
 [[family]]
-name      = "TINY"
-upstream  = "https://github.com/jckfa/tinyfonts"
-type      = "github"
-foundry   = "Velvetyne"
+name      = "Tilt Neon"
+upstream  = "https://fonts.google.com/specimen/Tilt+Neon"
+type      = "google"
+foundry   = ""
 license   = "OFL-1.1"
-updated   = ""
+updated   = "2025-09-04"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["tiny"]
+sources   = ["vfonts", "Families"]
+match     = ["tiltneon"]
 
 [[family]]
-name      = "Tribalium Neue"
-upstream  = "https://fonderie.download/tribaliumneue.html"
-type      = "web"
-foundry   = "Fonderie.download"
-license   = "WTFPL"
+name      = "Tilt Prism"
+upstream  = "https://fonts.google.com/specimen/Tilt+Prism"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["tiltprism"]
+
+[[family]]
+name      = "Tilt Warp"
+upstream  = "https://fonts.google.com/specimen/Tilt+Warp"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-04"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["tiltwarp"]
+
+[[family]]
+name      = "Toren"
+upstream  = "https://github.com/eliheuer/tenpo"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2016-05-31"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["toren"]
+
+[[family]]
+name      = "Tourney"
+upstream  = "https://fonts.google.com/specimen/Tourney"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-10"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["etcetera", "Families"]
+match     = ["tourney"]
+
+[[family]]
+name      = "Tremplin"
+upstream  = "https://gitlab.com/bye-bye-binary/tremplin"
+type      = "gitlab"
+foundry   = ""
+license   = "CUTE"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["usemodify"]
+sources   = ["bbb"]
+match     = ["tremplin"]
+
+[[family]]
+name      = "Trench Slab"
+upstream  = "https://www.fontshare.com/fonts/trench-slab"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["trenchslab"]
+
+[[family]]
+name      = "Tribalium Neue"
+upstream  = "https://fonderie.download/tribaliumneue.html"
+type      = "web"
+foundry   = ""
+license   = "WTFPL"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
 match     = ["tribaliumneue"]
 
 [[family]]
-name      = "Trickster"
-upstream  = "https://gitlab.com/velvetyne/Trickster"
-type      = "gitlab"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2021-03-04"
+name      = "Trille"
+upstream  = "https://trille.xyz"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["trickster"]
+fetched   = false
+sources   = ["uncut"]
+match     = ["trille"]
 
 [[family]]
-name      = "Typefesse"
-upstream  = "https://github.com/velvetyne/Typefesse"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2019-10-28"
-favourite = false
-in_repo   = 0
-note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["typefesse"]
-
-[[family]]
-name      = "Ubuntu"
-upstream  = "https://fonts.google.com/specimen/Ubuntu"
+name      = "Trispace"
+upstream  = "https://fonts.google.com/specimen/Trispace"
 type      = "google"
 foundry   = ""
-license   = "UFL-1.0"
-updated   = "2025-09-02"
+license   = "OFL-1.1"
+updated   = "2025-09-08"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["ubuntu"]
+sources   = ["etcetera", "Families"]
+match     = ["trispace"]
+
+[[family]]
+name      = "Truculenta"
+upstream  = "https://fonts.google.com/specimen/Truculenta"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["omnibus", "Families"]
+match     = ["truculenta"]
+
+[[family]]
+name      = "Tuffy"
+upstream  = "https://fonts.google.com/specimen/Tuffy"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-04-23"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["usemodify", "Families"]
+match     = ["tuffy"]
+
+[[family]]
+name      = "UglyTypist"
+upstream  = "https://fontlibrary.org/font/uglytypist"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontlibrary"]
+match     = ["uglytypist"]
 
 [[family]]
 name      = "UnifrakturCook"
@@ -2503,6 +6283,34 @@ sources   = ["Families"]
 match     = ["unifraktur", "unifrakturcook"]
 
 [[family]]
+name      = "Unique"
+upstream  = "https://rajputrajesh-448.gumroad.com/l/Unique"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["freefaces"]
+match     = ["unique"]
+
+[[family]]
+name      = "Unormative Fraktur"
+upstream  = "https://gitlab.com/bye-bye-binary/unormative-fraktur"
+type      = "gitlab"
+foundry   = ""
+license   = "upstream-429"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["bbb"]
+match     = ["unormativefraktur"]
+
+[[family]]
 name      = "Unsorted"
 upstream  = ""
 type      = "unknown"
@@ -2510,7 +6318,7 @@ foundry   = ""
 license   = "unverified"
 updated   = ""
 favourite = false
-in_repo   = 2
+in_repo   = 60
 note      = ""
 fetched   = false
 sources   = ["libreFontLibrary"]
@@ -2527,22 +6335,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "Families"]
 match     = ["urbanist"]
+
+[[family]]
+name      = "Utara"
+upstream  = "https://lokalcontainer.com/Typeface"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["utara"]
 
 [[family]]
 name      = "Velvelyne"
 upstream  = "https://gitlab.com/mariellenils/Velvelyne"
 type      = "gitlab"
 foundry   = "Velvetyne"
-license   = "OTHER"
+license   = "CUTE"
 updated   = "2025-03-15"
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["velvetyne"]
+sources   = ["velvetyne", "bbb"]
 match     = ["velvelyne"]
+
+[[family]]
+name      = "Vercetti"
+upstream  = "https://filipposfragkogiannis.com/fonts/vercetti-regular"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["uncut"]
+match     = ["vercetti"]
+
+[[family]]
+name      = "Version"
+upstream  = "https://github.com/xavierKlein/versionFont"
+type      = "github"
+foundry   = ""
+license   = "none-found"
+updated   = "2014-09-29"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["version"]
 
 [[family]]
 name      = "VG5000"
@@ -2559,32 +6409,32 @@ sources   = ["velvetyne", "Families"]
 match     = ["vg5000"]
 
 [[family]]
-name      = "Victor Mono"
-upstream  = "https://github.com/rubjo/victor-mono"
-type      = "github"
+name      = "Victor's Pixel Font"
+upstream  = "https://fontain.org/victors"
+type      = "web"
 foundry   = ""
-license   = "OFL-1.1"
-updated   = "2026-07-18"
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["victormono"]
+fetched   = false
+sources   = ["fontain"]
+match     = ["victorspixelfont"]
 
 [[family]]
-name      = "Victorianna"
-upstream  = "https://github.com/velvetyne/Victorianna"
-type      = "github"
-foundry   = "Velvetyne"
-license   = "OFL-1.1"
-updated   = "2017-08-21"
+name      = "Vintage Propagandist"
+upstream  = "https://ko-fi.com/lokigwynbleidd/shop/fonts"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = true
-sources   = ["velvetyne", "Families"]
-match     = ["victorianna"]
+fetched   = false
+sources   = ["usemodify"]
+match     = ["vintagepropagandist"]
 
 [[family]]
 name      = "Violet Sans"
@@ -2597,22 +6447,36 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
+sources   = ["libretype", "arena", "uncut", "Families"]
 match     = ["violetsans"]
 
 [[family]]
-name      = "W Droge Itinerary"
-upstream  = ""
-type      = "unknown"
+name      = "VT323"
+upstream  = "https://fonts.google.com/specimen/VT323"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-16"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["fonthausen", "Families"]
+match     = ["vt323"]
+
+[[family]]
+name      = "Vägra!"
+upstream  = "https://klotter.supply/vagra"
+type      = "web"
 foundry   = ""
 license   = "unverified"
 updated   = ""
 favourite = false
-in_repo   = 1
+in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libreFontLibrary"]
-match     = ["wdroge", "wdrogeitinerary"]
+sources   = ["usemodify"]
+match     = ["vgra"]
 
 [[family]]
 name      = "Wallingford"
@@ -2625,8 +6489,64 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena"]
 match     = ["wallingford"]
+
+[[family]]
+name      = "Wavefont"
+upstream  = "https://fonts.google.com/specimen/Wavefont"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-17"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["wavefont"]
+
+[[family]]
+name      = "Wavy"
+upstream  = "http://typotheque.le75.be"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["wavy"]
+
+[[family]]
+name      = "Whois Mono"
+upstream  = "https://github.com/raphaelbastide/Whois-mono"
+type      = "github"
+foundry   = ""
+license   = "none-found"
+updated   = "2015-03-05"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["whoismono"]
+
+[[family]]
+name      = "Work Avec"
+upstream  = "http://osp.kitchen/foundry/work-avec"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["workavec"]
 
 [[family]]
 name      = "Work Sans"
@@ -2639,8 +6559,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["beautifulwebtype", "Families"]
 match     = ["worksans"]
+
+[[family]]
+name      = "Workbench"
+upstream  = "https://fonts.google.com/specimen/Workbench"
+type      = "google"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2025-09-11"
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = true
+sources   = ["vfonts", "Families"]
+match     = ["workbench"]
 
 [[family]]
 name      = "Wremena"
@@ -2650,10 +6584,10 @@ foundry   = ""
 license   = "unclear"
 updated   = ""
 favourite = false
-in_repo   = 3
+in_repo   = 0
 note      = "The font files say 'All rights reserved'; the foundry offers it free. Ask before redistributing."
 fetched   = false
-sources   = ["libretype", "libreFontLibrary"]
+sources   = ["libretype", "uncut"]
 match     = ["wremena"]
 
 [[family]]
@@ -2667,22 +6601,22 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = false
-sources   = ["libretype"]
+sources   = ["libretype", "arena"]
 match     = ["wu3segments"]
 
 [[family]]
-name      = "Yantramanav"
-upstream  = "https://fonts.google.com/specimen/Yantramanav"
-type      = "google"
+name      = "xxQueen"
+upstream  = "https://studiomuchogusto.ch/typefoundry"
+type      = "web"
 foundry   = ""
 license   = "OFL-1.1"
-updated   = "2025-09-16"
+updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["libretype", "Families"]
-match     = ["yantramanav"]
+sources   = ["usemodify", "Families"]
+match     = ["xxqueen"]
 
 [[family]]
 name      = "Yatra One"
@@ -2695,7 +6629,7 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["womxn", "Families"]
 match     = ["yatra", "yatraone"]
 
 [[family]]
@@ -2709,19 +6643,61 @@ favourite = false
 in_repo   = 0
 note      = ""
 fetched   = true
-sources   = ["Families"]
+sources   = ["uncut", "Families"]
 match     = ["youngserif"]
 
 [[family]]
-name      = "EB Garamond"
-upstream  = "https://fonts.google.com/specimen/EB+Garamond"
-type      = "google"
+name      = "Yunik"
+upstream  = "https://typotheque.le75.be/site/assets/files/1157/yunik.zip"
+type      = "web"
 foundry   = ""
-license   = "OFL-1.1"
+license   = "unverified"
 updated   = ""
 favourite = false
 in_repo   = 0
-note      = "Added 2026-11-24 for the bjorn-design roster. Georg Duffner, Octavio Pardo. OFL confirmed from google/fonts ofl/ebgaramond (OFL.txt, METADATA.pb)."
+note      = ""
+fetched   = false
+sources   = ["le75"]
+match     = ["yunik"]
+
+[[family]]
+name      = "Zalando Sans"
+upstream  = "https://github.com/zalando/sans"
+type      = "github"
+foundry   = ""
+license   = "OFL-1.1"
+updated   = "2026-03-10"
+favourite = false
+in_repo   = 0
+note      = ""
 fetched   = true
-sources   = ["roster"]
-match     = ["ebgaramond"]
+sources   = ["beautifulwebtype", "Families"]
+match     = ["zalandosans"]
+
+[[family]]
+name      = "Zodiak"
+upstream  = "https://www.fontshare.com/fonts/zodiak"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["fontshare"]
+match     = ["zodiak"]
+
+[[family]]
+name      = "Écrou"
+upstream  = "https://gstl.fr/ecrou"
+type      = "web"
+foundry   = ""
+license   = "unverified"
+updated   = ""
+favourite = false
+in_repo   = 0
+note      = ""
+fetched   = false
+sources   = ["usemodify"]
+match     = ["crou"]

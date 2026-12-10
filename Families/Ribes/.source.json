@@ -1,0 +1,15 @@
+{
+ "name": "Ribes",
+ "upstream": "https://github.com/collletttivo/ribes",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Ribes-Black.otf",
+  "Ribes-Light.otf",
+  "Ribes-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

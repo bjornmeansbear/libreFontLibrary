@@ -1,0 +1,18 @@
+{
+ "name": "Ronzino",
+ "upstream": "https://github.com/collletttivo/ronzino",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Ronzino-Bold.otf",
+  "Ronzino-BoldOblique.otf",
+  "Ronzino-Medium.otf",
+  "Ronzino-MediumOblique.otf",
+  "Ronzino-Oblique.otf",
+  "Ronzino-Regular.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

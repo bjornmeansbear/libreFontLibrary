@@ -1,0 +1,22 @@
+{
+ "name": "Merriweather",
+ "upstream": "https://github.com/SorkinType/Merriweather",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Merriweather-Black.otf",
+  "Merriweather-BlackItalic.otf",
+  "Merriweather-Bold.otf",
+  "Merriweather-BoldItalic.otf",
+  "Merriweather-Italic.otf",
+  "Merriweather-Light.otf",
+  "Merriweather-LightItalic.otf",
+  "Merriweather-Regular.otf",
+  "Merriweather-Italic[opsz,wdth,wght].ttf",
+  "Merriweather[opsz,wdth,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

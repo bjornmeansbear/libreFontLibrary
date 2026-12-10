@@ -1,0 +1,18 @@
+{
+ "name": "Hyperlegible Sans",
+ "upstream": "https://github.com/matthewlarn/hyperlegible-sans",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "HyperlegibleSans-Bold.otf",
+  "HyperlegibleSans-BoldItalic.otf",
+  "HyperlegibleSans-Italic.otf",
+  "HyperlegibleSans-Medium.otf",
+  "HyperlegibleSans-MediumItalic.otf",
+  "HyperlegibleSans-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

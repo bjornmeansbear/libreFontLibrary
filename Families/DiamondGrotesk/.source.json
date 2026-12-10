@@ -1,0 +1,13 @@
+{
+ "name": "DiamondGrotesk",
+ "upstream": "https://github.com/Marcogouv/Diamond-Grotesk-Typeface",
+ "license": "CC0-1.0",
+ "license_file_reads_as": null,
+ "fetched": "2026-12-09",
+ "files": [
+  "DiamondGrotesk-VF.ttf"
+ ],
+ "license_files": [
+  "LICENSE"
+ ]
+}

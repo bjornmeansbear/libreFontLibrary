@@ -1,0 +1,13 @@
+{
+ "name": "Handjet",
+ "upstream": "https://github.com/rosettatype/handjet",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Handjet[ELGR,ELSH,wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

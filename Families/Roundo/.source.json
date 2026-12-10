@@ -1,0 +1,19 @@
+{
+ "name": "Roundo",
+ "upstream": "https://www.fontshare.com/fonts/roundo",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Roundo-Bold.otf",
+  "Roundo-ExtraLight.otf",
+  "Roundo-Light.otf",
+  "Roundo-Medium.otf",
+  "Roundo-Regular.otf",
+  "Roundo-SemiBold.otf",
+  "Roundo-Variable.ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

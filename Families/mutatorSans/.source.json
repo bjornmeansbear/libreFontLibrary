@@ -1,0 +1,14 @@
+{
+ "name": "mutatorSans",
+ "upstream": "https://github.com/LettError/mutatorSans",
+ "license": "MIT",
+ "license_file_reads_as": "MIT",
+ "fetched": "2026-12-09",
+ "files": [
+  "MutatorSans-VF.ttf",
+  "MutatorSans.ttf"
+ ],
+ "license_files": [
+  "LICENSE"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "iA Writer Quattro",
+ "upstream": "https://github.com/iaolo/iA-Fonts",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "iAWriterDuoV-Italic.ttf",
+  "iAWriterDuoV.ttf",
+  "iAWriterMonoV-Italic.ttf",
+  "iAWriterMonoV.ttf",
+  "iAWriterQuattroV-Italic.ttf",
+  "iAWriterQuattroV.ttf"
+ ],
+ "license_files": [
+  "LICENSE.md",
+  "LICENSE.md"
+ ]
+}

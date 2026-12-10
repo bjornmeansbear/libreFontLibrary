@@ -1,0 +1,14 @@
+{
+ "name": "Chivo",
+ "upstream": "https://fonts.google.com/specimen/Chivo",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "Chivo-Italic[wght].ttf",
+  "Chivo[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

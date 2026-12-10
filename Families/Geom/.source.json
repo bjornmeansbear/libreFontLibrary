@@ -1,0 +1,13 @@
+{
+ "name": "Geom",
+ "upstream": "https://github.com/D0MIN0KID/GEOM",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "CMGeom-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

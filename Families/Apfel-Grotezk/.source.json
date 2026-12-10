@@ -1,0 +1,17 @@
+{
+ "name": "Apfel Grotezk",
+ "upstream": "https://github.com/collletttivo/apfel-grotezk",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "ApfelGrotezk-Brukt.otf",
+  "ApfelGrotezk-Fett.otf",
+  "ApfelGrotezk-Mittel.otf",
+  "ApfelGrotezk-Regular.otf",
+  "ApfelGrotezk-Satt.otf"
+ ],
+ "license_files": [
+  "LICENSE.txt"
+ ]
+}

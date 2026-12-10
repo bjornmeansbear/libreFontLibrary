@@ -1,0 +1,14 @@
+{
+ "name": "Instrument Serif",
+ "upstream": "https://github.com/Instrument/instrument-serif",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "InstrumentSerif-Italic.otf",
+  "InstrumentSerif-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

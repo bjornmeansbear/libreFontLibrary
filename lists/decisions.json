@@ -1368,7 +1368,7 @@
   "upstream": "https://www.myfonts.com/fonts/typodermic/budmo"
  },
  "buffalogals": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "arena"
@@ -1782,7 +1782,7 @@
   "upstream": "https://gitlab.com/velvetyne/compagnon"
  },
  "computermodern": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "usemodify"
@@ -2355,7 +2355,7 @@
   "upstream": "https://github.com/Etcetera-Type-Co"
  },
  "euripedes": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "arena"
@@ -2415,6 +2415,15 @@
   ],
   "name": "Fablab",
   "upstream": "https://gitlab.com/ameliedumont/fonts"
+ },
+ "facade": {
+  "choice": "yes",
+  "date": "2026-12-09",
+  "lists": [
+   "usemodify"
+  ],
+  "name": "Facade",
+  "upstream": "https://usemodify.com/fonts/facade/"
  },
  "fairfaxhd": {
   "choice": "no",
@@ -4296,7 +4305,7 @@
   "upstream": "https://www.fontshare.com/fonts/kihim"
  },
  "kikuta": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "usemodify"
@@ -5614,7 +5623,7 @@
   "upstream": "https://www.fontshare.com/fonts/new-title"
  },
  "nighthawk": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "usemodify"
@@ -6521,7 +6530,7 @@
   "upstream": "https://typotheque.le75.be/site/assets/files/1131/punctata.zip"
  },
  "punknova": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "usemodify"
@@ -6735,6 +6744,15 @@
   ],
   "name": "Red Hat",
   "upstream": "https://github.com/RedHatOfficial/RedHatFont"
+ },
+ "redhatdisplay": {
+  "choice": "yes",
+  "date": "2026-12-09",
+  "lists": [
+   "fontshare"
+  ],
+  "name": "Red Hat Display",
+  "upstream": "https://www.fontshare.com/fonts/red-hat-display"
  },
  "reglo": {
   "choice": "no",
@@ -8511,6 +8529,15 @@
   "name": "Wavy",
   "upstream": "http://typotheque.le75.be/"
  },
+ "wdroge": {
+  "choice": "no",
+  "date": "2026-12-09",
+  "lists": [
+   "usemodify"
+  ],
+  "name": "W droge",
+  "upstream": "https://osp.kitchen/foundry/w-droge/"
+ },
  "wdrogeitinerary": {
   "choice": "no",
   "date": "2026-12-08",
@@ -8528,7 +8555,7 @@
   "upstream": "https://uncut.wtf/"
  },
  "westernic": {
-  "choice": "yes",
+  "choice": "no",
   "date": "2026-12-08",
   "lists": [
    "usemodify"

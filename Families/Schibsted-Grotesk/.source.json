@@ -1,0 +1,26 @@
+{
+ "name": "Schibsted Grotesk",
+ "upstream": "https://github.com/schibsted/schibsted-grotesk",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-09",
+ "files": [
+  "SchibstedGrotesk-Black.otf",
+  "SchibstedGrotesk-BlackItalic.otf",
+  "SchibstedGrotesk-Bold.otf",
+  "SchibstedGrotesk-BoldItalic.otf",
+  "SchibstedGrotesk-ExtraBold.otf",
+  "SchibstedGrotesk-ExtraBoldItalic.otf",
+  "SchibstedGrotesk-Italic.otf",
+  "SchibstedGrotesk-Medium.otf",
+  "SchibstedGrotesk-MediumItalic.otf",
+  "SchibstedGrotesk-Regular.otf",
+  "SchibstedGrotesk-SemiBold.otf",
+  "SchibstedGrotesk-SemiBoldItalic.otf",
+  "SchibstedGrotesk-Italic[wght].ttf",
+  "SchibstedGrotesk[wght].ttf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}
