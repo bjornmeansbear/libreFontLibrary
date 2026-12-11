@@ -1,0 +1,13 @@
+{
+ "name": "Aboensis",
+ "upstream": "http://ftp.jaist.ac.jp/pub/CTAN/fonts/aboensis",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "fetched": "2026-12-11",
+ "files": [
+  "Aboensis-Regular.otf"
+ ],
+ "license_files": [
+  "OFL.txt"
+ ]
+}

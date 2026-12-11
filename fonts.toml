@@ -379,13 +379,13 @@ name      = "Aboensis"
 upstream  = "http://ftp.jaist.ac.jp/pub/CTAN/fonts/aboensis"
 type      = "web"
 foundry   = ""
-license   = "unverified"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["usemodify"]
+fetched   = true
+sources   = ["usemodify", "Families"]
 match     = ["aboensis"]
 
 [[family]]

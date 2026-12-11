@@ -8,6 +8,7 @@ A-MONO/AMONOVF.ttf
 ADAXI/ADAXI.ttf
 APL386/APL385.ttf
 APL386/APL386.otf
+Aboensis/Aboensis-Regular.otf
 Aboreto/Aboreto[wght].ttf
 Absans/Absans-Regular.otf
 Alegreya/Alegreya-Italic[wght].ttf
