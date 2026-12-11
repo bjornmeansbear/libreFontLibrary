@@ -1,0 +1,19 @@
+{
+ "name": "fixelPont",
+ "upstream": "https://gitlab.com/bye-bye-binary/fixelpont",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "falk",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/fixelpont",
+ "fetched": "2026-12-11",
+ "files": [
+  "fixelPont-regular.otf",
+  "fixelPont-rounded.otf"
+ ],
+ "license_files": [
+  "2024_BBB_CUTE-EN.pdf",
+  "2024_BBB_CUTE_FR.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

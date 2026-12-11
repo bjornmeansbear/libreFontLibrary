@@ -1,0 +1,18 @@
+{
+ "name": "Let Her Go",
+ "upstream": "https://gitlab.com/bye-bye-binary/let-her-go",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "license_added": false,
+ "designer": "atelier Corbin",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/let-her-go",
+ "fetched": "2026-12-11",
+ "files": [
+  "LetHerGo-Regular.otf"
+ ],
+ "license_files": [
+  "licence.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream",
+ "note": "licence.txt is a French rendering, in inclusive spelling, of the OFL 1.1's permission and conditions, termination and disclaimer. The OFL's preamble and definitions are left out and the file names no copyright holder; the designer is recorded above."
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Garabosse",
+ "upstream": "https://gitlab.com/bye-bye-binary/garabosse",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "U+270D EESAB Rennes",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/garabosse",
+ "fetched": "2026-12-11",
+ "files": [
+  "Garabosse-Gaillarde.otf",
+  "Garabosse-Mignonne.otf",
+  "Garabosse-Nonpareille.otf",
+  "Garabosse-Parangonne.otf",
+  "Garabosse-Perle.otf"
+ ],
+ "license_files": [
+  "2024_BBB_CUTE-EN.pdf",
+  "2024_BBB_CUTE_FR.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

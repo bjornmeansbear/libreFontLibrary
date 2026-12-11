@@ -1,0 +1,21 @@
+{
+ "name": "Nudles",
+ "upstream": "https://gitlab.com/bye-bye-binary/nudles",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Anne-Dauphine Borione & Max Lillo",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/nudles",
+ "fetched": "2026-12-11",
+ "files": [
+  "Nudles-Bold.ttf",
+  "Nudles-Fat.ttf",
+  "Nudles-Hairline.ttf",
+  "Nudles-Regular.ttf",
+  "Nudles-Thin.ttf"
+ ],
+ "license_files": [
+  "Licence CUTE BBB.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

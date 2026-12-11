@@ -1,0 +1,35 @@
+{
+ "name": "Adelphe Trouble",
+ "upstream": "https://gitlab.com/bye-bye-binary/adelphe",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Cédric Rossignol-Brunet, Eugénie Bidaut",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/adelphe-trouble",
+ "fetched": "2026-12-11",
+ "files": [
+  "Adelphe-FlorealBold.otf",
+  "Adelphe-FlorealBoldItalic.otf",
+  "Adelphe-FlorealItalic.otf",
+  "Adelphe-FlorealRegular.otf",
+  "Adelphe-FlorealSemiBold.otf",
+  "Adelphe-FlorealSemiBoldItalic.otf",
+  "Adelphe-FructidorBold.otf",
+  "Adelphe-FructidorBoldItalic.otf",
+  "Adelphe-FructidorItalic.otf",
+  "Adelphe-FructidorRegular.otf",
+  "Adelphe-FructidorSemiBold.otf",
+  "Adelphe-FructidorSemiBoldItalic.otf",
+  "Adelphe-GerminalBold.otf",
+  "Adelphe-GerminalBoldItalic.otf",
+  "Adelphe-GerminalItalic.otf",
+  "Adelphe-GerminalRegular.otf",
+  "Adelphe-GerminalSemiBold.otf",
+  "Adelphe-GerminalSemiBoldItalic.otf"
+ ],
+ "license_files": [
+  "2024_BBB_CUTE-EN.pdf",
+  "2024_BBB_CUTE_FR.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

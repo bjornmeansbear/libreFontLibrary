@@ -7,19 +7,21 @@
 
 What goes into Local/<Name>/, which git ignores:
 
-  every face in the Bye Bye Binary typotheque (its whole repository). Many are
-  under CUTE (https://typotheque.genderfluid.space/fr/licences), which asks for
-  credit, the complete folder and a donation in line with your means.
+  every face in the Bye Bye Binary typotheque (its whole repository). Most are under
+  CUTE (https://genderfluid.space/documents/2024_BBB_CUTE-EN.pdf). CUTE allows
+  redistribution as a complete package with credit, so the ones I said yes to are
+  promoted into Families/ by `python3 cute.py` (see there). The rest stay here.
 
   the Fontshare faces I said yes to that aren't OFL. The ITF Free Font License
-  lets me use them, not pass them on.
+  lets me use them, not pass them on, so none of this goes in the public repo.
 
   the ESA le75 typothèque faces I said yes to that carry no license file.
 
-Neither is an open-source license, so none of this goes in the public repo. Run
-it on each computer.
+Fonts already in install-list.txt (Families/) are left out of Local/install-list.txt,
+so nothing installs twice. `python3 local.py --list` rewrites just that list, without
+downloading. Run it on each computer.
 """
-import json, re, time, urllib.error, urllib.parse
+import json, re, sys, time, urllib.error, urllib.parse
 from pathlib import Path
 
 from fetch import BROWSER, download, open_archive, pick_fonts
@@ -78,7 +80,25 @@ def unpack(folder, names, read):
     return kept
 
 
+def write_install_list(done=None):
+    """What install.sh should add from Local/, leaving out names the library already installs."""
+    mine = ROOT / "install-list.txt"
+    taken = {Path(l).name.lower() for l in mine.read_text().splitlines()
+             if l and not l.startswith("#")} if mine.exists() else set()
+    install = []
+    for source in sorted(LOCAL.glob("*/.source.json")):
+        for font in json.loads(source.read_text())["fonts"]:
+            if Path(font).name.lower() not in taken:
+                taken.add(Path(font).name.lower())
+                install.append(f"Local/{source.parent.name}/{font}")
+    (LOCAL / "install-list.txt").write_text("".join(p + "\n" for p in install))
+    print(f"{done if done is not None else len(list(LOCAL.glob('*/.source.json')))} packages in Local/, "
+          f"{len(install)} fonts to install")
+
+
 def main():
+    if "--list" in sys.argv:
+        return write_install_list()
     faces = json.loads((ROOT / "lists/bbb.json").read_text())["fonts"]
     done, by_hand, repos = 0, [], set()
     for f in faces + fontshare_yes() + le75_yes():
@@ -114,18 +134,7 @@ def main():
         done += 1
         print(f"  ok    {f['name']:<24} {len(fonts):>3} fonts  {f['license']}", flush=True)
 
-    # what install.sh should add, leaving out names the library already installs
-    mine = ROOT / "install-list.txt"
-    taken = {Path(l).name.lower() for l in mine.read_text().splitlines()
-             if l and not l.startswith("#")} if mine.exists() else set()
-    install = []
-    for source in sorted(LOCAL.glob("*/.source.json")):
-        for font in json.loads(source.read_text())["fonts"]:
-            if Path(font).name.lower() not in taken:
-                taken.add(Path(font).name.lower())
-                install.append(f"Local/{source.parent.name}/{font}")
-    (LOCAL / "install-list.txt").write_text("".join(p + "\n" for p in install))
-    print(f"{done} packages in Local/, {len(install)} fonts to install")
+    write_install_list(done)
     for f in by_hand:
         print(f"  by hand: {f['name']} ({f['license']}) {f['page']}")
 

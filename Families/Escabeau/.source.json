@@ -1,0 +1,17 @@
+{
+ "name": "Escabeau",
+ "upstream": "https://gitlab.com/maxlilllo/escabeau",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Max Lilllo",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/escabeau",
+ "fetched": "2026-12-11",
+ "files": [
+  "Escabeau.otf"
+ ],
+ "license_files": [
+  "Licence-CUTE.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

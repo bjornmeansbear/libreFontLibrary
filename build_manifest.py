@@ -452,10 +452,14 @@ for k, f in sorted(families.items(), key=lambda kv: (not kv[1]["favourite"], kv[
         lic = page_license[norm(f["name"])]
     if lic in open_q and f["name"] in HAND_LICENSE:
         lic = HAND_LICENSE[f["name"]]
-    if norm(f["name"]) in cute:
-        lic = "CUTE"      # so fetch.py holds it; local.py downloads these
     source = ROOT / "Families" / re.sub(r"[^A-Za-z0-9._-]+", "-", display).strip("-") / ".source.json"
     fetched = source.exists()
+    if norm(f["name"]) in cute:
+        # So fetch.py holds it and local.py downloads it. But a family already in Families/
+        # carries the license that shipped with its files (Beast: WTFPL, Ouvrières: OFL),
+        # and that is the true one; the BBB catalog's CUTE is only how BBB lists it.
+        shipped = json.loads(source.read_text()).get("license") if fetched else None
+        lic = shipped if shipped and shipped not in open_q else "CUTE"
     if lic in open_q and fetched:     # fetch.py read the license that shipped in the download
         lic = json.loads(source.read_text()).get("license", lic)
     display_of[k] = display

@@ -468,8 +468,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["adelphetrouble"]
 
 [[family]]
@@ -561,13 +561,13 @@ name      = "Amiamie"
 upstream  = "https://gitlab.com/Mirat-Masson1/Amiamie-Typeface"
 type      = "gitlab"
 foundry   = ""
-license   = "CUTE"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb", "uncut"]
+fetched   = true
+sources   = ["bbb", "uncut", "Families"]
 match     = ["amiamie"]
 
 [[family]]
@@ -846,8 +846,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bs"]
 
 [[family]]
@@ -902,8 +902,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["banana"]
 
 [[family]]
@@ -1000,8 +1000,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbbaskervvol"]
 
 [[family]]
@@ -1028,8 +1028,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbhertheyfutural"]
 
 [[family]]
@@ -1042,8 +1042,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbjurage"]
 
 [[family]]
@@ -1070,8 +1070,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbmanifontgrotesk"]
 
 [[family]]
@@ -1098,8 +1098,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbpalissandre"]
 
 [[family]]
@@ -1126,8 +1126,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["bbbreadme"]
 
 [[family]]
@@ -1163,7 +1163,7 @@ name      = "Beast"
 upstream  = "https://typotheque.genderfluid.space/fr/fontes/beast"
 type      = "web"
 foundry   = ""
-license   = "CUTE"
+license   = "WTFPL"
 updated   = ""
 favourite = false
 in_repo   = 0
@@ -1546,8 +1546,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["chaloupe"]
 
 [[family]]
@@ -1798,8 +1798,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["coxinelle"]
 
 [[family]]
@@ -1840,8 +1840,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["crozette"]
 
 [[family]]
@@ -1938,8 +1938,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb", "uncut"]
+fetched   = true
+sources   = ["bbb", "uncut", "Families"]
 match     = ["dindong"]
 
 [[family]]
@@ -2003,13 +2003,13 @@ name      = "Ductus"
 upstream  = "https://gitlab.com/ameliedumont/fonts"
 type      = "gitlab"
 foundry   = ""
-license   = "CUTE"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["ductus"]
 
 [[family]]
@@ -2106,8 +2106,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["enbygertrude"]
 
 [[family]]
@@ -2120,8 +2120,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["enclavacadam"]
 
 [[family]]
@@ -2176,8 +2176,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["escabeau"]
 
 [[family]]
@@ -2218,8 +2218,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["euskalibur"]
 
 [[family]]
@@ -2386,8 +2386,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["fixelpont"]
 
 [[family]]
@@ -2554,8 +2554,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["garabosse"]
 
 [[family]]
@@ -2834,8 +2834,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["grndola"]
 
 [[family]]
@@ -3114,8 +3114,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["homoneta"]
 
 [[family]]
@@ -3282,8 +3282,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["insolente"]
 
 [[family]]
@@ -3422,8 +3422,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["josafronde"]
 
 [[family]]
@@ -3655,13 +3655,13 @@ name      = "Let Her Go"
 upstream  = "https://gitlab.com/bye-bye-binary/let-her-go"
 type      = "gitlab"
 foundry   = ""
-license   = "CUTE"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["lethergo"]
 
 [[family]]
@@ -3814,8 +3814,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["lsvg5000"]
 
 [[family]]
@@ -4290,8 +4290,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["nudles"]
 
 [[family]]
@@ -4444,8 +4444,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["ouest"]
 
 [[family]]
@@ -4481,7 +4481,7 @@ name      = "Ouvrières"
 upstream  = "https://github.com/laureazz/Ouvrieres"
 type      = "github"
 foundry   = "Velvetyne"
-license   = "CUTE"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
@@ -4682,8 +4682,8 @@ updated   = "2024-10-14"
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["velvetyne", "uncut"]
+fetched   = true
+sources   = ["velvetyne", "uncut", "Families"]
 match     = ["picnic"]
 
 [[family]]
@@ -5122,16 +5122,16 @@ match     = ["roadizsans"]
 
 [[family]]
 name      = "Roberte"
-upstream  = "https://typotheque.genderfluid.space/roberte.html"
-type      = "web"
+upstream  = "https://gitlab.com/Eugenie-B/roberte"
+type      = "gitlab"
 foundry   = ""
-license   = "CUTE"
+license   = "OFL-1.1"
 updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["uncut"]
+fetched   = true
+sources   = ["uncut", "Families"]
 match     = ["roberte"]
 
 [[family]]
@@ -5844,8 +5844,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["stellae"]
 
 [[family]]
@@ -6166,8 +6166,8 @@ updated   = ""
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["bbb"]
+fetched   = true
+sources   = ["bbb", "Families"]
 match     = ["tremplin"]
 
 [[family]]
@@ -6362,8 +6362,8 @@ updated   = "2025-03-15"
 favourite = false
 in_repo   = 0
 note      = ""
-fetched   = false
-sources   = ["velvetyne", "bbb"]
+fetched   = true
+sources   = ["velvetyne", "bbb", "Families"]
 match     = ["velvelyne"]
 
 [[family]]

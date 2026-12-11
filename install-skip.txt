@@ -10,3 +10,9 @@
 # caps built in. The Initials are a separate family and stay. 2026-11-24.
 Geneve-1564/EBGaramond08-*.otf
 Geneve-1564/EBGaramond12-*.otf
+
+# Degheest ships Abordage, Equateur and Latitude inside the family, which I said yes
+# to; I said no to those three faces on their own (2026-12-08). 2026-12-11.
+Degheest/Abordage-Regular.otf
+Degheest/Equateur-Regular.otf
+Degheest/Latitude-Regular.otf

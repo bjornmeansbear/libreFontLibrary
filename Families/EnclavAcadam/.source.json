@@ -1,0 +1,17 @@
+{
+ "name": "EnclavAcadam",
+ "upstream": "https://gitlab.com/bye-bye-binary/enclavacadam",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Hugo Amenouche, Camille Martinet et Juliette Ogier",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/enclavacadam",
+ "fetched": "2026-12-11",
+ "files": [
+  "EnclavAcadam-Regular.otf"
+ ],
+ "license_files": [
+  "Licence CUTE BBB.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

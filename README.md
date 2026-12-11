@@ -37,7 +37,9 @@ The lists belong to the people who made them: [UNCUT.wtf](https://uncut.wtf/), [
 python3 local.py && ./install.sh
 ```
 
-Downloads into `Local/`, which git ignores: every face in the Bye Bye Binary typotheque (many under [CUTE](https://typotheque.genderfluid.space/fr/licences), which asks for credit, the complete folder and a donation in line with your means), and the Fontshare faces I said yes to that are under the ITF Free Font License. Both let me use them; neither makes them mine to republish. Run it on each computer.
+Downloads into `Local/`, which git ignores: every face in the Bye Bye Binary typotheque, the Fontshare faces I said yes to that are under the ITF Free Font License, and the ESA le75 faces that ship no license file. The Fontshare and le75 faces are mine to use, not to republish, so they stay here. Run it on each computer.
+
+The Bye Bye Binary faces I said yes to are different. They're mostly under CUTE, which allows republishing (see [Licenses](#licenses)), so `python3 cute.py` moves them into `Families/` as packages, and `build_manifest.py` adds them to the install list. The `Local/` copy of those is left out of the install, so nothing installs twice. `python3 local.py --list` redoes that list without downloading anything.
 
 ## Adding a font
 
@@ -79,6 +81,24 @@ Later, `git pull && ./install.sh`. On macOS it copies into `~/Library/Fonts`; on
 Every family ships with its license. The OFL allows redistribution "provided that each copy contains the above copyright notice and this license," and a public repo is redistribution.
 
 `verify.py` records what each upstream declares, and reads the license text itself when the host can't tell. `fetch.py` won't write a family without a license file, and for families with only a web page, the license inside the download decides. Anything free to use but not free to redistribute stays out.
+
+### CUTE
+
+Many faces from the [Bye Bye Binary typotheque](https://typotheque.genderfluid.space/) are published under the *Conditions d'utilisations typographiques engageantes* (CUTE), written by the collective ([text](https://genderfluid.space/documents/2024_BBB_CUTE-EN.pdf), [licences page](https://typotheque.genderfluid.space/fr/licences)). CUTE invites you to use, copy, share, redistribute and modify the fonts, commercially too, on these conditions:
+
+- **Credit the designers and link to the original source.**
+- **Share complete files.** A font travels as a package, with its license text, docs and FONTLOG. A catalog publishes the whole zip, not one `.otf`.
+- **Find your place on the donation scale.** This is a condition, not a request, and it applies to whoever uses the font.
+- **Keep CUTE.** A redistributed or modified font stays under CUTE, alone or beside kindred licenses such as CC4r or the Non-Violent Public License.
+- **Forks:** rename them by adding to the original name (Adelphe becomes Adelphe-Sylex), and never delete the post-binary characters or the OpenType features that activate them.
+
+CUTE covers the font, not what you set in it: a book typeset in a CUTE font isn't under CUTE.
+
+The donation scale is written for a Belgian-French context, and the collective says to judge your own position. Roughly: nothing required for student, fanzine, protest or other unfunded projects; €10–50 for your own work or research; €50–1,000 when you use the fonts on a client commission, and the client is the one to be asked; €50–150 for a subsidized association; €50–500 for a cultural organization or a small local business; €300–1,000 for a cultural institution; large companies are told to look elsewhere.
+
+CUTE says it inherits free, libre and open-source culture but is deliberately not compatible with any FLOSS license. So a CUTE face is open to use, share and modify, not libre in the OFL sense.
+
+**How they're kept here.** `cute.py` reads what each package actually ships, not the catalog's label. A family goes into `Families/` with its fonts, its CUTE text, and its README, FONTLOG, COPYRIGHT and TRADEMARKS files, flat in one folder, plus a `.source.json` with the designer, the upstream link and the catalog page. Not mirrored: the UFO and Glyphs sources, web builds and specimens. Those stay upstream, linked from `.source.json`. If a package ships no CUTE text (BBB Herthey Futural and BBB ReadMe), the English text is added from `licenses/` and `license_added` is recorded. Families whose files say something else are recorded under that license: Beast is WTFPL, Ouvrières and the two Mirat-Masson/Bidaut OIFL faces (Amiamie, Roberte) are OFL. A package whose license `cute.py` can't settle is held back and named until I've read it; none are held now. Two were settled by reading: Ductus (a Creative Commons file at its root, but its two fonts each carry the OIFL) and Let Her Go (a French rendering of the OFL's conditions, without the preamble and definitions). Both went in as OFL, with notes in their `.source.json`.
 
 ## History
 

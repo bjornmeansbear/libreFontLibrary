@@ -1,0 +1,2 @@
+La Josafronde tire ses origines des mauvaises herbes qui se dressent contre la spéculation immobilière schaerbeekoise. 
+Dessinée par Morgane Le Ferec et Marouchka Payen sur Metapost avec l’aide de Antoine Gelgon et Ludi Loiseau, elle a depuis traversé les communes bruxelloises pour envahir l’A210. 

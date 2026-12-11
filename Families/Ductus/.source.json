@@ -1,0 +1,25 @@
+{
+ "name": "Ductus",
+ "upstream": "https://gitlab.com/ameliedumont/fonts",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "license_added": false,
+ "designer": "Amélie Dumont",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/ductus",
+ "fetched": "2026-12-11",
+ "files": [
+  "DuctusMonoCalligraphic.otf",
+  "DuctusMonoGeometric.otf",
+  "DuctusMonoRegular.otf",
+  "DuctusCalligraphic.otf",
+  "DuctusGeometric.otf",
+  "DuctusRegular.otf"
+ ],
+ "license_files": [
+  "Licence-monospace.txt",
+  "Licence-regular.txt",
+  "LICENSE"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream",
+ "note": "Ductus and Ductus Mono each carry the OIFL (OFL 1.1, reworded), (c) 2022 Amélie Dumont. The repository's top-level LICENSE is an unlabelled Creative Commons text and is kept as shipped."
+}

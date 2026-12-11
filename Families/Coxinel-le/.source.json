@@ -1,0 +1,34 @@
+{
+ "name": "Coxinel·le",
+ "upstream": "https://gitlab.com/bye-bye-binary/coxinel-le",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Mathis Van Hecke",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/coxinel-le",
+ "fetched": "2026-12-11",
+ "files": [
+  "Coxinelle-Black.otf",
+  "Coxinelle-BlackItalic.otf",
+  "Coxinelle-Bold.otf",
+  "Coxinelle-BoldItalic.otf",
+  "Coxinelle-ExtraBold.otf",
+  "Coxinelle-ExtraBoldItalic.otf",
+  "Coxinelle-ExtraLight.otf",
+  "Coxinelle-ExtraLightItalic.otf",
+  "Coxinelle-Italic.otf",
+  "Coxinelle-Light.otf",
+  "Coxinelle-LightItalic.otf",
+  "Coxinelle-Medium.otf",
+  "Coxinelle-MediumItalic.otf",
+  "Coxinelle-Regular.otf",
+  "Coxinelle-SemiBold.otf",
+  "Coxinelle-SemiBoldItalic.otf",
+  "Coxinelle-Thin.otf",
+  "Coxinelle-ThinItalic.otf"
+ ],
+ "license_files": [
+  "Licence.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

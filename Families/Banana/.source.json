@@ -1,0 +1,20 @@
+{
+ "name": "Banana",
+ "upstream": "https://gitlab.com/bye-bye-binary/banana",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Clara Bougon",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/banana",
+ "fetched": "2026-12-11",
+ "files": [
+  "Banana-Outline-Light.otf",
+  "Banana-Outline-Regular.otf",
+  "Banana-Outline-Light-SVG.otf",
+  "Banana-Outline-Regular-SVG.otf"
+ ],
+ "license_files": [
+  "CUTE.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

@@ -45,7 +45,7 @@ TEXT = {"", ".txt", ".md", ".markdown", ".rst"}
 is_license = lambda n: bool(LICENSE.search(n)) and Path(n).suffix.lower() in TEXT
 _gf = ROOT / "audit/google-fonts.json"
 GOOGLE = {norm(g["family"]): g["family"] for g in (json.loads(_gf.read_text()) if _gf.exists() else [])}
-NOT_SHIPPED = re.compile(r"/(sources?|src|tests?|testdata|proofs?|docs?|old|archive|specimens?|scripts|"
+NOT_SHIPPED = re.compile(r"/(sources?|src|tests?|testdata|proofs?|docs?|documentation|old|archive|specimen\w*|scripts|"
                          r"tools|ufos?|masters?|glyphs|web|webfonts?|woff2?)/", re.I)
 SHIPPED = re.compile(r"/(fonts?|binaries|products|release|dist|output|otf|ttf|variable)/", re.I)
 

@@ -1,0 +1,21 @@
+{
+ "name": "Velvelyne",
+ "upstream": "https://gitlab.com/mariellenils/Velvelyne",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Mariel Nils, Manon Van der Borght et al.",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/velvelyne",
+ "fetched": "2026-12-11",
+ "files": [
+  "Velvelyne-Bold.otf",
+  "Velvelyne-Book.otf",
+  "Velvelyne-Light.otf",
+  "Velvelyne-Regular.otf"
+ ],
+ "license_files": [
+  "CUTE-license.pdf",
+  "LICENSE.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

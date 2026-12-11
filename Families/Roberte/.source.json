@@ -1,0 +1,17 @@
+{
+ "name": "Roberte",
+ "upstream": "https://gitlab.com/Eugenie-B/roberte",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "license_added": false,
+ "designer": "Eugénie Bidaut",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/roberte",
+ "fetched": "2026-12-11",
+ "files": [
+  "Roberte-Regular.otf"
+ ],
+ "license_files": [
+  "Licence.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

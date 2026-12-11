@@ -1,0 +1,17 @@
+{
+ "name": "OUEST",
+ "upstream": "https://gitlab.com/bye-bye-binary/ouest",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Eliott Thomas",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/ouest",
+ "fetched": "2026-12-11",
+ "files": [
+  "Ouest-Regular.otf"
+ ],
+ "license_files": [
+  "CUTE.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Chaloupée",
+ "upstream": "https://gitlab.com/annalebec/chaloupee",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Anna Le Bec",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/chaloupee",
+ "fetched": "2026-12-11",
+ "files": [
+  "Chaloupee-Black.otf",
+  "Chaloupee-Regular.otf",
+  "ChaloupéeVF.ttf"
+ ],
+ "license_files": [
+  "2024_BBB_CUTE_FR.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

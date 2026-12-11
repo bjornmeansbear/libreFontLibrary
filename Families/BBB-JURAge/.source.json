@@ -1,0 +1,17 @@
+{
+ "name": "BBB JURAge",
+ "upstream": "https://gitlab.com/bye-bye-binary/jurage",
+ "license": "CUTE",
+ "license_file_reads_as": "CUTE",
+ "license_added": false,
+ "designer": "Léna Salabert-Triby, Marouchka Payen & Sophie Vela.",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/jurage",
+ "fetched": "2026-12-11",
+ "files": [
+  "BBB-JURAge.otf"
+ ],
+ "license_files": [
+  "2024_BBB_CUTE_FR.pdf"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

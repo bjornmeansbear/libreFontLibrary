@@ -1,0 +1,26 @@
+{
+ "name": "Amiamie",
+ "upstream": "https://gitlab.com/Mirat-Masson1/Amiamie-Typeface",
+ "license": "OFL-1.1",
+ "license_file_reads_as": "OFL-1.1",
+ "license_added": false,
+ "designer": "Mirat Masson et al.",
+ "catalog_page": "https://typotheque.genderfluid.space/fr/fontes/amiamie",
+ "fetched": "2026-12-11",
+ "files": [
+  "Amiamie-Black.otf",
+  "Amiamie-BlackItalic.otf",
+  "Amiamie-BlackItalicRound.otf",
+  "Amiamie-BlackRound.otf",
+  "Amiamie-Italic.otf",
+  "Amiamie-ItalicRound.otf",
+  "Amiamie-Light.otf",
+  "Amiamie-LightItalic.otf",
+  "Amiamie-Regular.otf",
+  "Amiamie-RegularRound.otf"
+ ],
+ "license_files": [
+  "License.txt"
+ ],
+ "not_mirrored": "sources, web builds, specimens; the full package is at upstream"
+}

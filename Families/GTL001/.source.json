@@ -5,14 +5,7 @@
  "license_file_reads_as": "OFL-1.1",
  "fetched": "2026-12-08",
  "files": [
-  "GTL001-Regular.ttf",
-  "Hasubi-Mono[wght].ttf",
-  "HasubiMono-Bold.ttf",
-  "HasubiMono-ExtraBold.ttf",
-  "HasubiMono-Heavy.ttf",
-  "HasubiMono-Medium.ttf",
-  "HasubiMono-Regular.ttf",
-  "HasubiMono-SemiBold.ttf"
+  "GTL001-Regular.ttf"
  ],
  "license_files": [
   "OFL.txt"

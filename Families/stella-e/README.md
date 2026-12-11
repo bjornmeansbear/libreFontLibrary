@@ -1,0 +1,4 @@
+Læ stellæ est une réécriture post-binaire de La Stella, fonte dessinée par Grégoire Romanet pour l'Hôtel Pasteur. Ce tiers-lieu rennais accueille des résidences d'artistes, un fablab, et une école bilingue français-breton. Lors d'un séjour de Bye Bye Binary à l'Hôtel Pasteur, graphistes et typographes se sont retrouvé·es pour ajouter des ligatures post-binaires et bretonnes à ce caractère, basé sur le dessin d'une étoile. Le dessin original ne contenait que la lettre P de Pasteur en capitale - nous avons respecté ce parti pris en dessinant un caractère entièrement en bas de casses.Læ Stellæ est désormais prêt·e à être utilisé·e par tous·tes les résident·es de l'Hôtel, et bien plus encore.
+
+Dessinateur·ices: Grégoire Romanet, Sophie Vela, Max Lillo, Solenne Madi, Yohann Tillon, Jeanne Saliou, Blanche Le Guillou, Emmanuelle Koussoubé, Flo Parmentier, Lisa Pignon, Maïa Crozet.
+2026.
